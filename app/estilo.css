@@ -121,3 +121,4 @@ main ul,main ol{padding-left:1.2em}main li{padding:3px 0}
 .miga{font-size:15px;color:var(--suave);margin:20px 0 0}
 .indice{columns:2 240px;column-gap:32px;padding-left:0!important;list-style:none}
 .indice li{break-inside:avoid;display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid var(--fina);padding:8px 0}
+#clave{font:inherit;min-height:48px;padding:8px 12px;border:2px solid var(--linea);border-radius:var(--r);background:var(--fondo);color:var(--tinta);flex:1 1 200px}

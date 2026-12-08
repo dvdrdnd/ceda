@@ -1,0 +1,3275 @@
+{
+ "pais": "GB",
+ "nombre_pais": "Great Britain",
+ "idioma": "en",
+ "examen": {
+  "titulo": "Car theory test · multiple choice",
+  "preguntas": 50,
+  "minutos": 57,
+  "opciones": 4,
+  "puntos_minimos": 43,
+  "fallos_max": 7
+ },
+ "actualizado": "2026-12-08",
+ "normas": [
+  {
+   "id": "HC",
+   "nombre": "The Highway Code (GOV.UK, Open Government Licence v3.0)",
+   "leido": "2026-12-08"
+  }
+ ],
+ "temas": {
+  "signals": "Signals and lights",
+  "control": "Vehicle control and braking",
+  "speed": "Speed limits and stopping distances",
+  "markings": "Lines and lane markings",
+  "lanes": "Multi-lane roads and special lanes",
+  "attention": "Attention and phones",
+  "builtup": "Built-up areas and country roads",
+  "fitness": "Fitness to drive, alcohol and drugs",
+  "junctions": "Junctions and roundabouts",
+  "overtaking": "Overtaking and manoeuvres",
+  "vulnerable": "Vulnerable road users",
+  "weather": "Adverse weather",
+  "parking": "Waiting and parking",
+  "motorways": "Motorways",
+  "incidents": "Breakdowns and incidents"
+ },
+ "preguntas": [
+  {
+   "id": "gb-lote1-001",
+   "tema": "signals",
+   "enunciado": "You want to stop just after a side road on your left. When should you signal?",
+   "opciones": [
+    "Well before the side road",
+    "Only after you have stopped",
+    "As you are passing the side road",
+    "There is no need to signal"
+   ],
+   "correcta": 2,
+   "explicacion": "Signalling before the side road could make others think you are turning into it. Wait until you are passing it; your brake lights warn traffic behind.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 103,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-002",
+   "tema": "signals",
+   "enunciado": "What does a signal NOT give you?",
+   "opciones": [
+    "Information to other road users",
+    "A warning to pedestrians",
+    "A way to show you are moving off",
+    "Priority over other road users"
+   ],
+   "correcta": 3,
+   "explicacion": "Signals inform others of your intentions, but signalling does not give you priority.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 103,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-003",
+   "tema": "signals",
+   "enunciado": "A car ahead is showing a left indicator as it approaches a junction. What should you bear in mind?",
+   "opciones": [
+    "It must turn left",
+    "The indicator may not have been cancelled",
+    "It is giving you priority",
+    "It is about to stop"
+   ],
+   "correcta": 1,
+   "explicacion": "An indicator on another vehicle may not have been cancelled. Only proceed when you are sure it is safe.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 104,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-004",
+   "tema": "signals",
+   "enunciado": "Police behind you flash blue lights and point you to the side. What MUST you do?",
+   "opciones": [
+    "Carry on to the next junction",
+    "Slow down and keep driving",
+    "Pull over and stop as soon as it is safe, then switch off your engine",
+    "Stop immediately wherever you are"
+   ],
+   "correcta": 2,
+   "explicacion": "You must pull over and stop as soon as it is safe to do so, and then switch off your engine.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 106,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-005",
+   "tema": "signals",
+   "enunciado": "Which lights do DVSA officers use to stop vehicles?",
+   "opciones": [
+    "Flashing blue lights",
+    "Flashing amber lights",
+    "Flashing green lights",
+    "Flashing red lights"
+   ],
+   "correcta": 1,
+   "explicacion": "DVSA officers attract your attention with flashing amber lights. Not complying with their directions is an offence.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 107,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-006",
+   "tema": "signals",
+   "enunciado": "What is the only correct reason to flash your headlights?",
+   "opciones": [
+    "To let another driver go first",
+    "To thank another driver",
+    "To warn of a speed camera",
+    "To let other road users know you are there"
+   ],
+   "correcta": 3,
+   "explicacion": "Only flash your headlights to let other road users know you are there, never to give any other message.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 110,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-007",
+   "tema": "signals",
+   "enunciado": "Another driver flashes their headlights at you at a junction. What should you do?",
+   "opciones": [
+    "Pull out at once",
+    "Flash back and wait",
+    "Sound your horn",
+    "Use your own judgement and proceed carefully"
+   ],
+   "correcta": 3,
+   "explicacion": "Never assume flashing headlights invite you to go. Use your own judgement.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 111,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-008",
+   "tema": "signals",
+   "enunciado": "In a built-up area, between which hours must you not use your horn while driving (unless another road user poses a danger)?",
+   "opciones": [
+    "10.00 pm and 6.00 am",
+    "Midnight and 6.00 am",
+    "11.30 pm and 7.00 am",
+    "11.00 pm and 8.00 am"
+   ],
+   "correcta": 2,
+   "explicacion": "You must not sound your horn in a built-up area between 11.30 pm and 7.00 am, except when another road user poses a danger.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 112,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-009",
+   "tema": "signals",
+   "enunciado": "When MUST you not sound your horn?",
+   "opciones": [
+    "When overtaking a cyclist",
+    "While your vehicle is stationary on the road",
+    "When approaching a blind bend",
+    "When a pedestrian steps out"
+   ],
+   "correcta": 1,
+   "explicacion": "The horn is for warning others of your presence while moving; you must not use it while stationary on the road.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 112,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-010",
+   "tema": "signals",
+   "enunciado": "For the purposes of lighting, when does 'night' start?",
+   "opciones": [
+    "At sunset",
+    "Half an hour after sunset",
+    "One hour after sunset",
+    "When street lights come on"
+   ],
+   "correcta": 1,
+   "explicacion": "The hours of darkness run from half an hour after sunset to half an hour before sunrise.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 113,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-011",
+   "tema": "signals",
+   "enunciado": "When may you use front or rear fog lights?",
+   "opciones": [
+    "Whenever it is dark",
+    "In heavy traffic",
+    "When visibility is seriously reduced",
+    "On any motorway at night"
+   ],
+   "correcta": 2,
+   "explicacion": "Use fog lights only when visibility is seriously reduced and switch them off when it improves, to avoid dazzling others.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 114,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-012",
+   "tema": "signals",
+   "enunciado": "You are in a stationary queue at night. What can you do to avoid dazzling drivers behind once they have stopped?",
+   "opciones": [
+    "Switch on hazard lights",
+    "Switch on fog lights",
+    "Apply the parking brake and take your foot off the footbrake",
+    "Turn off your headlights"
+   ],
+   "correcta": 2,
+   "explicacion": "Apply the parking brake and release the footbrake so your brake lights go off until traffic moves again.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 114,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-013",
+   "tema": "signals",
+   "enunciado": "You are overtaking at night. When should you change to main beam?",
+   "opciones": [
+    "Before you pull out",
+    "When you are level with the other vehicle, if it will not dazzle anyone",
+    "Never while overtaking",
+    "As soon as you see the other vehicle"
+   ],
+   "correcta": 1,
+   "explicacion": "Keep dipped headlights until you are level with the vehicle, then use main beam if necessary and it won't dazzle oncoming traffic.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 115,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-014",
+   "tema": "signals",
+   "enunciado": "You are dazzled by oncoming headlights. What should you do?",
+   "opciones": [
+    "Flash your headlights back",
+    "Slow down and, if necessary, stop",
+    "Switch to main beam",
+    "Look straight at the lights"
+   ],
+   "correcta": 1,
+   "explicacion": "Slow down and, if necessary, stop until you can see clearly.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 115,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-015",
+   "tema": "signals",
+   "enunciado": "When may you use hazard warning lights while driving?",
+   "opciones": [
+    "When parking briefly on double yellow lines",
+    "When towing another car",
+    "Whenever you drive slowly",
+    "On a motorway or unrestricted dual carriageway, to warn drivers behind of a hazard ahead"
+   ],
+   "correcta": 3,
+   "explicacion": "While moving, hazard lights may only be used on a motorway or unrestricted dual carriageway to warn of a hazard or obstruction ahead, and only long enough to be seen.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 116,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-016",
+   "tema": "control",
+   "enunciado": "What is the safest way to brake in normal circumstances?",
+   "opciones": [
+    "Late and firmly",
+    "Using the gears only",
+    "Early and lightly, firmer as you stop, easing off just before you stop",
+    "Pumping the brake pedal"
+   ],
+   "correcta": 2,
+   "explicacion": "Brake early and lightly, brake more firmly as you begin to stop and ease off just before the vehicle comes to rest.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 117,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-017",
+   "tema": "control",
+   "enunciado": "In an emergency, why should you avoid braking so harshly that the wheels lock?",
+   "opciones": [
+    "It damages the tyres",
+    "Locked wheels can lead to loss of control",
+    "It makes the brake lights fail",
+    "It switches off the ABS"
+   ],
+   "correcta": 1,
+   "explicacion": "Brake immediately, but locked wheels can make you lose control.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 118,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-018",
+   "tema": "control",
+   "enunciado": "The rear of your car skids to the right. Which way should you steer?",
+   "opciones": [
+    "To the right",
+    "To the left",
+    "Keep the wheel straight",
+    "Brake hard and do not steer"
+   ],
+   "correcta": 0,
+   "explicacion": "Steer in the direction of the skid. If the rear skids to the right, steer to the right.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 119,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-019",
+   "tema": "control",
+   "enunciado": "What usually causes a skid?",
+   "opciones": [
+    "Harsh braking, accelerating or steering, or going too fast for the conditions",
+    "Worn wiper blades",
+    "Driving in a low gear",
+    "Using dipped headlights"
+   ],
+   "correcta": 0,
+   "explicacion": "Skids are usually caused by the driver. Remove the cause by releasing the brake or easing off the accelerator.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 119,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-020",
+   "tema": "control",
+   "enunciado": "Your car has ABS and you have to stop in an emergency. What should you do?",
+   "opciones": [
+    "Pump the brake pedal",
+    "Apply the footbrake firmly and keep the pressure on until you have slowed",
+    "Use the parking brake",
+    "Brake gently to avoid skidding"
+   ],
+   "correcta": 1,
+   "explicacion": "Apply the footbrake firmly and do not release the pressure until you have slowed. ABS keeps steering control but may not shorten the stopping distance.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 120,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-021",
+   "tema": "control",
+   "enunciado": "Which statement about ABS is true?",
+   "opciones": [
+    "It always stops you in a shorter distance",
+    "It works only on dry roads",
+    "It means you can drive closer to the car in front",
+    "It should help you keep steering control while braking"
+   ],
+   "correcta": 3,
+   "explicacion": "ABS should keep steering control, but do not assume it will stop you in a shorter distance.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 120,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-022",
+   "tema": "control",
+   "enunciado": "You have just driven through deep water. What should you do first?",
+   "opciones": [
+    "Drive fast to dry the engine",
+    "Switch on the hazard lights",
+    "Test your brakes gently at the first safe opportunity",
+    "Stop and wait ten minutes"
+   ],
+   "correcta": 2,
+   "explicacion": "Brakes may be less effective after deep water. Test them gently; if needed, apply light pressure while driving slowly to dry them.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 121,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-023",
+   "tema": "control",
+   "enunciado": "Why is coasting (driving in neutral or with the clutch down) dangerous?",
+   "opciones": [
+    "It uses more fuel",
+    "It damages the clutch",
+    "It removes engine braking and reduces your control",
+    "It switches off the power steering"
+   ],
+   "correcta": 2,
+   "explicacion": "Coasting removes engine braking, lets speed build up downhill and affects steering and gear selection.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 122,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-024",
+   "tema": "control",
+   "enunciado": "May you leave your car parked and unattended with the engine running?",
+   "opciones": [
+    "Yes, for up to two minutes",
+    "Yes, if it is locked",
+    "Only in cold weather",
+    "No"
+   ],
+   "correcta": 3,
+   "explicacion": "You must not leave a parked vehicle unattended with the engine running.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 123,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-025",
+   "tema": "control",
+   "enunciado": "You are stopped on a public road and expect to be there for more than a couple of minutes. What should you generally do?",
+   "opciones": [
+    "Keep the engine running",
+    "Rev the engine to keep it warm",
+    "Switch on the hazard lights",
+    "Apply the parking brake and switch off the engine"
+   ],
+   "correcta": 3,
+   "explicacion": "Switch off the engine to reduce emissions and noise, unless you are stationary in traffic or diagnosing a fault.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 123,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-026",
+   "tema": "speed",
+   "enunciado": "Unless signs show otherwise, what is the speed limit on roads with street lights in England (excluding motorways)?",
+   "opciones": [
+    "20 mph",
+    "40 mph",
+    "30 mph",
+    "50 mph"
+   ],
+   "correcta": 2,
+   "explicacion": "A 30 mph limit generally applies to roads with street lights in England and Scotland (20 mph in Wales), unless signs show otherwise.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 124,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-027",
+   "tema": "speed",
+   "enunciado": "What is the national speed limit for a car on a single carriageway?",
+   "opciones": [
+    "50 mph",
+    "70 mph",
+    "40 mph",
+    "60 mph"
+   ],
+   "correcta": 3,
+   "explicacion": "Cars and motorcycles: 60 mph on single carriageways, 70 mph on dual carriageways and motorways.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 124,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-028",
+   "tema": "speed",
+   "enunciado": "What is the speed limit for a car on a dual carriageway?",
+   "opciones": [
+    "60 mph",
+    "50 mph",
+    "70 mph",
+    "80 mph"
+   ],
+   "correcta": 2,
+   "explicacion": "The national limit for cars on a dual carriageway is 70 mph.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 124,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-029",
+   "tema": "speed",
+   "enunciado": "You are towing a caravan on a motorway. What is your maximum speed?",
+   "opciones": [
+    "50 mph",
+    "70 mph",
+    "40 mph",
+    "60 mph"
+   ],
+   "correcta": 3,
+   "explicacion": "Cars towing caravans or trailers: 50 mph on single carriageways and 60 mph on dual carriageways and motorways.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 124,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-030",
+   "tema": "speed",
+   "enunciado": "You are towing a trailer on a single carriageway. What is your speed limit?",
+   "opciones": [
+    "40 mph",
+    "60 mph",
+    "50 mph",
+    "30 mph"
+   ],
+   "correcta": 2,
+   "explicacion": "Cars towing caravans or trailers are limited to 50 mph on single carriageways.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 124,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-031",
+   "tema": "speed",
+   "enunciado": "In a built-up area in Wales, what is the default speed limit?",
+   "opciones": [
+    "30 mph",
+    "25 mph",
+    "40 mph",
+    "20 mph"
+   ],
+   "correcta": 3,
+   "explicacion": "In Wales the default limit on roads with street lights is 20 mph unless signs show otherwise.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 124,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-032",
+   "tema": "speed",
+   "enunciado": "What does the speed limit mean?",
+   "opciones": [
+    "The speed you should aim to drive at",
+    "A guide that can be exceeded when overtaking",
+    "The minimum speed on that road",
+    "The absolute maximum, which may not be safe in the conditions"
+   ],
+   "correcta": 3,
+   "explicacion": "The limit is the absolute maximum. It does not mean it is safe to drive at that speed whatever the conditions.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 125,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-033",
+   "tema": "speed",
+   "enunciado": "What gap should you leave behind the vehicle in front on a high-speed road in good conditions?",
+   "opciones": [
+    "At least one second",
+    "At least four seconds",
+    "One car length",
+    "At least two seconds"
+   ],
+   "correcta": 3,
+   "explicacion": "Allow at least a two-second gap on high-speed roads and in tunnels with reduced visibility.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 126,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-034",
+   "tema": "speed",
+   "enunciado": "How much should the two-second gap be increased on wet roads?",
+   "opciones": [
+    "Add one second",
+    "It does not change",
+    "It should be tripled",
+    "It should be at least doubled"
+   ],
+   "correcta": 3,
+   "explicacion": "The gap should be at least doubled on wet roads.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 126,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-035",
+   "tema": "speed",
+   "enunciado": "On icy roads, how much greater can the gap to the vehicle in front need to be?",
+   "opciones": [
+    "Twice as much",
+    "Three times as much",
+    "Up to ten times greater",
+    "Five metres more"
+   ],
+   "correcta": 2,
+   "explicacion": "On icy roads the gap may need to be up to ten times greater.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 126,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-036",
+   "tema": "speed",
+   "enunciado": "You have to stop in a tunnel. What gap should you leave to the vehicle in front?",
+   "opciones": [
+    "At least 5 metres",
+    "At least 2 metres",
+    "At least 10 metres",
+    "At least 1 metre"
+   ],
+   "correcta": 0,
+   "explicacion": "If you have to stop in a tunnel, leave at least a 5-metre gap.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 126,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-037",
+   "tema": "speed",
+   "enunciado": "What is tailgating?",
+   "opciones": [
+    "Driving with a trailer",
+    "Leaving too small a gap to stop safely if the vehicle in front brakes",
+    "Overtaking on the left",
+    "Following a bus in a bus lane"
+   ],
+   "correcta": 1,
+   "explicacion": "Tailgating means the gap is too small to stop safely. It is dangerous, intimidating and can cause collisions.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 126,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-038",
+   "tema": "markings",
+   "enunciado": "The broken white centre line gets longer and the gaps shorter. What does this mean?",
+   "opciones": [
+    "You may overtake",
+    "There is a hazard ahead",
+    "The road is about to widen",
+    "A lay-by is coming"
+   ],
+   "correcta": 1,
+   "explicacion": "When the line lengthens and the gaps shorten, there is a hazard ahead.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 127,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-039",
+   "tema": "markings",
+   "enunciado": "There are double white lines and the line nearer to you is broken. What may you do?",
+   "opciones": [
+    "Never cross them",
+    "Cross them only to turn right",
+    "Park on them",
+    "Cross them to overtake if safe and you can finish before a solid line on your side"
+   ],
+   "correcta": 3,
+   "explicacion": "You may cross to overtake if it is safe and you can complete the manoeuvre before a solid white line on your side.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 128,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-040",
+   "tema": "markings",
+   "enunciado": "Double white lines, with the line nearer you solid. In which case MAY you cross it, if the road is clear?",
+   "opciones": [
+    "To pass a cyclist travelling at 10 mph or less",
+    "To overtake a slow lorry",
+    "To overtake any vehicle below the limit",
+    "To make a U-turn"
+   ],
+   "correcta": 0,
+   "explicacion": "You may cross to pass a stationary vehicle, or to overtake a pedal cycle, horse or road maintenance vehicle travelling at 10 mph or less.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 129,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-041",
+   "tema": "markings",
+   "enunciado": "An area of chevrons is bordered by a solid white line. When may you enter it?",
+   "opciones": [
+    "In an emergency only",
+    "To overtake",
+    "To turn right",
+    "When traffic is slow"
+   ],
+   "correcta": 0,
+   "explicacion": "You must not enter chevrons bordered by solid white lines except in an emergency.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 130,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-042",
+   "tema": "markings",
+   "enunciado": "What colour are the reflective studs between the left edge of the road and the hard shoulder?",
+   "opciones": [
+    "Red",
+    "White",
+    "Amber",
+    "Green"
+   ],
+   "correcta": 0,
+   "explicacion": "Red studs mark the left edge of the road.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 132,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-043",
+   "tema": "markings",
+   "enunciado": "Which reflective studs mark the central reservation of a dual carriageway or motorway?",
+   "opciones": [
+    "Amber",
+    "White",
+    "Red",
+    "Green"
+   ],
+   "correcta": 0,
+   "explicacion": "Amber studs mark the central reservation.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 132,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-044",
+   "tema": "markings",
+   "enunciado": "What do green studs mark?",
+   "opciones": [
+    "Lane lines",
+    "The central reservation",
+    "The edge of the main carriageway at lay-bys and slip roads",
+    "Road works"
+   ],
+   "correcta": 2,
+   "explicacion": "Green studs mark the edge of the main carriageway at lay-bys and slip roads; green/yellow mark temporary layouts such as road works.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 132,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-045",
+   "tema": "lanes",
+   "enunciado": "On a three-lane single carriageway with no priority markings, what may the middle lane be used for?",
+   "opciones": [
+    "Normal driving",
+    "Only overtaking or turning right",
+    "Parking",
+    "Slow vehicles"
+   ],
+   "correcta": 1,
+   "explicacion": "Use the middle lane only for overtaking or turning right; you have no more right to it than oncoming drivers. Do not use the right-hand lane.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 135,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-046",
+   "tema": "lanes",
+   "enunciado": "On a two-lane dual carriageway, which lane should you normally use?",
+   "opciones": [
+    "The right-hand lane",
+    "Either lane",
+    "The lane with less traffic",
+    "The left-hand lane"
+   ],
+   "correcta": 3,
+   "explicacion": "Stay in the left-hand lane and use the right-hand lane for overtaking or turning right.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 137,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-047",
+   "tema": "lanes",
+   "enunciado": "May you drive in a cycle lane marked by a solid white line during its times of operation?",
+   "opciones": [
+    "Yes, if no cyclists are present",
+    "Yes, to overtake",
+    "No",
+    "Only to park"
+   ],
+   "correcta": 2,
+   "explicacion": "You must not drive or park in a cycle lane marked by a solid white line during its times of operation.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 140,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-048",
+   "tema": "lanes",
+   "enunciado": "You are turning left across a cycle lane and a cyclist is approaching from behind. What should you do?",
+   "opciones": [
+    "Turn quickly before they arrive",
+    "Sound your horn",
+    "Give way to the cyclist",
+    "Signal and turn"
+   ],
+   "correcta": 2,
+   "explicacion": "Give way to cyclists in a cycle lane, including those approaching from behind. Do not cut across them.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 140,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-049",
+   "tema": "lanes",
+   "enunciado": "When may you enter a bus lane during its period of operation?",
+   "opciones": [
+    "Never",
+    "To overtake slow traffic",
+    "When running late",
+    "To stop, load or unload where this is not prohibited"
+   ],
+   "correcta": 3,
+   "explicacion": "You may enter a bus lane to stop, load or unload where this is not prohibited.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 141,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-050",
+   "tema": "lanes",
+   "enunciado": "In a one-way street, which lane should you normally use to turn right?",
+   "opciones": [
+    "The left-hand lane",
+    "The right-hand lane",
+    "Any lane",
+    "The middle lane"
+   ],
+   "correcta": 1,
+   "explicacion": "Unless signs say otherwise, use the right-hand lane to go right and the left-hand lane to go left.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 143,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-051",
+   "tema": "attention",
+   "enunciado": "When may you use a hand-held mobile phone while driving?",
+   "opciones": [
+    "To call 999 or 112 in a genuine emergency when it is unsafe to stop",
+    "At traffic lights",
+    "When stationary in a queue",
+    "When using the loudspeaker"
+   ],
+   "correcta": 0,
+   "explicacion": "The only exceptions are a genuine 999/112 emergency when it is unsafe or impractical to stop, and a contactless payment while stationary.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 149,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-052",
+   "tema": "attention",
+   "enunciado": "You are supervising a learner driver. May you use a hand-held phone?",
+   "opciones": [
+    "Yes",
+    "Only to read messages",
+    "No",
+    "Only on quiet roads"
+   ],
+   "correcta": 2,
+   "explicacion": "The ban on hand-held phones also applies when supervising a learner driver.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 149,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-053",
+   "tema": "attention",
+   "enunciado": "You are using a driver assistance system such as motorway assist. Who is responsible for the vehicle?",
+   "opciones": [
+    "The manufacturer",
+    "Nobody while it is active",
+    "The insurance company",
+    "You, the driver"
+   ],
+   "correcta": 3,
+   "explicacion": "You are still responsible for the vehicle and must have full control over these systems at all times.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 150,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-054",
+   "tema": "attention",
+   "enunciado": "In England, may a driver allow someone to smoke in their car while carrying a 16-year-old passenger?",
+   "opciones": [
+    "Yes, with the windows open",
+    "Yes, if the passenger agrees",
+    "No",
+    "Only on motorways"
+   ],
+   "correcta": 2,
+   "explicacion": "In England and Wales, you must not smoke or allow smoking in an enclosed private vehicle carrying someone under 18.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 148,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-055",
+   "tema": "attention",
+   "enunciado": "Which of these MUST you not throw out of a vehicle?",
+   "opciones": [
+    "Only glass bottles",
+    "Anything, including food packaging and cigarette ends",
+    "Only cans",
+    "Nothing is banned"
+   ],
+   "correcta": 1,
+   "explicacion": "You must not throw anything out of a vehicle; it can endanger others, especially motorcyclists and cyclists.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 147,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-056",
+   "tema": "builtup",
+   "enunciado": "You are in slow-moving traffic. What should you do?",
+   "opciones": [
+    "Leave enough space to manoeuvre if the vehicle in front breaks down",
+    "Change lanes to the left to overtake",
+    "Block side roads to stop cars pulling in",
+    "Close right up to the car in front"
+   ],
+   "correcta": 0,
+   "explicacion": "Keep traffic flowing but leave enough space to manoeuvre, allow access to side roads and do not change lanes to the left to overtake.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 151,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-057",
+   "tema": "builtup",
+   "enunciado": "You are driving through traffic-calming measures. What should you do?",
+   "opciones": [
+    "Overtake slower vehicles",
+    "Keep a reduced speed along the whole stretch",
+    "Speed up between the humps",
+    "Drive in the centre of the road"
+   ],
+   "correcta": 1,
+   "explicacion": "Maintain a reduced speed along the whole stretch and do not overtake moving road users there.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 153,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-058",
+   "tema": "builtup",
+   "enunciado": "On a single-track road, a vehicle comes towards you and the passing place is on your right. What should you do?",
+   "opciones": [
+    "Pull into the passing place on your right",
+    "Flash your lights so they reverse",
+    "Wait opposite the passing place",
+    "Drive onto the verge"
+   ],
+   "correcta": 2,
+   "explicacion": "Pull into a passing place on your left, or wait opposite one on your right.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 155,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-059",
+   "tema": "builtup",
+   "enunciado": "May you park in a passing place on a single-track road?",
+   "opciones": [
+    "No",
+    "Yes, for up to 20 minutes",
+    "Yes, at night",
+    "Only if you leave your hazard lights on"
+   ],
+   "correcta": 0,
+   "explicacion": "Do not park in passing places.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 156,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote1-060",
+   "tema": "builtup",
+   "enunciado": "When may you drive over a pavement?",
+   "opciones": [
+    "To gain lawful access to a property or in an emergency",
+    "To pass a broken-down vehicle",
+    "When traffic is stopped",
+    "Never"
+   ],
+   "correcta": 0,
+   "explicacion": "You must not drive on a pavement except to gain lawful access to property or in an emergency.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 145,
+    "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158"
+   }
+  },
+  {
+   "id": "gb-lote2-001",
+   "tema": "overtaking",
+   "enunciado": "Before moving off, what is the final thing you should do?",
+   "opciones": [
+    "Look round for a final check",
+    "Signal",
+    "Release the parking brake",
+    "Check the fuel gauge"
+   ],
+   "correcta": 0,
+   "explicacion": "Use all mirrors, check the blind spots, signal if necessary and look round for a final check. Move off only when it is safe.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 159,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-002",
+   "tema": "overtaking",
+   "enunciado": "Why should you keep well to the left on right-hand bends?",
+   "opciones": [
+    "To save fuel",
+    "To let others overtake",
+    "Because the road is wider there",
+    "To improve your view and avoid oncoming traffic"
+   ],
+   "correcta": 3,
+   "explicacion": "Keeping left on right-hand bends improves your view and helps avoid collisions with oncoming traffic.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 160,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-003",
+   "tema": "overtaking",
+   "enunciado": "Why should you select a lower gear before a long downhill slope?",
+   "opciones": [
+    "To help control your speed",
+    "To save fuel",
+    "To protect the clutch",
+    "To warm the engine"
+   ],
+   "correcta": 0,
+   "explicacion": "A lower gear helps you control your speed going downhill.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 160,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-004",
+   "tema": "overtaking",
+   "enunciado": "What is the correct routine before changing direction?",
+   "opciones": [
+    "Signal – Mirrors – Manoeuvre",
+    "Mirrors – Signal – Manoeuvre",
+    "Manoeuvre – Signal – Mirrors",
+    "Signal – Manoeuvre – Mirrors"
+   ],
+   "correcta": 1,
+   "explicacion": "Remember Mirrors – Signal – Manoeuvre, and look round because mirrors leave blind spots.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 161,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-005",
+   "tema": "overtaking",
+   "enunciado": "As a guide, how much space should you leave when overtaking a cyclist at up to 30 mph?",
+   "opciones": [
+    "At least 0.5 metres",
+    "At least 1.5 metres",
+    "At least 1 metre",
+    "At least 3 metres"
+   ],
+   "correcta": 1,
+   "explicacion": "Leave at least 1.5 metres at speeds up to 30 mph, and more at higher speeds.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 163,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-006",
+   "tema": "overtaking",
+   "enunciado": "How should you pass a horse rider?",
+   "opciones": [
+    "At under 10 mph, leaving at least 2 metres",
+    "At under 20 mph, leaving 1 metre",
+    "Quickly, to get past sooner",
+    "Sounding your horn to warn them"
+   ],
+   "correcta": 0,
+   "explicacion": "Pass horse riders and horse-drawn vehicles at under 10 mph and allow at least 2 metres.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 163,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-007",
+   "tema": "overtaking",
+   "enunciado": "A pedestrian is walking in the road where there is no pavement. How much space should you allow when passing?",
+   "opciones": [
+    "At least 2 metres, at low speed",
+    "At least 1 metre",
+    "At least 50 centimetres",
+    "No particular distance"
+   ],
+   "correcta": 0,
+   "explicacion": "Allow at least 2 metres and keep to a low speed.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 163,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-008",
+   "tema": "overtaking",
+   "enunciado": "When may you overtake on the left?",
+   "opciones": [
+    "Whenever the left lane is empty",
+    "When the vehicle in front is signalling to turn right and there is room",
+    "On any dual carriageway",
+    "When the driver in front is slow"
+   ],
+   "correcta": 1,
+   "explicacion": "Only overtake on the left if the vehicle in front is signalling to turn right and there is room, or in slow queues where the lane on your right is slower.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 163,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-009",
+   "tema": "overtaking",
+   "enunciado": "You want to overtake a lorry. Why should you drop back?",
+   "opciones": [
+    "To save fuel in its slipstream",
+    "To make the lorry speed up",
+    "To see further ahead and let the driver see you in their mirrors",
+    "Because it is the law"
+   ],
+   "correcta": 2,
+   "explicacion": "Dropping back improves your view ahead and lets the lorry driver see you.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 164,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-010",
+   "tema": "overtaking",
+   "enunciado": "Which vehicle MUST you not overtake near a pedestrian crossing?",
+   "opciones": [
+    "Any bus",
+    "Any cyclist",
+    "The vehicle nearest the crossing, especially if it has stopped for pedestrians",
+    "A vehicle turning left"
+   ],
+   "correcta": 2,
+   "explicacion": "You must not overtake the vehicle nearest the crossing, especially when it has stopped to let pedestrians cross.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 165,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-011",
+   "tema": "overtaking",
+   "enunciado": "Where should you NOT overtake?",
+   "opciones": [
+    "On a long straight road",
+    "Approaching the brow of a hill",
+    "On a dual carriageway",
+    "When the road ahead is clear"
+   ],
+   "correcta": 1,
+   "explicacion": "Do not overtake where you cannot see far enough ahead, such as at a bend, a hump bridge or the brow of a hill.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 166,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-012",
+   "tema": "overtaking",
+   "enunciado": "A vehicle ahead is signalling right but you think the signal should have been cancelled. What should you do?",
+   "opciones": [
+    "Overtake on the right",
+    "Wait for the signal to be cancelled",
+    "Flash your lights",
+    "Sound your horn and pass"
+   ],
+   "correcta": 1,
+   "explicacion": "Do not overtake a road user indicating right, even if you think the signal is a mistake. Wait.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 167,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-013",
+   "tema": "overtaking",
+   "enunciado": "You are following a cyclist towards a junction and intend to turn left. What should you do?",
+   "opciones": [
+    "Stay behind the cyclist",
+    "Overtake and turn in front of them",
+    "Sound your horn",
+    "Turn at the same time alongside them"
+   ],
+   "correcta": 0,
+   "explicacion": "Stay behind and do not cut across cyclists going ahead.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 167,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-014",
+   "tema": "overtaking",
+   "enunciado": "Someone is overtaking you. What should you do?",
+   "opciones": [
+    "Keep a steady course and speed, slowing down if necessary",
+    "Speed up",
+    "Move to the centre of the road",
+    "Brake sharply"
+   ],
+   "correcta": 0,
+   "explicacion": "Maintain a steady course and speed, slowing if necessary. Drop back to a two-second gap if they pull in ahead.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 168,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-015",
+   "tema": "overtaking",
+   "enunciado": "You are driving a slow vehicle with a long queue behind. What should you do?",
+   "opciones": [
+    "Keep going until your destination",
+    "Speed up beyond the limit",
+    "Pull in where safe and let traffic pass",
+    "Wave them past"
+   ],
+   "correcta": 2,
+   "explicacion": "Do not hold up a long queue. Pull in where it is safe and let traffic pass.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 169,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-016",
+   "tema": "junctions",
+   "enunciado": "You are turning into a side road and a pedestrian has started to cross it. What should you do?",
+   "opciones": [
+    "Give way to the pedestrian",
+    "Sound your horn",
+    "Turn quickly behind them",
+    "Flash your lights"
+   ],
+   "correcta": 0,
+   "explicacion": "Pedestrians who have started to cross a road you are turning into have priority. Give way.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 170,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-017",
+   "tema": "junctions",
+   "enunciado": "A car approaching from the right is signalling left. You are waiting to emerge. What should you do?",
+   "opciones": [
+    "Pull out at once",
+    "Flash your lights",
+    "Wait until you are sure it is turning",
+    "Edge out halfway"
+   ],
+   "correcta": 2,
+   "explicacion": "Do not assume it will turn. Wait and make sure.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 170,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-018",
+   "tema": "junctions",
+   "enunciado": "At a junction with a 'Stop' sign and a solid white line, what MUST you do?",
+   "opciones": [
+    "Slow down and go if clear",
+    "Give way only to buses",
+    "Stop behind the line",
+    "Stop only if traffic is coming"
+   ],
+   "correcta": 2,
+   "explicacion": "You must stop behind the line and wait for a safe gap.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 171,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-019",
+   "tema": "junctions",
+   "enunciado": "A junction has broken white lines across the road and a triangle marked on it. What does it mean?",
+   "opciones": [
+    "Give way to traffic on the main road",
+    "Stop in all cases",
+    "You have priority",
+    "No entry"
+   ],
+   "correcta": 0,
+   "explicacion": "You must give way to traffic on the main road when emerging at broken white lines.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 172,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-020",
+   "tema": "junctions",
+   "enunciado": "You are turning right onto a dual carriageway. The central reservation is too shallow for your vehicle. What should you do?",
+   "opciones": [
+    "Wait until you can cross both carriageways in one go",
+    "Wait in the central reservation anyway",
+    "Stop across the first lane",
+    "Turn left instead"
+   ],
+   "correcta": 0,
+   "explicacion": "If the gap is too shallow for your vehicle, wait until you can cross both carriageways in one go.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 173,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-021",
+   "tema": "junctions",
+   "enunciado": "When may you enter a yellow box junction?",
+   "opciones": [
+    "Whenever the lights are green",
+    "When your exit road or lane is clear",
+    "Only to turn left",
+    "At any time when traffic is moving"
+   ],
+   "correcta": 1,
+   "explicacion": "You must not enter the box until your exit is clear, except to wait to turn right when only oncoming traffic or right-turners stop you.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 174,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-022",
+   "tema": "junctions",
+   "enunciado": "The traffic lights change to amber as you approach. When may you continue?",
+   "opciones": [
+    "Always",
+    "If no one is waiting to cross",
+    "If you are turning left",
+    "Only if you have crossed the stop line or are so close that stopping might cause a collision"
+   ],
+   "correcta": 3,
+   "explicacion": "Amber means stop, unless you have crossed the line or are so close that stopping might cause a collision.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 175,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-023",
+   "tema": "junctions",
+   "enunciado": "The traffic lights are not working. How should you treat the junction?",
+   "opciones": [
+    "As an unmarked junction, proceeding with great care",
+    "As if you have priority",
+    "As a red light for everyone",
+    "As a mini-roundabout"
+   ],
+   "correcta": 0,
+   "explicacion": "Treat it as an unmarked junction and proceed with great care.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 176,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-024",
+   "tema": "junctions",
+   "enunciado": "The lights turn red and you have already crossed the first line of an advanced stop line. What MUST you do?",
+   "opciones": [
+    "Continue through the junction",
+    "Reverse to the first line",
+    "Stop at the second white line",
+    "Stop inside the cycle box"
+   ],
+   "correcta": 2,
+   "explicacion": "If you have crossed the first line when the signal turns red, stop as soon as possible and you must stop at the second line.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 178,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-025",
+   "tema": "junctions",
+   "enunciado": "Where should you position your car before turning right on a normal two-way road?",
+   "opciones": [
+    "Close to the left kerb",
+    "Over the centre line",
+    "In the right-hand gutter",
+    "Just left of the middle of the road"
+   ],
+   "correcta": 3,
+   "explicacion": "Take up a position just left of the middle of the road or in the space marked for right-turning traffic.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 179,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-026",
+   "tema": "junctions",
+   "enunciado": "You and an oncoming car are both turning right at a crossroads. Which method is generally safer?",
+   "opciones": [
+    "Left side to left side",
+    "Right side to right side, turning behind each other",
+    "Whoever arrives first goes",
+    "Both wait for the lights"
+   ],
+   "correcta": 1,
+   "explicacion": "Turning right side to right side, behind each other, gives a clearer view of oncoming traffic.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 181,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-027",
+   "tema": "junctions",
+   "enunciado": "You are turning left across a bus lane. What should you do?",
+   "opciones": [
+    "Turn quickly",
+    "Use the bus lane to overtake first",
+    "Stop in the bus lane",
+    "Give way to vehicles using the bus lane from either direction"
+   ],
+   "correcta": 3,
+   "explicacion": "Give way to anything using a bus lane, cycle lane, cycle track or tramway, from either direction.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 183,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-028",
+   "tema": "junctions",
+   "enunciado": "At a roundabout, to whom should you normally give priority?",
+   "opciones": [
+    "Traffic from the left",
+    "Traffic approaching from your right",
+    "Traffic behind you",
+    "Nobody"
+   ],
+   "correcta": 1,
+   "explicacion": "Give priority to traffic approaching from your right, unless signs, markings or lights say otherwise.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 185,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-029",
+   "tema": "junctions",
+   "enunciado": "You are taking the first exit at a roundabout. How should you signal and position?",
+   "opciones": [
+    "Signal right, right-hand lane",
+    "No signal, middle lane",
+    "Signal left and approach in the left-hand lane",
+    "Signal left only when leaving"
+   ],
+   "correcta": 2,
+   "explicacion": "Signal left, approach in the left-hand lane, keep left and keep signalling left to leave.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 186,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-030",
+   "tema": "junctions",
+   "enunciado": "You are taking an exit to the right at a roundabout. When should you signal left?",
+   "opciones": [
+    "As you enter",
+    "Halfway round",
+    "You don't signal left",
+    "After passing the exit before the one you want"
+   ],
+   "correcta": 3,
+   "explicacion": "Signal right on approach and keep right, then signal left after passing the exit before the one you want.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 186,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-031",
+   "tema": "junctions",
+   "enunciado": "A cyclist on a roundabout is in the left-hand lane and signalling right. What does this mean?",
+   "opciones": [
+    "They are taking the next exit",
+    "They are turning back",
+    "They are continuing around the roundabout",
+    "They want you to overtake"
+   ],
+   "correcta": 2,
+   "explicacion": "Cyclists may stay in the left-hand lane while continuing round and signal right. Don't cut across them.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 186,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-032",
+   "tema": "junctions",
+   "enunciado": "At a mini-roundabout, who may drive over the central markings?",
+   "opciones": [
+    "Only large vehicles that are physically incapable of going round them",
+    "Any vehicle",
+    "Motorcycles",
+    "Cars in a hurry"
+   ],
+   "correcta": 0,
+   "explicacion": "All vehicles must pass round the central markings except large vehicles physically unable to do so.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 188,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-033",
+   "tema": "junctions",
+   "enunciado": "How should you treat double mini-roundabouts?",
+   "opciones": [
+    "As one roundabout",
+    "Give way only at the first",
+    "Give way to traffic from the left",
+    "Each one separately, giving way to traffic from the right"
+   ],
+   "correcta": 3,
+   "explicacion": "Treat each mini-roundabout separately and give way to traffic from the right.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 189,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-034",
+   "tema": "vulnerable",
+   "enunciado": "May you park in the area marked by zig-zag lines at a pedestrian crossing?",
+   "opciones": [
+    "No",
+    "Yes, for loading",
+    "Yes, at night",
+    "Yes, for up to 2 minutes"
+   ],
+   "correcta": 0,
+   "explicacion": "You must not park on a crossing or in the zig-zag area.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 191,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-035",
+   "tema": "vulnerable",
+   "enunciado": "Traffic is queuing over a pedestrian crossing. What should you do?",
+   "opciones": [
+    "Stop on the crossing",
+    "Edge forward onto it",
+    "Not enter the crossing unless you can clear it completely",
+    "Sound your horn"
+   ],
+   "correcta": 2,
+   "explicacion": "Keep crossings clear. Do not enter if you cannot clear it completely.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 192,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-036",
+   "tema": "vulnerable",
+   "enunciado": "Should you wave pedestrians across a zebra crossing?",
+   "opciones": [
+    "Yes, it is polite",
+    "No, it could be dangerous if another vehicle is approaching",
+    "Only children",
+    "Only at night"
+   ],
+   "correcta": 1,
+   "explicacion": "Do not wave, flash or sound your horn to invite pedestrians across.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 195,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-037",
+   "tema": "vulnerable",
+   "enunciado": "When MUST you give way at a zebra crossing?",
+   "opciones": [
+    "When a pedestrian has moved onto the crossing",
+    "Only if the beacon is flashing",
+    "Only to the elderly",
+    "Only in built-up areas"
+   ],
+   "correcta": 0,
+   "explicacion": "You must give way once a pedestrian has moved onto the crossing; you should give way to those waiting.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 195,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-038",
+   "tema": "vulnerable",
+   "enunciado": "How should you treat a zebra crossing with a central island?",
+   "opciones": [
+    "As two separate crossings",
+    "As one crossing",
+    "As a pelican crossing",
+    "As a give way junction"
+   ],
+   "correcta": 0,
+   "explicacion": "A zebra crossing with a central island is two separate crossings.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 195,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-039",
+   "tema": "vulnerable",
+   "enunciado": "At a pelican crossing the amber light is flashing and no one is on the crossing. What may you do?",
+   "opciones": [
+    "Proceed with caution",
+    "You must wait for green",
+    "Sound your horn",
+    "Reverse"
+   ],
+   "correcta": 0,
+   "explicacion": "With flashing amber you must give way to pedestrians on the crossing; if none, you may proceed with caution.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 196,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-040",
+   "tema": "vulnerable",
+   "enunciado": "A pelican crossing goes straight across the road and has a central island. How should you treat it?",
+   "opciones": [
+    "As two crossings",
+    "As a zebra crossing",
+    "As no crossing",
+    "As one crossing, waiting for people crossing from the other side"
+   ],
+   "correcta": 3,
+   "explicacion": "A straight-across pelican crossing is one crossing even with an island; wait for pedestrians coming from the other side.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 197,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-041",
+   "tema": "vulnerable",
+   "enunciado": "What is different about puffin, toucan and equestrian crossings compared with pelican crossings?",
+   "opciones": [
+    "They have no lights",
+    "Drivers have priority",
+    "They are only for horses",
+    "They have no flashing amber phase"
+   ],
+   "correcta": 3,
+   "explicacion": "Their light sequence is the same as traffic lights, without a flashing amber phase.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 199,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-042",
+   "tema": "overtaking",
+   "enunciado": "Should you reverse from a side road into a main road?",
+   "opciones": [
+    "No",
+    "Yes, if it is quiet",
+    "Only with hazard lights on",
+    "Only at night"
+   ],
+   "correcta": 0,
+   "explicacion": "Do not reverse from a side road into a main road. With a driveway, reverse in and drive out if you can.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 201,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-043",
+   "tema": "overtaking",
+   "enunciado": "While reversing, where should you mainly look?",
+   "opciones": [
+    "In the interior mirror",
+    "In the door mirrors",
+    "Through the rear window",
+    "At the reversing camera only"
+   ],
+   "correcta": 2,
+   "explicacion": "Reverse slowly, checking all round and looking mainly through the rear window.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 202,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote2-044",
+   "tema": "overtaking",
+   "enunciado": "How far may you reverse your car?",
+   "opciones": [
+    "Up to 100 metres",
+    "As far as you like on quiet roads",
+    "Up to the next junction",
+    "No further than necessary"
+   ],
+   "correcta": 3,
+   "explicacion": "You must not reverse further than necessary.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 203,
+    "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203"
+   }
+  },
+  {
+   "id": "gb-lote3-001",
+   "tema": "fitness",
+   "enunciado": "You develop a health condition likely to affect your driving. Who MUST you tell?",
+   "opciones": [
+    "Your insurer only",
+    "The police",
+    "The DVLA",
+    "Nobody if you feel fine"
+   ],
+   "correcta": 2,
+   "explicacion": "You must report to the DVLA any health condition likely to affect your driving.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 90,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-002",
+   "tema": "fitness",
+   "enunciado": "What minimum break is recommended on a long journey?",
+   "opciones": [
+    "10 minutes every 3 hours",
+    "At least 15 minutes after every two hours of driving",
+    "30 minutes every 4 hours",
+    "No breaks are needed if you feel fine"
+   ],
+   "correcta": 1,
+   "explicacion": "A break of at least 15 minutes after every two hours of driving is recommended.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 91,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-003",
+   "tema": "fitness",
+   "enunciado": "Between which hours should you avoid long journeys because natural alertness is at a minimum?",
+   "opciones": [
+    "6 pm and midnight",
+    "6 am and 9 am",
+    "Midnight and 6 am",
+    "2 pm and 4 pm"
+   ],
+   "correcta": 2,
+   "explicacion": "Avoid long journeys between midnight and 6 am.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 91,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-004",
+   "tema": "fitness",
+   "enunciado": "You feel sleepy on a motorway. Where should you NOT stop to rest?",
+   "opciones": [
+    "A service area",
+    "On the hard shoulder or in an emergency area",
+    "A motorway services car park",
+    "After leaving at the next junction"
+   ],
+   "correcta": 1,
+   "explicacion": "Stop somewhere safe, but not on a hard shoulder or in an emergency area.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 91,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-005",
+   "tema": "fitness",
+   "enunciado": "In good daylight, from what distance MUST you be able to read a new-style number plate?",
+   "opciones": [
+    "10 metres",
+    "25 metres",
+    "30 metres",
+    "20 metres"
+   ],
+   "correcta": 3,
+   "explicacion": "You must be able to read a number plate from 20 metres (20.5 metres for old-style plates), with glasses or lenses if needed.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 92,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-006",
+   "tema": "fitness",
+   "enunciado": "You need glasses to read a number plate at the required distance. When must you wear them?",
+   "opciones": [
+    "Only at night",
+    "At all times while driving",
+    "Only on motorways",
+    "Only in poor weather"
+   ],
+   "correcta": 1,
+   "explicacion": "If you need glasses or contact lenses to meet the standard, you must wear them at all times while driving.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 92,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-007",
+   "tema": "fitness",
+   "enunciado": "When should you not wear tinted glasses while driving?",
+   "opciones": [
+    "On sunny days",
+    "On motorways",
+    "Never, they are always allowed",
+    "At night or in poor visibility if they restrict your vision"
+   ],
+   "correcta": 3,
+   "explicacion": "Do not use tinted glasses, lenses or visors at night or in poor visibility if they restrict your vision.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 94,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-008",
+   "tema": "fitness",
+   "enunciado": "What is the breath alcohol limit for drivers in England and Wales?",
+   "opciones": [
+    "35 micrograms per 100 ml of breath",
+    "22 micrograms per 100 ml of breath",
+    "50 micrograms per 100 ml of breath",
+    "80 micrograms per 100 ml of breath"
+   ],
+   "correcta": 0,
+   "explicacion": "England and Wales: 35 µg/100 ml of breath or 80 mg/100 ml of blood. Scotland is lower.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 95,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-009",
+   "tema": "fitness",
+   "enunciado": "What is the blood alcohol limit for drivers in Scotland?",
+   "opciones": [
+    "50 mg per 100 ml of blood",
+    "80 mg per 100 ml of blood",
+    "35 mg per 100 ml of blood",
+    "20 mg per 100 ml of blood"
+   ],
+   "correcta": 0,
+   "explicacion": "In Scotland the limits are 22 µg/100 ml of breath or 50 mg/100 ml of blood.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 95,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-010",
+   "tema": "fitness",
+   "enunciado": "You drank heavily last night. How might this affect you this morning?",
+   "opciones": [
+    "Not at all after sleeping",
+    "Coffee will make you safe",
+    "You may still be unfit to drive",
+    "A shower removes the effect"
+   ],
+   "correcta": 2,
+   "explicacion": "Alcohol takes time to leave your body; you may be unfit to drive the morning after.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 95,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-011",
+   "tema": "fitness",
+   "enunciado": "Which of these is an effect of alcohol?",
+   "opciones": [
+    "Faster reactions",
+    "Better judgement of distance",
+    "A false sense of confidence",
+    "Improved concentration"
+   ],
+   "correcta": 2,
+   "explicacion": "Alcohol gives false confidence, slows reactions and affects judgement of speed, distance and risk, even below the limit.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 95,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-012",
+   "tema": "fitness",
+   "enunciado": "Your medicine may affect your driving. What should you do?",
+   "opciones": [
+    "Check with your doctor or pharmacist and do not drive if you may be impaired",
+    "Drive slowly",
+    "Take half the dose",
+    "Drive only short distances"
+   ],
+   "correcta": 0,
+   "explicacion": "Check with your doctor or pharmacist and don't drive if you are advised you may be impaired.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 96,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-013",
+   "tema": "fitness",
+   "enunciado": "Before setting off, which of these MUST you have?",
+   "opciones": [
+    "A sat nav",
+    "A valid licence and insurance for the vehicle",
+    "A full tank of fuel",
+    "High-visibility clothing"
+   ],
+   "correcta": 1,
+   "explicacion": "You must have a valid licence and insurance, and the vehicle must be legal and roadworthy.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 97,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-014",
+   "tema": "fitness",
+   "enunciado": "Why should head restraints be properly adjusted?",
+   "opciones": [
+    "For comfort on long journeys",
+    "To improve your view",
+    "To reduce the risk of neck and spine injuries in a collision",
+    "To support sleeping passengers"
+   ],
+   "correcta": 2,
+   "explicacion": "Properly adjusted head restraints reduce the risk of neck and spine injury in a collision.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 97,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-015",
+   "tema": "fitness",
+   "enunciado": "Your trailer starts to snake. What should you do?",
+   "opciones": [
+    "Ease off the accelerator and reduce speed gently",
+    "Brake hard",
+    "Accelerate to straighten it",
+    "Steer sharply against the swing"
+   ],
+   "correcta": 0,
+   "explicacion": "Ease off the accelerator and slow down gently. Do not brake harshly.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 98,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-016",
+   "tema": "fitness",
+   "enunciado": "How should you load a caravan?",
+   "opciones": [
+    "Heavy items at the back",
+    "Evenly, with heavy items over the axle and a downward load on the tow ball",
+    "Heavy items on the roof",
+    "All weight at the front"
+   ],
+   "correcta": 1,
+   "explicacion": "Distribute weight evenly with heavy items over the axle(s) and a downward load on the tow ball.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 98,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-017",
+   "tema": "fitness",
+   "enunciado": "You are towing on a motorway with three lanes. Which lane MUST you not use?",
+   "opciones": [
+    "The right-hand lane",
+    "The left-hand lane",
+    "The middle lane",
+    "The hard shoulder"
+   ],
+   "correcta": 0,
+   "explicacion": "When towing you must not drive in the right-hand lane of a motorway with three or more lanes.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 98,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-018",
+   "tema": "fitness",
+   "enunciado": "What MUST a trailer be fitted with in addition to the main coupling?",
+   "opciones": [
+    "A secondary coupling device such as a safety chain",
+    "A spare wheel",
+    "A fire extinguisher",
+    "A warning triangle"
+   ],
+   "correcta": 0,
+   "explicacion": "Your trailer must have a secondary coupling device, such as a safety chain.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 98,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-019",
+   "tema": "fitness",
+   "enunciado": "Who is responsible for making sure a 15-year-old passenger wears a seat belt?",
+   "opciones": [
+    "The driver",
+    "The vehicle owner",
+    "Their parents",
+    "The passenger"
+   ],
+   "correcta": 3,
+   "explicacion": "Passengers aged 14 and over are responsible for wearing their own seat belt.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 99,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-020",
+   "tema": "fitness",
+   "enunciado": "Who is legally responsible for children under 14 wearing a seat belt or child restraint?",
+   "opciones": [
+    "The driver",
+    "The child",
+    "The front-seat passenger",
+    "The parents if present"
+   ],
+   "correcta": 0,
+   "explicacion": "The driver must ensure children under 14 wear seat belts or use the correct child restraint.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 100,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-021",
+   "tema": "fitness",
+   "enunciado": "Up to what height must a child use a suitable child restraint (baby seat, child seat or booster)?",
+   "opciones": [
+    "1.35 metres",
+    "1.20 metres",
+    "1.50 metres",
+    "1.60 metres"
+   ],
+   "correcta": 0,
+   "explicacion": "A child under 1.35 metres (or under 12 years) must use a child restraint suitable for their weight.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 100,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-022",
+   "tema": "fitness",
+   "enunciado": "Where MUST you not fit a rear-facing baby seat?",
+   "opciones": [
+    "In a seat protected by an active frontal airbag",
+    "In the rear seats",
+    "Behind the driver",
+    "In a car with ABS"
+   ],
+   "correcta": 0,
+   "explicacion": "An active frontal airbag can seriously injure or kill a child in a rear-facing seat.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 101,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote3-023",
+   "tema": "fitness",
+   "enunciado": "Through which door should children get into a car?",
+   "opciones": [
+    "Any door",
+    "The driver's door",
+    "The door nearest the kerb",
+    "The boot"
+   ],
+   "correcta": 2,
+   "explicacion": "Children should get in through the door nearest the kerb, and child safety locks should be used.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 102,
+    "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102"
+   }
+  },
+  {
+   "id": "gb-lote4-001",
+   "tema": "motorways",
+   "enunciado": "Can a learner car driver drive on a motorway?",
+   "opciones": [
+    "Only with an approved driving instructor in a dual-controlled car showing L plates",
+    "Never",
+    "Yes, with any full licence holder",
+    "Only at night"
+   ],
+   "correcta": 0,
+   "explicacion": "Provisional car licence holders may only use motorways with a DVSA Approved Driving Instructor, in a dual-controlled car with L (or D) plates.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 253,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  },
+  {
+   "id": "gb-lote4-002",
+   "tema": "motorways",
+   "enunciado": "Which of these MUST NOT use a motorway?",
+   "opciones": [
+    "Cars towing caravans",
+    "Motorcycles under 50 cc",
+    "Coaches",
+    "Vans"
+   ],
+   "correcta": 1,
+   "explicacion": "Motorways must not be used by pedestrians, provisional motorcycle licence holders, motorcycles under 50 cc, cyclists, horse riders and some other vehicles.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 253,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  },
+  {
+   "id": "gb-lote4-003",
+   "tema": "motorways",
+   "enunciado": "Why should you use your mirrors earlier and look further ahead on a motorway?",
+   "opciones": [
+    "Because lanes are narrower",
+    "Because there are no signs",
+    "Because lorries cannot see you",
+    "Because traffic travels faster, so you have less time to react"
+   ],
+   "correcta": 3,
+   "explicacion": "Motorway traffic is usually faster, so you have less time to react.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 254,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  },
+  {
+   "id": "gb-lote4-004",
+   "tema": "motorways",
+   "enunciado": "You pass amber flashing lights on a motorway. What should you do?",
+   "opciones": [
+    "Change lanes immediately",
+    "Leave at the next exit",
+    "Switch on your hazard lights",
+    "Reduce your speed and be prepared for a hazard"
+   ],
+   "correcta": 3,
+   "explicacion": "Amber flashing lights warn of a hazard. Slow down and only speed up after a non-flashing signal, the national limit or 'END'.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 257,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  },
+  {
+   "id": "gb-lote4-005",
+   "tema": "motorways",
+   "enunciado": "A sign above your lane shows a red 'X'. What does it mean?",
+   "opciones": [
+    "The lane is closed and you MUST NOT drive in it",
+    "The lane is for buses",
+    "You may use the lane with care",
+    "The speed limit has ended"
+   ],
+   "correcta": 0,
+   "explicacion": "A red X or red flashing lights mean the lane is closed. You must not drive in it.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 258,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  },
+  {
+   "id": "gb-lote4-006",
+   "tema": "motorways",
+   "enunciado": "The left lane is shown closed at an exit slip road. What does this mean?",
+   "opciones": [
+    "You may still use the exit carefully",
+    "Only lorries may exit",
+    "Use the hard shoulder to exit",
+    "The exit cannot be used"
+   ],
+   "correcta": 3,
+   "explicacion": "Where the left lane is closed at an exit slip road, that exit cannot be used.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 258,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  },
+  {
+   "id": "gb-lote4-007",
+   "tema": "motorways",
+   "enunciado": "You are joining a motorway from a slip road. What should you do?",
+   "opciones": [
+    "Give priority to traffic already on the motorway and match your speed",
+    "Expect traffic to move over for you",
+    "Stop at the end of the slip road",
+    "Join straight into the middle lane"
+   ],
+   "correcta": 0,
+   "explicacion": "Give priority to motorway traffic, match your speed to the left-hand lane and don't cross solid white lines or use the hard shoulder.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 259,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  },
+  {
+   "id": "gb-lote4-008",
+   "tema": "motorways",
+   "enunciado": "After joining a motorway, when should you consider overtaking?",
+   "opciones": [
+    "Immediately",
+    "Only after the next junction",
+    "After staying in the left lane long enough to adjust to the speed of traffic",
+    "Never on the first mile"
+   ],
+   "correcta": 2,
+   "explicacion": "Remain in the left lane long enough to adjust to the speed of traffic first.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 259,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  },
+  {
+   "id": "gb-lote4-009",
+   "tema": "motorways",
+   "enunciado": "A sign shows a speed limit inside a red circle over your lane. What does it mean?",
+   "opciones": [
+    "A mandatory limit you MUST NOT exceed",
+    "Advisory speed",
+    "Minimum speed",
+    "Speed for lorries only"
+   ],
+   "correcta": 0,
+   "explicacion": "You must not exceed a speed limit displayed within a red circle.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 261,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  },
+  {
+   "id": "gb-lote4-010",
+   "tema": "motorways",
+   "enunciado": "You have missed your exit on a motorway. What should you do?",
+   "opciones": [
+    "Reverse along the hard shoulder",
+    "Carry on to the next exit",
+    "Do a U-turn through the central reservation",
+    "Stop and wait for help"
+   ],
+   "correcta": 1,
+   "explicacion": "You must not reverse, cross the central reservation or drive against the traffic. Carry on to the next exit.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 263,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  },
+  {
+   "id": "gb-lote4-011",
+   "tema": "motorways",
+   "enunciado": "Which lane should you normally use on a motorway?",
+   "opciones": [
+    "The middle lane",
+    "The right lane",
+    "Any lane",
+    "The left lane unless overtaking"
+   ],
+   "correcta": 3,
+   "explicacion": "Keep in the left lane unless overtaking, and return to it when it is safe.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 264,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  },
+  {
+   "id": "gb-lote4-012",
+   "tema": "motorways",
+   "enunciado": "You are in the left lane and see a recovery vehicle stopped on the hard shoulder. What should you do if it is safe?",
+   "opciones": [
+    "Keep to the left",
+    "Sound your horn",
+    "Move into the adjacent lane to give more space",
+    "Slow to 30 mph"
+   ],
+   "correcta": 2,
+   "explicacion": "If safe, move into the adjacent lane to create more space for people and stopped vehicles.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 264,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  },
+  {
+   "id": "gb-lote4-013",
+   "tema": "motorways",
+   "enunciado": "On a motorway, on which side should you overtake?",
+   "opciones": [
+    "The right only",
+    "The left",
+    "Either side",
+    "The hard shoulder side"
+   ],
+   "correcta": 0,
+   "explicacion": "Overtake only on the right, after checking mirrors and the blind spot.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 267,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  },
+  {
+   "id": "gb-lote4-014",
+   "tema": "motorways",
+   "enunciado": "In congested conditions, traffic in your left lane is moving faster than the lane on your right. What may you do?",
+   "opciones": [
+    "Move left to overtake",
+    "Keep up with traffic in your lane, even if you pass traffic on your right",
+    "Weave between lanes",
+    "Use the hard shoulder"
+   ],
+   "correcta": 1,
+   "explicacion": "Do not move left to overtake, but in congestion you may keep up with your lane even if it passes traffic on your right.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 268,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  },
+  {
+   "id": "gb-lote4-015",
+   "tema": "motorways",
+   "enunciado": "Where the hard shoulder is used as an extra lane, when may you drive on it?",
+   "opciones": [
+    "Whenever traffic is heavy",
+    "When it has a red X",
+    "At night only",
+    "Only when a speed limit is shown above it"
+   ],
+   "correcta": 3,
+   "explicacion": "You can only use the hard shoulder as a lane when a speed limit is shown above it. A red X or blank sign means emergencies only.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 269,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  },
+  {
+   "id": "gb-lote4-016",
+   "tema": "motorways",
+   "enunciado": "How are motorway emergency areas marked?",
+   "opciones": [
+    "Blue signs with an orange SOS telephone symbol",
+    "Green signs with a white P",
+    "Red signs with a white cross",
+    "Brown signs"
+   ],
+   "correcta": 0,
+   "explicacion": "Emergency areas have blue signs with an orange SOS telephone symbol and may have orange surfacing.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 270,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  },
+  {
+   "id": "gb-lote4-017",
+   "tema": "motorways",
+   "enunciado": "May you stop on the hard shoulder to make a phone call?",
+   "opciones": [
+    "Yes, if it is quick",
+    "No, except in an emergency",
+    "Yes, with hazard lights on",
+    "Only for work calls"
+   ],
+   "correcta": 1,
+   "explicacion": "Do not stop on any part of a motorway to make or receive calls, except in an emergency.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 271,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  },
+  {
+   "id": "gb-lote4-018",
+   "tema": "motorways",
+   "enunciado": "May you pick up a hitchhiker on a motorway?",
+   "opciones": [
+    "Yes, on the hard shoulder",
+    "No, except in an emergency",
+    "Yes, at a slip road",
+    "Only with hazard lights on"
+   ],
+   "correcta": 1,
+   "explicacion": "You must not pick up or set down anyone on a motorway, except in an emergency.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 272,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  },
+  {
+   "id": "gb-lote4-019",
+   "tema": "motorways",
+   "enunciado": "When should you move into the left-hand lane to leave a motorway?",
+   "opciones": [
+    "Well before reaching your exit",
+    "At the last moment",
+    "On the slip road",
+    "Just after the 100-yard marker"
+   ],
+   "correcta": 0,
+   "explicacion": "Move into the left-hand lane well before your exit and signal left in good time.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 273,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  },
+  {
+   "id": "gb-lote4-020",
+   "tema": "motorways",
+   "enunciado": "You have just left a motorway. What should you be aware of?",
+   "opciones": [
+    "Other drivers will slow for you",
+    "Your speed may be higher than you think",
+    "Your brakes will be cold",
+    "You should speed up"
+   ],
+   "correcta": 1,
+   "explicacion": "After the motorway 50 mph may feel like 30 mph. Check your speedometer and slow down.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "The Highway Code",
+    "id": "HC",
+    "articulo": 274,
+    "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273"
+   }
+  }
+ ],
+ "cita": "Rule"
+}

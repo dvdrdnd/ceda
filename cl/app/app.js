@@ -6,11 +6,14 @@ const guardar = () => { try { localStorage.setItem(CLAVE, JSON.stringify(estado)
 const $ = s => document.querySelector(s);
 const vista = $('#vista');
 let banco, sesion = null;
-const NUEVAS_DIA = 25, TAM_SESION = 20;
+const TAM_SESION = 20;
 const hoy = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; };
 const diasHastaExamen = () => estado.examen ? Math.ceil((new Date(estado.examen+'T00:00') - new Date(hoy()+'T00:00'))/86400000) : null;
 const esc = t => t.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const art = a => /^anexo/i.test(String(a)) ? esc(String(a)).replace(/^a/,'A') : `Artículo ${esc(String(a))}`;
+let T = TEXTOS.es;
+const art = a => /^anexo/i.test(String(a)) ? esc(String(a)).replace(/^a/,'A') : `${esc(banco.cita||T.art)} ${esc(String(a))}`;
+const cita = f => `${art(f.articulo)} ${T.de} <a href="${f.url}" target="_blank" rel="noopener">${esc(f.norma)}</a>`;
+const LETRAS = 'ABCDE';
 const barajar = a => { a = a.slice(); for (let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; };
 
 // Probabilidad de acertar cada pregunta ahora: memoria si ya se vio; si no, una estimación por tema.
@@ -38,7 +41,7 @@ function pendientes() {
 }
 function nuevasDisponibles() {
   if (estado.nuevasHoy.dia !== hoy()) estado.nuevasHoy = {dia: hoy(), n: 0};
-  return Math.max(0, NUEVAS_DIA - estado.nuevasHoy.n);
+  return Math.max(0, Premium.nuevasDia() - estado.nuevasHoy.n);
 }
 
 function inicio() {
@@ -53,32 +56,33 @@ function inicio() {
     const m = Math.round(qs.reduce((a,p)=>a+(FSRS.retenibilidad(estado.tarjetas[p.id])||0),0)/qs.length*100);
     return {n, total: qs.length, v, m}; });
   const tablaTemas = vistas
-    ? `<table><thead><tr><th>Tema</th><th class="num">Vistas</th><th class="num">Dominio</th></tr></thead><tbody>${temas.sort((x,y)=>x.m-y.m).map(t=>`<tr class="${t.v&&t.m<60?'flojo':''}"><td>${esc(t.n)}</td><td class="num">${t.v}/${t.total}</td><td class="num">${t.m} %</td></tr>`).join('')}</tbody></table><p class="nota">Ordenados de más flojo a más seguro.</p>`
-    : `<details><summary>${temas.length} temas, ${N} preguntas</summary><ul class="indice">${temas.map(t=>`<li><span>${esc(t.n)}</span><span class="num">${t.total}</span></li>`).join('')}</ul></details>`;
-  const reglas = E.puntos_minimos ? `${E.preguntas} preguntas, ${E.minutos} minutos, ${E.puntos_minimos} puntos de ${E.preguntas+(E.dobles||0)} para aprobar.` : `${E.preguntas} preguntas, ${E.minutos} minutos, ${E.fallos_max} fallos como máximo.`;
+    ? `<table><thead><tr><th>${T.tema}</th><th class="num">${T.c_vistas}</th><th class="num">${T.dominio}</th></tr></thead><tbody>${temas.sort((x,y)=>x.m-y.m).map(t=>`<tr class="${t.v&&t.m<60?'flojo':''}"><td>${esc(t.n)}</td><td class="num">${t.v}/${t.total}</td><td class="num">${t.m} %</td></tr>`).join('')}</tbody></table><p class="nota">${T.orden}</p>`
+    : `<details><summary>${T.ntemas(temas.length,N)}</summary><ul class="indice">${temas.map(t=>`<li><span>${esc(t.n)}</span><span class="num">${t.total}</span></li>`).join('')}</ul></details>`;
+  const reglas = E.dobles ? T.r_puntos(E, E.preguntas+E.dobles) : E.puntos_minimos ? T.r_aciertos(E) : T.r_fallos(E);
   vista.innerHTML = `
   <div class="dia">
-    <span class="clave"><b>${hayHoy ? sesion.cola.length : 0}</b>para hoy</span>
-    <span><b>${vistas}</b>de ${N} vistas</span>
-    ${prob!=null ? `<span><b>${prob} %</b>aprobarías hoy</span>` : ''}
-    ${dias!=null && dias>0 ? `<span><b>${dias}</b>${dias===1?'día':'días'} para el examen</span>` : ''}
+    <span class="clave"><b>${hayHoy ? sesion.cola.length : 0}</b>${T.hoy}</span>
+    <span><b>${vistas}</b>${T.vistas(vistas,N)}</span>
+    ${prob!=null ? `<span><b>${prob} %</b>${T.aprob}</span>` : ''}
+    ${dias!=null && dias>0 ? `<span><b>${dias}</b>${T.dias(dias)}</span>` : ''}
   </div>
-  ${hayHoy ? htmlPregunta(true) : `<p class="veredicto">Hoy ya está.</p><p class="nota">Los siguientes repasos aparecerán aquí cuando toque${pend?'':', a partir de mañana'}.</p>`}
+  ${hayHoy ? htmlPregunta(true) : `<p class="veredicto">${T.hecho}</p><p class="nota">${T.luego(!pend)}</p>`}
   <section class="bloque">
-    <h2>Simulacro de examen</h2>
-    <p>${reglas} Como en el examen: una pregunta por pantalla y puedes cambiar respuestas hasta finalizar.</p>
-    ${prob==null ? `<p class="nota">Tras 30 preguntas respondidas verás aquí tu probabilidad de aprobar.</p>` : ''}
+    <h2>${T.simulacro}</h2>
+    <p>${reglas} ${T.como}</p>
+    ${prob==null ? `<p class="nota">${T.tras30}</p>` : ''}
     ${PAIS==='es' ? '<p class="nota">Practica también con los <a href="https://www.dgt.es/.galleries/enlaces/sede/permisos/test-examen.html" target="_blank" rel="noopener">tests oficiales de la DGT</a>.</p>' : ''}
-    <button class="secundario" id="simulacro">Empezar simulacro</button>
+    ${Premium.puedeSimulacro() ? `<button class="secundario" id="simulacro">${T.empezar}</button>` : `<p class="nota">${T.p_limite}</p>`}
   </section>
   <section class="bloque">
-    <label for="fecha">Fecha de tu examen</label>
+    <label for="fecha">${T.fecha}</label>
     <input type="date" id="fecha" value="${estado.examen||''}" min="${hoy()}">
-    <p class="nota">Con fecha, los repasos se reparten para llegar a ese día con todo fresco.</p>
+    <p class="nota">${T.fecha_n}</p>
   </section>
-  <section class="bloque"><h2>Temario</h2>${tablaTemas}</section>${bloqueInstalar()}`;
+  <section class="bloque"><h2>${T.temario}</h2>${tablaTemas}</section>${Premium.bloque()}${bloqueInstalar()}`;
   if (hayHoy) enlazarOpciones();
-  $('#simulacro').onclick = empezarSimulacro;
+  const bs = $('#simulacro'); if (bs) bs.onclick = empezarSimulacro;
+  Premium.enlazar();
   const bi = $('#instalar'); if (bi) bi.onclick = async () => { if (!avisoInstalar) return; avisoInstalar.prompt(); await avisoInstalar.userChoice; avisoInstalar = null; $('#inst').hidden = true; };
   $('#fecha').onchange = e => { estado.examen = e.target.value || null; guardar(); inicio(); };
 }
@@ -92,6 +96,7 @@ function prepararRepaso() {
 // se puede ir y volver (Anterior, Siguiente o la rejilla de 30 números) y cambiar la respuesta hasta pulsar "Finalizar test".
 function empezarSimulacro() {
   const E = banco.examen.preguntas;
+  Premium.contarSimulacro();
   sesion = { modo:'examen', cola: barajar(banco.preguntas).slice(0, E), i:0, marcadas: Array(E).fill(null), corregido:false, fin: Date.now()+banco.examen.minutos*60000 };
   sesion.peso = sesion.cola.map((_,k) => k < (banco.examen.dobles||0) ? 2 : 1);  // en Chile, 3 preguntas valen doble
   if (banco.examen.dobles) { const orden = barajar(sesion.cola.map((p,k)=>k)); const c = orden.map(k=>sesion.cola[k]), w = orden.map(k=>sesion.peso[k]); sesion.cola = c; sesion.peso = w; }
@@ -103,20 +108,20 @@ function pantallaExamen() {
   const estadoNum = k => fin ? (s.marcadas[k] === s.cola[k].correcta ? 'n-ok' : 'n-mal') : (s.marcadas[k] != null ? 'n-si' : '');
   document.body.classList.add('modo-examen');
   vista.innerHTML = `
-  <div class="ex-cab"><span>${esc(banco.examen.titulo || 'Examen teórico')}</span>${fin ? `<span class="${s.apto?'txt-ok':'txt-mal'}">${s.apto?'APTO':'NO APTO'} · ${banco.examen.puntos_minimos ? `${s.puntos} de ${s.peso.reduce((a,b)=>a+b,0)} puntos (mínimo ${banco.examen.puntos_minimos})` : `${s.fallos} ${s.fallos===1?'fallo':'fallos'}`}</span>` : `<span>Tiempo restante <b id="reloj">${Math.ceil((s.fin-Date.now())/60000)}</b> min <button class="enlace" id="abandonar">Salir</button></span>`}</div>
+  <div class="ex-cab"><span>${esc(banco.examen.titulo || T.titulo_ex)}</span>${fin ? `<span class="${s.apto?'txt-ok':'txt-mal'}">${s.apto?T.apto:T.noapto} · ${banco.examen.dobles ? T.puntos(s.puntos, s.peso.reduce((a,b)=>a+b,0), banco.examen.puntos_minimos) : banco.examen.puntos_minimos ? T.aciertos(s.puntos, s.cola.length, banco.examen.puntos_minimos) : T.fallos(s.fallos)}</span>` : `<span>${T.tiempo} <b id="reloj">${Math.ceil((s.fin-Date.now())/60000)}</b> min <button class="enlace" id="abandonar">${T.salir}</button></span>`}</div>
   <div class="ex-cuerpo">
     ${p.imagen ? `<figure class="ex-img"><img src="${p.imagen}" alt="${esc(p.imagen_alt||'')}"></figure>` : ''}
     <div class="ex-preg">
-      <h2 class="ex-enun"><span class="ex-n">${s.i+1}.</span> ${esc(p.enunciado)}${s.peso[s.i]===2?' <span class="doble">vale doble</span>':''}</h2>
+      <h2 class="ex-enun"><span class="ex-n">${s.i+1}.</span> ${esc(p.enunciado)}${s.peso[s.i]===2?` <span class="doble">${T.doble}</span>`:''}</h2>
       <div class="ex-ops" role="radiogroup">${p.opciones.map((o,k)=>{
         const cls = fin ? (k===p.correcta?'ok':(k===m?'mal':'')) : (k===m?'sel':'');
-        return `<button class="ex-op ${cls}" role="radio" aria-checked="${k===m}" data-k="${k}" ${fin?'disabled':''}><span class="ex-letra">${'ABC'[k]}</span><span>${esc(o)}</span></button>`;}).join('')}</div>
-      ${fin ? `<div class="ex-expl"><p>${m==null?'<b class="txt-mal">Sin contestar.</b> ':''}${esc(p.explicacion)}</p><p class="fuente">${art(p.fuente.articulo)} del <a href="${p.fuente.url}" target="_blank" rel="noopener">${esc(p.fuente.norma)}</a></p></div>` : ''}
-      <div class="ex-nav"><button class="secundario" id="ant" aria-label="Anterior" ${s.i===0?'disabled':''}>←</button><button class="secundario" id="sig">Siguiente →</button>${fin ? '<button class="principal" id="salir">Volver</button>' : '<button class="principal" id="finalizar">Finalizar test</button>'}</div>
+        return `<button class="ex-op ${cls}" role="radio" aria-checked="${k===m}" data-k="${k}" ${fin?'disabled':''}><span class="ex-letra">${LETRAS[k]}</span><span>${esc(o)}</span></button>`;}).join('')}</div>
+      ${fin ? `<div class="ex-expl"><p>${m==null?`<b class="txt-mal">${T.sin}</b> `:''}${esc(p.explicacion)}</p><p class="fuente">${cita(p.fuente)}</p></div>` : ''}
+      <div class="ex-nav"><button class="secundario" id="ant" aria-label="${T.ant}" ${s.i===0?'disabled':''}>←</button><button class="secundario" id="sig">${T.sig}</button>${fin ? `<button class="principal" id="salir">${T.volver}</button>` : `<button class="principal" id="finalizar">${T.finalizar}</button>`}</div>
     </div>
   </div>
-  <nav class="ex-rejilla" aria-label="Preguntas">${s.cola.map((_,k)=>`<button class="ex-num ${estadoNum(k)} ${k===s.i?'actual':''}" data-i="${k}" aria-label="Pregunta ${k+1}">${String(k+1).padStart(2,'0')}</button>`).join('')}</nav>
-  <p class="ex-leyenda">${fin ? '<i class="n-ok"></i> acertada <i class="n-mal"></i> fallada o sin contestar' : '<i class="n-si"></i> contestada <i></i> no contestada'}</p>`;
+  <nav class="ex-rejilla" aria-label="${T.preguntas}">${s.cola.map((_,k)=>`<button class="ex-num ${estadoNum(k)} ${k===s.i?'actual':''}" data-i="${k}" aria-label="${T.pregunta} ${k+1}">${String(k+1).padStart(2,'0')}</button>`).join('')}</nav>
+  <p class="ex-leyenda">${fin ? `<i class="n-ok"></i> ${T.l_ok} <i class="n-mal"></i> ${T.l_mal}` : `<i class="n-si"></i> ${T.l_si} <i></i> ${T.l_no}`}</p>`;
   document.querySelectorAll('.ex-op').forEach(b => b.onclick = () => { s.marcadas[s.i] = +b.dataset.k; pantallaExamen(); });
   document.querySelectorAll('.ex-num').forEach(b => b.onclick = () => { s.i = +b.dataset.i; pantallaExamen(); });
   $('#ant').onclick = () => { if (s.i>0) { s.i--; pantallaExamen(); } };
@@ -137,12 +142,12 @@ function corregir() {
 }
 function htmlPregunta(portada) {
   const p = sesion.cola[sesion.i];
-  sesion.orden = barajar([0,1,2]); sesion.t0 = Date.now();
+  sesion.orden = barajar(p.opciones.map((_,k)=>k)); sesion.t0 = Date.now();
   return `
   ${portada ? `<p class="tema">${esc(banco.temas[p.tema])} · <span class="mono">${sesion.i+1}/${sesion.cola.length}</span></p>`
-            : `<div class="cab"><button class="enlace" id="salir">Salir</button><span class="mono">${String(sesion.i+1).padStart(2,'0')} / ${sesion.cola.length}</span></div><p class="tema">${esc(banco.temas[p.tema])}</p>`}
+            : `<div class="cab"><button class="enlace" id="salir">${T.salir}</button><span class="mono">${String(sesion.i+1).padStart(2,'0')} / ${sesion.cola.length}</span></div><p class="tema">${esc(banco.temas[p.tema])}</p>`}
   <h2 class="enunciado">${esc(p.enunciado)}</h2>
-  <div class="opciones">${sesion.orden.map((o,k)=>`<button class="opcion" data-o="${o}"><span class="letra">${'ABC'[k]}</span><span>${esc(p.opciones[o])}</span></button>`).join('')}</div>
+  <div class="opciones">${sesion.orden.map((o,k)=>`<button class="opcion" data-o="${o}"><span class="letra">${LETRAS[k]}</span><span>${esc(p.opciones[o])}</span></button>`).join('')}</div>
   <div id="resultado" aria-live="polite"></div>`;
 }
 function enlazarOpciones() {
@@ -164,23 +169,30 @@ function responder(p, o, boton) {
   if (bien) sesion.aciertos++; else sesion.cola.push(p);   // las falladas vuelven al final de la sesión
   document.querySelectorAll('.opcion').forEach(b => { b.disabled = true; if (+b.dataset.o === p.correcta) b.classList.add('ok'); });
   if (!bien) boton.classList.add('mal');
-  $('#resultado').innerHTML = `<p class="veredicto ${bien?'txt-ok':'txt-mal'}">${bien?'Correcto.':'No. La buena es la marcada en verde.'}</p><p>${esc(p.explicacion)}</p>
-    <p class="fuente">${art(p.fuente.articulo)} del <a href="${p.fuente.url}" target="_blank" rel="noopener">${esc(p.fuente.norma)}</a></p>
-    <button class="principal" id="sig">Siguiente pregunta</button>`;
+  $('#resultado').innerHTML = `<p class="veredicto ${bien?'txt-ok':'txt-mal'}">${bien?T.bien:T.mal}</p><p>${esc(p.explicacion)}</p>
+    <p class="fuente">${cita(p.fuente)}</p>
+    <button class="principal" id="sig">${T.sig_p}</button>`;
   $('#sig').focus(); $('#sig').onclick = () => { sesion.i++; mostrar(); };
 }
 function finRepaso() {
   const total = sesion.i;
-  vista.innerHTML = `<p class="cifra">${sesion.aciertos}/${total}</p><p>aciertos, contando los reintentos de lo fallado.</p>
-  <p class="nota">Lo fallado vuelve pronto; lo acertado, cada vez más espaciado.</p><button class="principal" id="v">Volver</button>`;
+  vista.innerHTML = `<p class="cifra">${sesion.aciertos}/${total}</p><p>${T.fin}</p>
+  <p class="nota">${T.fin_n}</p><button class="principal" id="v">${T.volver}</button>`;
   $('#v').onclick = inicio;
 }
 let avisoInstalar = null;
 window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); avisoInstalar = e; const b = $('#inst'); if (b) b.hidden = false; });
 function bloqueInstalar() {
   if (matchMedia('(display-mode: standalone)').matches) return '';
-  if (/iphone|ipad|ipod/i.test(navigator.userAgent)) return `<section class="bloque" id="inst"><h2>En el iPhone</h2><p class="nota">En Safari, Compartir y luego «Añadir a pantalla de inicio». Funciona sin conexión.</p></section>`;
-  return `<section class="bloque" id="inst" ${avisoInstalar?'':'hidden'}><h2>En el móvil</h2><p class="nota">Sin tienda de apps. Funciona sin conexión.</p><button class="secundario" id="instalar">Instalar Ceda</button></section>`;
+  if (/iphone|ipad|ipod/i.test(navigator.userAgent)) return `<section class="bloque" id="inst"><h2>${T.ios_t}</h2><p class="nota">${T.ios}</p></section>`;
+  return `<section class="bloque" id="inst" ${avisoInstalar?'':'hidden'}><h2>${T.movil}</h2><p class="nota">${T.movil_n}</p><button class="secundario" id="instalar">${T.instalar}</button></section>`;
 }
 const PERMISO = 'B';
-fetch('banco.json').then(r=>r.json()).then(b => { b.preguntas = b.preguntas.filter(p => p.permisos.includes(PERMISO)); b.temas = Object.fromEntries(Object.entries(b.temas).filter(([k]) => b.preguntas.some(p => p.tema === k))); banco = b; $('#actualizado').textContent = `Preguntas revisadas con la normativa vigente a ${new Date(b.actualizado+'T12:00').toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'})}.`; inicio(); });
+fetch('banco.json').then(r=>r.json()).then(b => {
+  T = TEXTOS[b.idioma || 'es'] || TEXTOS.es; document.documentElement.lang = b.idioma || 'es';
+  b.preguntas = b.preguntas.filter(p => p.permisos.includes(PERMISO));
+  b.temas = Object.fromEntries(Object.entries(b.temas).filter(([k]) => b.preguntas.some(p => p.tema === k)));
+  banco = b;
+  $('#actualizado').textContent = T.revisadas(new Date(b.actualizado+'T12:00').toLocaleDateString(T.locale,{day:'numeric',month:'long',year:'numeric'}));
+  Premium.comprobar().finally(inicio);
+});

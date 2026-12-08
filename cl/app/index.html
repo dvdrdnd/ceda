@@ -4,8 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ceda · Examen teórico clase B de Chile con repetición espaciada</title>
-<meta name="claude:search" content="Aplicación para practicar el examen teórico del permiso de conducir B en España con preguntas tipo test de tres opciones. Repasa con repetición espaciada como Anki, hace simulacros cronometrados de 30 preguntas y calcula la probabilidad de aprobar. Diseño sobrio azul y blanco, como una señal de tráfico.">
-<meta name="description" content="Practica el examen teórico de la licencia clase B de Chile con preguntas actualizadas a la Ley de Tránsito vigente, repasos espaciados y una estimación real de tu probabilidad de aprobar.">
+<meta name="description" content="Practica el examen teórico de la licencia clase B de Chile con preguntas actualizadas a la Ley de Tránsito vigente, repasos espaciados y simulacros como el examen real.">
 <link rel="stylesheet" href="estilo.css">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#0a4ea3">
@@ -14,10 +13,12 @@
 </head>
 <body>
 <header><span class="marca">Ceda</span><span class="permiso">Clase B · Chile</span></header>
-<main id="vista"><p>Cargando preguntas…</p></main>
+<main id="vista"><p>…</p></main>
 <footer><p id="actualizado"></p><p>Preguntas propias redactadas a partir de la Ley de Tránsito publicada por la Biblioteca del Congreso Nacional. No somos CONASET ni ninguna municipalidad; el Libro del Nuevo Conductor oficial es gratuito.</p><p><a href="../../es/legal/">Aviso legal, condiciones y privacidad</a></p></footer>
 <script>window.CEDA_PAIS="cl"</script>
+<script src="textos.js"></script>
 <script src="fsrs.js"></script>
+<script src="premium.js"></script>
 <script src="app.js"></script>
 <script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
 </body>

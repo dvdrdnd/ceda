@@ -1,6 +1,7 @@
 {
  "pais": "CL",
  "nombre_pais": "Chile",
+ "idioma": "es",
  "examen": {
   "titulo": "Examen teórico · Licencia clase B",
   "preguntas": 35,
