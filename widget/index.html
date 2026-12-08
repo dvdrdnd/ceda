@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pregunta del día · Ceda</title><meta name="robots" content="noindex">
+<style>
+@font-face{font-family:Overpass;font-weight:400;src:url(../fuentes/overpass-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Overpass;font-weight:800;src:url(../fuentes/overpass-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:OM;font-weight:600;src:url(../fuentes/overpass-mono-latin-600-normal.woff2) format('woff2')}
+:root{--tinta:#14181f;--suave:#4f5966;--linea:#c9d0d9;--senal:#0a4ea3;--ok:#0f6b37;--okf:#e9f5ee;--mal:#b3261e;--malf:#fcecea}
+*{box-sizing:border-box}body{margin:0;font:400 17px/1.4 Overpass,system-ui,sans-serif;color:var(--tinta);background:#fff}
+.banda{background:var(--senal);color:#fff;padding:10px 16px;font-weight:800;display:flex;justify-content:space-between;gap:8px}
+.banda span{font-weight:400}
+main{padding:16px}h1{font-size:20px;line-height:1.25;margin:0 0 12px}
+button{all:unset;box-sizing:border-box;display:flex;gap:12px;align-items:flex-start;width:100%;min-height:44px;padding:10px 4px;border-top:1px solid var(--linea);cursor:pointer;transition:background .15s}
+button:last-of-type{border-bottom:1px solid var(--linea)}button:hover{background:#f3f5f8}button:focus-visible{outline:3px solid var(--senal);outline-offset:-3px}
+.l{font:600 16px/1 OM,monospace;border:2px solid currentColor;border-radius:4px;min-width:28px;height:28px;display:grid;place-items:center}
+.ok,.ok:hover{background:var(--okf);color:var(--ok)}.mal,.mal:hover{background:var(--malf);color:var(--mal)}button:disabled{cursor:default}
+#sol{margin-top:12px}#sol[hidden]{display:none}.ref{color:var(--suave);font-size:14px}
+a{color:var(--senal);font-weight:800}
+</style></head><body>
+<div class="banda">Pregunta del día <span>Permiso B</span></div>
+<main><h1 id="q">Cargando…</h1><div id="ops" role="group" aria-labelledby="q"></div>
+<div id="sol" hidden aria-live="polite"><p id="exp"></p><p class="ref" id="ref"></p></div>
+<p><a href="https://dvdrdnd.github.io/ceda/es/" target="_blank" rel="noopener">Haz un test completo gratis en Ceda</a></p></main>
+<script>
+fetch('../app/banco.json').then(r=>r.json()).then(b=>{
+  const qs=(b.preguntas||[]).filter(q=>(q.permisos||['B']).includes('B')).sort((a,c)=>a.id<c.id?-1:1);
+  const d=Math.floor(Date.now()/864e5), q=qs[(d*7919)%qs.length];
+  document.getElementById('q').textContent=q.enunciado;
+  const ops=document.getElementById('ops');
+  q.opciones.forEach((o,i)=>{const bt=document.createElement('button');bt.innerHTML='<span class="l">'+'ABCD'[i]+'</span><span></span>';
+    bt.lastChild.textContent=o;bt.onclick=()=>{[...ops.children].forEach((x,j)=>{x.disabled=true;if(j===q.correcta)x.classList.add('ok')});
+      if(i!==q.correcta)bt.classList.add('mal');
+      document.getElementById('exp').textContent=(i===q.correcta?'Correcto. ':'No. ')+(q.explicacion||'');
+      const f=q.fuente||{};document.getElementById('ref').textContent=(f.norma||'')+(f.articulo?', art. '+f.articulo:'');
+      document.getElementById('sol').hidden=false};ops.appendChild(bt)});
+}).catch(()=>{document.getElementById('q').textContent='No se pudo cargar la pregunta.'});
+</script></body></html>
