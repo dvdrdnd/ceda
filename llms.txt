@@ -46,7 +46,7 @@ They are original questions written from The Highway Code (Open Government Licen
 
 ### Are these the official DVSA questions?
 
-No. Ceda is not affiliated with DVSA and does not use its revision question bank; the questions are written from The Highway Code in the same multiple-choice format.
+No. Ceda is not affiliated with DVSA and does not copy its question bank; the questions are written from The Highway Code (Open Government Licence v3.0) in the same multiple-choice format.
 
 ### What is spaced repetition?
 
@@ -82,6 +82,33 @@ Es un método de estudio que te vuelve a preguntar cada pregunta justo antes de 
 ### ¿Cuántas preguntas hay?
 
 52 preguntas repartidas en 8 temas, y 1 test completo con el formato del examen.
+
+## Car (Class C) · California
+
+- Portada: https://dvdrdnd.github.io/ceda/us-ca/
+- Preguntas: 60; tests completos: 1; revisado: 8 December 2026
+- App: https://dvdrdnd.github.io/ceda/us-ca/app/
+- Por temas: https://dvdrdnd.github.io/ceda/us-ca/car/
+
+### How many questions are in the car theory test?
+
+The California Class C knowledge test has 36 multiple-choice questions; you need 30 correct answers to pass.
+
+### Where do Ceda's questions come from?
+
+They are original questions written from the California Vehicle Code. Every answer cites the section it is based on; last reviewed 8 December 2026.
+
+### Are these the official the licensing authority questions?
+
+No. Ceda is not affiliated with the licensing authority and does not copy its question bank; the questions are written from the California Vehicle Code in the same multiple-choice format.
+
+### What is spaced repetition?
+
+A study method that asks you each question again just before you would forget it, like Anki. Ceda uses the FSRS algorithm, so you review less and remember more.
+
+### How many questions are there?
+
+60 questions across 11 topics, and 1 full mock test in the real format.
 
 ## Optional
 
