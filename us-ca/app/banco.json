@@ -1,0 +1,1297 @@
+{
+ "pais": "US-CA",
+ "nombre_pais": "California (USA)",
+ "idioma": "en",
+ "examen": {
+  "titulo": "Class C knowledge test · multiple choice",
+  "preguntas": 36,
+  "minutos": 60,
+  "opciones": 3,
+  "puntos_minimos": 30,
+  "fallos_max": 6
+ },
+ "actualizado": "2026-12-08",
+ "normas": [
+  {
+   "id": "CVC",
+   "nombre": "California Vehicle Code (leginfo.legislature.ca.gov)",
+   "leido": "2026-12-08"
+  }
+ ],
+ "temas": {
+  "speed": "Speed limits",
+  "rightofway": "Right of way",
+  "turns": "Turns and signals",
+  "stops": "Stops, railroads and school buses",
+  "overtaking": "Passing and overtaking",
+  "lanes": "Lanes and following distance",
+  "signals": "Traffic lights and road markings",
+  "parking": "Parking",
+  "alcohol": "Alcohol, drugs and phones",
+  "safety": "Pedestrians, children and lights",
+  "licence": "Permits, collisions and the law"
+ },
+ "preguntas": [
+  {
+   "id": "us-ca-lote1-001",
+   "tema": "speed",
+   "enunciado": "Unless a higher speed is posted, what is the maximum speed on a two-lane, undivided highway?",
+   "opciones": [
+    "55 mph",
+    "45 mph",
+    "65 mph"
+   ],
+   "correcta": 0,
+   "explicacion": "On a two-lane undivided highway the limit is 55 mph unless signs allow a higher speed.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22349",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22349.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-002",
+   "tema": "speed",
+   "enunciado": "Unless otherwise posted, what is the maximum speed limit on most California highways?",
+   "opciones": [
+    "55 mph",
+    "70 mph",
+    "65 mph"
+   ],
+   "correcta": 2,
+   "explicacion": "No one may drive faster than 65 mph on a highway, except where a higher limit is set and posted.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22349",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22349.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-003",
+   "tema": "speed",
+   "enunciado": "What is the highest speed limit that may be posted on some California highways?",
+   "opciones": [
+    "70 mph",
+    "65 mph",
+    "75 mph"
+   ],
+   "correcta": 0,
+   "explicacion": "Where it is found safe and signs are posted, the limit can be raised to 70 mph.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22356",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22356.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-004",
+   "tema": "speed",
+   "enunciado": "The posted limit is 65 mph but there is heavy fog. What does the basic speed law require?",
+   "opciones": [
+    "Drive no faster than is safe for the conditions",
+    "You may drive at 65 mph",
+    "Drive at least 55 mph to keep up with traffic"
+   ],
+   "correcta": 0,
+   "explicacion": "Never drive faster than is reasonable or prudent for weather, visibility, traffic and the road, even below the posted limit.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22350",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22350.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-005",
+   "tema": "speed",
+   "enunciado": "What can happen the first time you are convicted of driving over 100 mph?",
+   "opciones": [
+    "Only a warning",
+    "Automatic jail for one year",
+    "A fine of up to $500 and your licence may be suspended for up to 30 days"
+   ],
+   "correcta": 2,
+   "explicacion": "Over 100 mph is punishable by a fine of up to $500, and the court may suspend the licence for up to 30 days.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22348",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22348.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-006",
+   "tema": "speed",
+   "enunciado": "You approach a railroad crossing and cannot see 400 feet down the tracks in both directions. What is the speed limit in the last 100 feet?",
+   "opciones": [
+    "10 mph",
+    "15 mph",
+    "25 mph"
+   ],
+   "correcta": 1,
+   "explicacion": "The limit is 15 mph within 100 feet of a crossing when you cannot see 400 feet each way along the tracks.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22352",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22352.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-007",
+   "tema": "speed",
+   "enunciado": "What is the speed limit in any alley, unless otherwise posted?",
+   "opciones": [
+    "20 mph",
+    "25 mph",
+    "15 mph"
+   ],
+   "correcta": 2,
+   "explicacion": "The prima facie limit in any alley is 15 mph.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22352",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22352.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-008",
+   "tema": "speed",
+   "enunciado": "Within 100 feet of an intersection where you cannot see 100 feet along the cross street (a blind intersection), the limit is:",
+   "opciones": [
+    "10 mph",
+    "15 mph",
+    "25 mph"
+   ],
+   "correcta": 1,
+   "explicacion": "A blind intersection has a 15 mph limit within the last 100 feet, unless controlled by signals or stop or yield signs.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22352",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22352.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-009",
+   "tema": "speed",
+   "enunciado": "Unless otherwise posted, what is the speed limit in a business or residence district?",
+   "opciones": [
+    "30 mph",
+    "35 mph",
+    "25 mph"
+   ],
+   "correcta": 2,
+   "explicacion": "The prima facie limit in business and residence districts is 25 mph.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22352",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22352.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-010",
+   "tema": "rightofway",
+   "enunciado": "Two vehicles reach an uncontrolled intersection at the same time from different roads. Who must yield?",
+   "opciones": [
+    "The driver on the right yields to the driver on the left",
+    "The larger vehicle yields",
+    "The driver on the left yields to the driver on the right"
+   ],
+   "correcta": 2,
+   "explicacion": "When two vehicles arrive at the same time, the driver on the left yields to the driver on the right.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21800",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21800.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-011",
+   "tema": "rightofway",
+   "enunciado": "You are at an intersection with no signals and another car has already entered it. What should you do?",
+   "opciones": [
+    "Go first if you are on the larger road",
+    "Sound your horn and continue",
+    "Yield to the car already in the intersection"
+   ],
+   "correcta": 2,
+   "explicacion": "Yield to any vehicle that has already entered the intersection from a different road.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21800",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21800.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-012",
+   "tema": "rightofway",
+   "enunciado": "Your road ends at a T-intersection with a through road. Who has the right of way?",
+   "opciones": [
+    "You, as you arrived first",
+    "Traffic on the through (continuing) road",
+    "Whoever is on the right"
+   ],
+   "correcta": 1,
+   "explicacion": "At a terminating highway, drivers yield to traffic on the continuing highway.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21800",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21800.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-013",
+   "tema": "rightofway",
+   "enunciado": "You want to turn left at an intersection. What must you do?",
+   "opciones": [
+    "Go first because you signalled",
+    "Turn before oncoming traffic arrives at any cost",
+    "Yield to oncoming vehicles close enough to be a hazard"
+   ],
+   "correcta": 2,
+   "explicacion": "Before turning left or making a U-turn, yield to oncoming traffic close enough to be a hazard.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21801",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21801.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-014",
+   "tema": "rightofway",
+   "enunciado": "What must you do at a stop sign before entering the intersection?",
+   "opciones": [
+    "Slow down and look",
+    "Stop only if traffic is present",
+    "Stop, then yield to traffic close enough to be a hazard"
+   ],
+   "correcta": 2,
+   "explicacion": "Stop as required, then yield to vehicles that are approaching close enough to be a hazard.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21802",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21802.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-015",
+   "tema": "rightofway",
+   "enunciado": "You are leaving a private driveway onto a public road. Who has the right of way?",
+   "opciones": [
+    "All traffic on the road that is close enough to be a hazard",
+    "You, because you are already moving",
+    "Vehicles coming from your right only"
+   ],
+   "correcta": 0,
+   "explicacion": "When entering a highway from any private road or driveway, yield to all traffic close enough to be a hazard.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21804",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21804.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-016",
+   "tema": "rightofway",
+   "enunciado": "An ambulance with siren and red lamp approaches from behind. What must you do?",
+   "opciones": [
+    "Speed up to clear the road",
+    "Stop immediately in your lane",
+    "Move to the right edge of the road, clear of any intersection, and stop until it passes"
+   ],
+   "correcta": 2,
+   "explicacion": "Yield, drive to the right-hand edge clear of any intersection and stop until the emergency vehicle has passed.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21806",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21806.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-017",
+   "tema": "rightofway",
+   "enunciado": "An emergency vehicle approaches with siren on while you are in an intersection. What should you do?",
+   "opciones": [
+    "Continue through the intersection, then pull to the right and stop",
+    "Stop in the middle of the intersection",
+    "Reverse out of the intersection"
+   ],
+   "correcta": 0,
+   "explicacion": "Stop clear of any intersection: drive through it first, then pull right and stop.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21806",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21806.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-018",
+   "tema": "rightofway",
+   "enunciado": "At a marked equestrian crossing, you must:",
+   "opciones": [
+    "Yield to any horseback rider crossing",
+    "Sound the horn to warn the horse",
+    "Pass at walking speed only"
+   ],
+   "correcta": 0,
+   "explicacion": "Drivers must yield to horseback riders at an equestrian crossing.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21805",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21805.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-019",
+   "tema": "turns",
+   "enunciado": "How should you make a right turn?",
+   "opciones": [
+    "From the centre of the road",
+    "From the left lane",
+    "As close as practicable to the right-hand curb or edge"
+   ],
+   "correcta": 2,
+   "explicacion": "Both the approach and the right turn are made as close as practicable to the right curb or edge of the roadway.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22100",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22100.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-020",
+   "tema": "turns",
+   "enunciado": "When turning, you must signal continuously for at least the last:",
+   "opciones": [
+    "100 feet",
+    "50 feet",
+    "200 feet"
+   ],
+   "correcta": 0,
+   "explicacion": "A turn signal must be given continuously during the last 100 feet before the turn.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22108",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22108.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-021",
+   "tema": "turns",
+   "enunciado": "When must you signal before turning or changing lanes?",
+   "opciones": [
+    "Only if a police car is present",
+    "Whenever another driver may be affected by your movement",
+    "Only at night"
+   ],
+   "correcta": 1,
+   "explicacion": "Turn or move right or left only when safe, and signal whenever any other vehicle may be affected.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22107",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22107.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-022",
+   "tema": "turns",
+   "enunciado": "Before stopping or suddenly slowing down, you should:",
+   "opciones": [
+    "Signal to the drivers behind you",
+    "Switch on hazard lights",
+    "Sound your horn"
+   ],
+   "correcta": 0,
+   "explicacion": "Do not stop or suddenly slow without first signalling to drivers behind, when there is an opportunity.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22109",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22109.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-023",
+   "tema": "turns",
+   "enunciado": "Your turn signal lamps stop working. What should you do?",
+   "opciones": [
+    "Do not signal",
+    "Use hand-and-arm signals",
+    "Flash your headlights"
+   ],
+   "correcta": 1,
+   "explicacion": "If signal lamps are not working, give hand-and-arm signals.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22110",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22110.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-024",
+   "tema": "turns",
+   "enunciado": "You will turn right where there is a bicycle lane. What should you do?",
+   "opciones": [
+    "Turn from the traffic lane, crossing the bike lane at the corner",
+    "Never enter the bike lane",
+    "Move into the bike lane before turning, when safe"
+   ],
+   "correcta": 2,
+   "explicacion": "To cross a bike lane to turn, drive into the bicycle lane before making the turn, then turn as close as practicable to the curb.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21717",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21717.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-025",
+   "tema": "turns",
+   "enunciado": "Before backing up, you must make sure:",
+   "opciones": [
+    "The engine is warm",
+    "It can be done with reasonable safety",
+    "Your hazard lights are on"
+   ],
+   "correcta": 1,
+   "explicacion": "Do not start a parked vehicle or back up unless it can be done with reasonable safety.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22106",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22106.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-026",
+   "tema": "stops",
+   "enunciado": "At a stop sign with a marked limit line, where should you stop?",
+   "opciones": [
+    "At the limit line",
+    "After the crosswalk",
+    "In the middle of the intersection"
+   ],
+   "correcta": 0,
+   "explicacion": "Stop at the limit line; if there is none, before the crosswalk; if there is no crosswalk, at the entrance to the intersection.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22450",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22450.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-027",
+   "tema": "stops",
+   "enunciado": "At a stop sign with no limit line and no crosswalk, where should you stop?",
+   "opciones": [
+    "10 feet into the intersection",
+    "Only where you can see traffic",
+    "At the entrance to the intersection"
+   ],
+   "correcta": 2,
+   "explicacion": "Without a limit line or crosswalk, stop at the entrance to the intersecting roadway.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22450",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22450.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-028",
+   "tema": "stops",
+   "enunciado": "A railroad crossing signal is flashing. How far from the nearest rail must you stop?",
+   "opciones": [
+    "At least 15 feet",
+    "At least 5 feet",
+    "At least 50 feet"
+   ],
+   "correcta": 0,
+   "explicacion": "Stop within 50 feet but not less than 15 feet from the nearest rail while signals warn of a train.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22451",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22451.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-029",
+   "tema": "stops",
+   "enunciado": "The gate at a railroad crossing is down but no train is visible. What should you do?",
+   "opciones": [
+    "Wait; never drive through, around or under a closed gate",
+    "Drive carefully around the gate",
+    "Drive under it if it is partly raised"
+   ],
+   "correcta": 0,
+   "explicacion": "No driver may go through, around or under any railroad gate while it is closed.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22451",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22451.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-030",
+   "tema": "stops",
+   "enunciado": "A school bus ahead has flashing red lights and its stop arm out. You are behind it. What must you do?",
+   "opciones": [
+    "Stop and stay stopped until the red lights stop flashing",
+    "Pass slowly on the left",
+    "Stop only if children are visible"
+   ],
+   "correcta": 0,
+   "explicacion": "Stop and remain stopped as long as the red lights are flashing.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22454",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22454.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-031",
+   "tema": "stops",
+   "enunciado": "On a two-lane road, an oncoming school bus stops with red lights flashing. What must you do?",
+   "opciones": [
+    "Continue, as it is in the other lane",
+    "Sound your horn and pass",
+    "Stop until the red lights stop flashing"
+   ],
+   "correcta": 2,
+   "explicacion": "Drivers from either direction must stop, except on a divided or multi-lane highway when the bus is on the other roadway.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22454",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22454.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-032",
+   "tema": "overtaking",
+   "enunciado": "On which side should you normally pass another vehicle?",
+   "opciones": [
+    "The left, at a safe distance",
+    "The right",
+    "Either side"
+   ],
+   "correcta": 0,
+   "explicacion": "Pass to the left at a safe distance and do not return to the right until safely clear.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21750",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21750.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-033",
+   "tema": "overtaking",
+   "enunciado": "Driving on the left side of the road is NOT allowed when you are within 100 feet of:",
+   "opciones": [
+    "A railroad crossing or an intersection",
+    "A school sign",
+    "A gas station"
+   ],
+   "correcta": 0,
+   "explicacion": "Do not drive left of centre within 100 feet of an intersection or a railroad crossing.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21752",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21752.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-034",
+   "tema": "overtaking",
+   "enunciado": "When is it illegal to drive on the left side of the road to pass?",
+   "opciones": [
+    "On any weekday",
+    "When the car ahead is going 5 mph below the limit",
+    "When approaching a hill crest or curve where your view is obstructed"
+   ],
+   "correcta": 2,
+   "explicacion": "Do not drive left of centre approaching the crest of a grade or a curve where your view is obstructed.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21752",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21752.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-035",
+   "tema": "overtaking",
+   "enunciado": "Another vehicle is passing you on the left. What must you do?",
+   "opciones": [
+    "Speed up",
+    "Move to the left",
+    "Give way to the right and not increase your speed"
+   ],
+   "correcta": 2,
+   "explicacion": "When being overtaken, give way to the right and do not increase speed until the pass is completed.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21753",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21753.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-036",
+   "tema": "overtaking",
+   "enunciado": "When may you pass on the right?",
+   "opciones": [
+    "Whenever the left lane is busy",
+    "Never under any circumstances",
+    "Only when it can be done safely, and never by driving off the paved roadway"
+   ],
+   "correcta": 2,
+   "explicacion": "Passing on the right is allowed only when safe, and never by driving off the paved or main-travelled part of the road.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21755",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21755.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-037",
+   "tema": "overtaking",
+   "enunciado": "What is the minimum distance when passing a bicycle in the same direction?",
+   "opciones": [
+    "1 foot",
+    "6 feet",
+    "3 feet"
+   ],
+   "correcta": 2,
+   "explicacion": "The Three Feet for Safety Act requires at least 3 feet between your car and the bicycle. If that is not possible, slow down and pass only when safe.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21760",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21760.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-038",
+   "tema": "lanes",
+   "enunciado": "On a two-way road, where should you normally drive?",
+   "opciones": [
+    "On the right half of the roadway",
+    "In the centre",
+    "On whichever side is smoother"
+   ],
+   "correcta": 0,
+   "explicacion": "Drive on the right half of the roadway, with specific exceptions such as passing.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21650",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21650.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-039",
+   "tema": "lanes",
+   "enunciado": "On a multi-lane highway, you are driving slower than normal traffic. Which lane should you use?",
+   "opciones": [
+    "The far-left lane",
+    "Any lane",
+    "The right-hand lane, or as close as practicable to the right edge"
+   ],
+   "correcta": 2,
+   "explicacion": "Vehicles moving slower than normal traffic must use the right-hand lane or stay as close as practicable to the right edge.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21654",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21654.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-040",
+   "tema": "lanes",
+   "enunciado": "On a road with marked lanes you must:",
+   "opciones": [
+    "Drive as nearly as practical entirely within a single lane",
+    "Straddle lanes to stay visible",
+    "Change lanes every mile"
+   ],
+   "correcta": 0,
+   "explicacion": "Stay within a single lane and do not move from it until you have checked it is safe.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21658",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21658.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-041",
+   "tema": "lanes",
+   "enunciado": "How closely may you follow another vehicle?",
+   "opciones": [
+    "No more closely than is reasonable and prudent",
+    "Two car lengths at any speed",
+    "As close as you like if you are alert"
+   ],
+   "correcta": 0,
+   "explicacion": "Do not follow more closely than is reasonable and prudent, considering speed, traffic and road conditions.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21703",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21703.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-042",
+   "tema": "signals",
+   "enunciado": "The light is green. What must you still do?",
+   "opciones": [
+    "Yield to vehicles and pedestrians lawfully in the intersection or crosswalk",
+    "Drive through without checking",
+    "Wait three seconds"
+   ],
+   "correcta": 0,
+   "explicacion": "A green light lets you proceed, but you must yield to vehicles and pedestrians already lawfully in the intersection or crosswalk.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21451",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21451.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-043",
+   "tema": "signals",
+   "enunciado": "What does a steady yellow light mean?",
+   "opciones": [
+    "The red light is about to appear",
+    "Speed up to beat the red",
+    "Stop only if a police car is present"
+   ],
+   "correcta": 0,
+   "explicacion": "A steady yellow warns that the green is ending and a red signal will follow.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21452",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21452.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-044",
+   "tema": "signals",
+   "enunciado": "Can you turn right on a steady red light?",
+   "opciones": [
+    "Yes, after stopping, unless a sign prohibits it",
+    "Never",
+    "Yes, without stopping"
+   ],
+   "correcta": 0,
+   "explicacion": "After stopping, you may turn right on red, yielding to others, unless a sign prohibits it.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21453",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21453.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-045",
+   "tema": "signals",
+   "enunciado": "Can you turn left on a steady red light?",
+   "opciones": [
+    "Never",
+    "Yes, from a one-way street onto a one-way street, after stopping and unless prohibited",
+    "Yes, onto any street"
+   ],
+   "correcta": 1,
+   "explicacion": "A left turn on red is allowed only from a one-way street onto a one-way street, after stopping, unless a sign prohibits it.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21453",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21453.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-046",
+   "tema": "signals",
+   "enunciado": "What do two solid yellow lines in the centre of the road mean?",
+   "opciones": [
+    "Do not drive to the left of them",
+    "You may pass if it is safe",
+    "Lane for left turns only"
+   ],
+   "correcta": 0,
+   "explicacion": "Do not drive to the left of double solid yellow lines, except for certain left turns.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21460",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21460.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-047",
+   "tema": "signals",
+   "enunciado": "There is a solid and a broken yellow line, and the broken line is on your side. What may you do?",
+   "opciones": [
+    "Never cross it",
+    "Cross it only at night",
+    "Cross it to pass when safe"
+   ],
+   "correcta": 2,
+   "explicacion": "Where one of the double lines is broken, drivers on the broken-line side may cross it to pass when safe.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21460",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21460.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-048",
+   "tema": "parking",
+   "enunciado": "When parking parallel to a curb, your right wheels must be within:",
+   "opciones": [
+    "6 inches",
+    "18 inches",
+    "24 inches"
+   ],
+   "correcta": 1,
+   "explicacion": "Park with the right-hand wheels parallel to and within 18 inches of the curb.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22502",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22502.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-049",
+   "tema": "parking",
+   "enunciado": "Where are you never allowed to stop or park (except to avoid conflict with traffic or when directed)?",
+   "opciones": [
+    "In an intersection or on a crosswalk",
+    "Next to a green curb",
+    "On a residential street"
+   ],
+   "correcta": 0,
+   "explicacion": "Stopping or parking in an intersection or on a crosswalk is prohibited.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22500",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22500.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-050",
+   "tema": "parking",
+   "enunciado": "When may you park in a space marked for disabled persons?",
+   "opciones": [
+    "For up to 5 minutes",
+    "Only with a valid disabled person placard or plate",
+    "Whenever the lot is full"
+   ],
+   "correcta": 1,
+   "explicacion": "Only vehicles displaying a disabled person placard or special plate may park in these spaces.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "22507.8",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=22507.8.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-051",
+   "tema": "alcohol",
+   "enunciado": "At what blood alcohol concentration is it illegal for an adult (21 or over) to drive?",
+   "opciones": [
+    "0.05%",
+    "0.08% or more",
+    "0.10% or more"
+   ],
+   "correcta": 1,
+   "explicacion": "It is unlawful to drive with 0.08% or more alcohol in the blood, or while under the influence at any level.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "23152",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=23152.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-052",
+   "tema": "alcohol",
+   "enunciado": "For a driver under 21, what blood alcohol level is against the law?",
+   "opciones": [
+    "0.01% or more",
+    "0.05% or more",
+    "0.08% or more"
+   ],
+   "correcta": 0,
+   "explicacion": "Under 21, a blood alcohol concentration of 0.01% or more is an offence.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "23136",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=23136.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-053",
+   "tema": "alcohol",
+   "enunciado": "How may you use a mobile phone while driving?",
+   "opciones": [
+    "Holding it if you drive slowly",
+    "Only in a hands-free way, not holding or operating it in your hand",
+    "Freely at red lights"
+   ],
+   "correcta": 1,
+   "explicacion": "Do not hold or operate a handheld phone while driving; it must be mounted and used hands-free.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "23123.5",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=23123.5.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-054",
+   "tema": "safety",
+   "enunciado": "A pedestrian is crossing at an intersection with no painted crosswalk. What must you do?",
+   "opciones": [
+    "Continue, as there are no markings",
+    "Sound your horn",
+    "Yield the right of way to the pedestrian"
+   ],
+   "correcta": 2,
+   "explicacion": "Yield to pedestrians in any marked crosswalk or in any unmarked crosswalk at an intersection.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "21950",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=21950.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-055",
+   "tema": "safety",
+   "enunciado": "A child under 8 years old must normally ride:",
+   "opciones": [
+    "In a rear seat, secured in a child restraint system",
+    "In the front seat with an adult belt",
+    "Anywhere, if the trip is short"
+   ],
+   "correcta": 0,
+   "explicacion": "Children under 8 must be secured in a child passenger restraint system in a rear seat, with limited exceptions.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "27360",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=27360.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-056",
+   "tema": "safety",
+   "enunciado": "When must you dim your high beams for an oncoming vehicle?",
+   "opciones": [
+    "Within 1,000 feet",
+    "Within 200 feet",
+    "Within 500 feet"
+   ],
+   "correcta": 2,
+   "explicacion": "Dim your lights within 500 feet of an oncoming vehicle.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "24409",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=24409.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-057",
+   "tema": "safety",
+   "enunciado": "When following another vehicle at night, you must use low beams within:",
+   "opciones": [
+    "100 feet",
+    "600 feet",
+    "300 feet"
+   ],
+   "correcta": 2,
+   "explicacion": "Use low beams when within 300 feet of the vehicle ahead.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "24409",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=24409.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-058",
+   "tema": "licence",
+   "enunciado": "You are involved in a collision in which someone is injured. What must you do?",
+   "opciones": [
+    "Leave and call the police later",
+    "Stop only if it was your fault",
+    "Stop immediately at the scene"
+   ],
+   "correcta": 2,
+   "explicacion": "A driver involved in an injury or fatal collision must stop at the scene and fulfil the legal duties.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "20001",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=20001.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-059",
+   "tema": "licence",
+   "enunciado": "A driver with an instruction permit must be accompanied by:",
+   "opciones": [
+    "Any licensed driver aged 18 or over",
+    "Any passenger",
+    "A licensed adult aged 25 or over (or a parent, guardian or instructor)"
+   ],
+   "correcta": 2,
+   "explicacion": "Permit holders drive with a licensed parent, guardian, spouse, instructor or adult aged 25 or over.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "12814.6",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12814.6.&lawCode=VEH"
+   }
+  },
+  {
+   "id": "us-ca-lote1-060",
+   "tema": "licence",
+   "enunciado": "How long must a minor hold an instruction permit before taking the driving test?",
+   "opciones": [
+    "1 month",
+    "6 months",
+    "1 year"
+   ],
+   "correcta": 1,
+   "explicacion": "A minor must hold the instruction permit for at least six months.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "California Vehicle Code",
+    "id": "CVC",
+    "articulo": "12814.6",
+    "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?sectionNum=12814.6.&lawCode=VEH"
+   }
+  }
+ ],
+ "cita": "Section"
+}

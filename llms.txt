@@ -1,0 +1,89 @@
+# Ceda
+
+> Tests teóricos del carné de conducir con preguntas propias redactadas a partir de la ley vigente de cada país, repetición espaciada (FSRS) y simulacros con el formato del examen real. Cada respuesta cita su artículo o regla.
+
+## Permiso B · España
+
+- Portada: https://dvdrdnd.github.io/ceda/es/
+- Preguntas: 233; tests completos: 7; revisado: 8 de diciembre de 2026
+- App: https://dvdrdnd.github.io/ceda/app/
+- Por temas: https://dvdrdnd.github.io/ceda/es/permiso-b/
+
+### ¿Cuántas preguntas tiene el examen teórico del permiso B?
+
+El examen teórico del permiso B en España tiene 30 preguntas de tres opciones, dura 30 minutos y se aprueba con 3 fallos como máximo.
+
+### ¿De dónde salen las preguntas de Ceda?
+
+Son preguntas propias redactadas a partir de la ley vigente (Reglamento General de Circulación (RD 1428/2003); Texto refundido de la Ley de Tráfico (RDL 6/2015); Reglamento General de Conductores (RD 818/2009); Inspección técnica de vehículos (RD 920/2017); Ley de responsabilidad civil y seguro en la circulación (RDL 8/2004)). Cada respuesta cita el artículo en que se basa y se revisan cuando cambia la norma; última revisión: 8 de diciembre de 2026.
+
+### ¿Son las preguntas oficiales de la DGT?
+
+No. Ceda no tiene relación con la DGT y no copia sus bancos de preguntas: redacta preguntas nuevas con el mismo formato y temario.
+
+### ¿Qué es la repetición espaciada?
+
+Es un método de estudio que te vuelve a preguntar cada pregunta justo antes de que la olvides, como Anki. Ceda usa el algoritmo FSRS, así que repasas menos y recuerdas más.
+
+### ¿Cuántas preguntas hay?
+
+233 preguntas repartidas en 25 temas, y 7 test completos con el formato del examen.
+
+## Car · Great Britain
+
+- Portada: https://dvdrdnd.github.io/ceda/gb/
+- Preguntas: 147; tests completos: 2; revisado: 8 December 2026
+- App: https://dvdrdnd.github.io/ceda/gb/app/
+- Por temas: https://dvdrdnd.github.io/ceda/gb/car/
+
+### How many questions are in the car theory test?
+
+The car theory test in Great Britain has 50 multiple-choice questions in 57 minutes; the pass mark is 43. It also has a hazard perception part, which Ceda does not cover.
+
+### Where do Ceda's questions come from?
+
+They are original questions written from The Highway Code (Open Government Licence v3.0). Every answer cites the rule it is based on; last reviewed 8 December 2026.
+
+### Are these the official DVSA questions?
+
+No. Ceda is not affiliated with DVSA and does not use its revision question bank; the questions are written from The Highway Code in the same multiple-choice format.
+
+### What is spaced repetition?
+
+A study method that asks you each question again just before you would forget it, like Anki. Ceda uses the FSRS algorithm, so you review less and remember more.
+
+### How many questions are there?
+
+147 questions across 12 topics, and 2 full mock tests in the real format.
+
+## Clase B · Chile
+
+- Portada: https://dvdrdnd.github.io/ceda/cl/
+- Preguntas: 52; tests completos: 1; revisado: 8 de diciembre de 2026
+- App: https://dvdrdnd.github.io/ceda/cl/app/
+- Por temas: https://dvdrdnd.github.io/ceda/cl/clase-b/
+
+### ¿Cuántas preguntas tiene el examen teórico de la clase B en Chile?
+
+El examen teórico de la licencia clase B en Chile tiene 35 preguntas en 45 minutos; 3 de ellas valen doble y se aprueba con 33 de 38 puntos.
+
+### ¿De dónde salen las preguntas de Ceda?
+
+Son preguntas propias redactadas a partir de la ley vigente (Ley de Tránsito (DFL 1 de 2007, Ley 18.290)). Cada respuesta cita el artículo en que se basa y se revisan cuando cambia la norma; última revisión: 8 de diciembre de 2026.
+
+### ¿Son las preguntas oficiales de CONASET?
+
+No. Ceda no tiene relación con CONASET y no copia sus bancos de preguntas: redacta preguntas nuevas con el mismo formato y temario.
+
+### ¿Qué es la repetición espaciada?
+
+Es un método de estudio que te vuelve a preguntar cada pregunta justo antes de que la olvides, como Anki. Ceda usa el algoritmo FSRS, así que repasas menos y recuerdas más.
+
+### ¿Cuántas preguntas hay?
+
+52 preguntas repartidas en 8 temas, y 1 test completo con el formato del examen.
+
+## Optional
+
+- Sitemap: https://dvdrdnd.github.io/ceda/sitemap.xml
+- Aviso legal: https://dvdrdnd.github.io/ceda/es/legal/
