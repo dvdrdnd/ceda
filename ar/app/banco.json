@@ -1,0 +1,1294 @@
+{
+ "pais": "AR",
+ "nombre_pais": "Argentina",
+ "idioma": "es",
+ "examen": {
+  "titulo": "Examen teórico · Licencia Nacional de Conducir B1",
+  "preguntas": 40,
+  "minutos": 45,
+  "opciones": 3,
+  "puntos_minimos": 32,
+  "fallos_max": 8
+ },
+ "actualizado": "2026-12-08",
+ "normas": [
+  {
+   "id": "L24449",
+   "nombre": "Ley Nacional de Tránsito 24.449 (texto actualizado, argentina.gob.ar)",
+   "leido": "2026-12-08"
+  }
+ ],
+ "temas": {
+  "conducir": "Condiciones y requisitos para circular",
+  "prioridad": "Prioridad de paso",
+  "adelantamiento": "Adelantamiento y carriles",
+  "giros": "Giros, rotondas y semáforos",
+  "luces": "Uso de las luces",
+  "prohibiciones": "Prohibiciones y alcohol",
+  "estacionamiento": "Estacionamiento",
+  "velocidad": "Velocidad",
+  "accidentes": "Accidentes"
+ },
+ "preguntas": [
+  {
+   "id": "ar-lote1-001",
+   "tema": "conducir",
+   "enunciado": "Antes de salir a la vía pública, el conductor debe:",
+   "opciones": [
+    "Verificar que él y su vehículo estén en condiciones de seguridad",
+    "Solo cargar combustible",
+    "Avisar a la policía"
+   ],
+   "correcta": 0,
+   "explicacion": "El artículo 39 obliga a comprobar, bajo su responsabilidad, que conductor y vehículo cumplen las condiciones de seguridad.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "39",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-002",
+   "tema": "conducir",
+   "enunciado": "¿Por dónde deben circular los vehículos?",
+   "opciones": [
+    "Por el centro de la calzada",
+    "Por la calzada, sobre la derecha y en el sentido señalizado",
+    "Por la banquina si hay tráfico"
+   ],
+   "correcta": 1,
+   "explicacion": "Se utiliza únicamente la calzada, sobre la derecha y en el sentido señalizado.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "39",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-003",
+   "tema": "conducir",
+   "enunciado": "¿Qué documentación es indispensable para circular con un automóvil?",
+   "opciones": [
+    "Solo el DNI",
+    "Solo la licencia",
+    "Licencia, cédula de identificación del vehículo y comprobante de seguro vigente"
+   ],
+   "correcta": 2,
+   "explicacion": "Hay que llevar la licencia habilitante, la cédula del vehículo y el comprobante del seguro en vigencia.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "40",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-004",
+   "tema": "conducir",
+   "enunciado": "¿Puede mostrarse el comprobante del seguro en el celular?",
+   "opciones": [
+    "No, solo en papel",
+    "Sí, en papel o en formato digital",
+    "Solo con firma del productor"
+   ],
+   "correcta": 1,
+   "explicacion": "Desde la Ley 27.510 puede exhibirse en papel impreso o en formato digital.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "40",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-005",
+   "tema": "conducir",
+   "enunciado": "¿Qué elementos obligatorios debe llevar un automóvil (no una moto)?",
+   "opciones": [
+    "Botiquín y linterna",
+    "Cadenas para nieve",
+    "Matafuego y balizas portátiles normalizados"
+   ],
+   "correcta": 2,
+   "explicacion": "El inciso f) exige matafuego y balizas portátiles normalizados, salvo en motocicletas.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "40",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-006",
+   "tema": "conducir",
+   "enunciado": "¿Desde qué edad puede un menor viajar en el asiento delantero?",
+   "opciones": [
+    "Desde los 10 años",
+    "Desde los 6 años",
+    "Desde los 14 años"
+   ],
+   "correcta": 0,
+   "explicacion": "Los menores de 10 años deben viajar en el asiento trasero.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "40",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-007",
+   "tema": "conducir",
+   "enunciado": "En una moto sin parabrisas, ¿qué debe llevar el conductor además del casco?",
+   "opciones": [
+    "Guantes",
+    "Anteojos",
+    "Chaleco reflectivo"
+   ],
+   "correcta": 1,
+   "explicacion": "Los ocupantes llevan casco normalizado y, si la moto no tiene parabrisas, el conductor usa anteojos.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "40",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-008",
+   "tema": "conducir",
+   "enunciado": "¿Qué debe llevar una bicicleta para circular?",
+   "opciones": [
+    "Solo un candado",
+    "Freno eficaz, espejos en ambos lados, timbre, luces y señalización reflectiva",
+    "Patente visible"
+   ],
+   "correcta": 1,
+   "explicacion": "El artículo 40 bis exige frenos, espejos retrovisores en ambos lados, timbre, guardabarros, luces y reflectivos, y casco para el conductor.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "40 bis",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-009",
+   "tema": "prioridad",
+   "enunciado": "En una encrucijada sin señalización, ¿a quién debe ceder el paso?",
+   "opciones": [
+    "Al que viene por la izquierda",
+    "Al vehículo más grande",
+    "Al que cruza desde su derecha"
+   ],
+   "correcta": 2,
+   "explicacion": "Todo conductor debe ceder siempre el paso al que cruza desde su derecha; esa prioridad es absoluta salvo las excepciones del artículo 41.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "41",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-010",
+   "tema": "prioridad",
+   "enunciado": "¿Ante quién pierde la prioridad el que viene por la derecha?",
+   "opciones": [
+    "Ante un vehículo ferroviario",
+    "Ante un auto más rápido",
+    "Ante un camión"
+   ],
+   "correcta": 0,
+   "explicacion": "Se pierde ante señalización contraria, trenes, vehículos de urgencia, semiautopistas, peatones en la senda y reglas de rotondas, entre otros.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "41",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-011",
+   "tema": "prioridad",
+   "enunciado": "Un peatón cruza por la senda peatonal. ¿Qué debe hacer?",
+   "opciones": [
+    "Cederle el paso y detenerse si lo pone en peligro",
+    "Seguir, porque tiene prioridad quien viene por la derecha",
+    "Tocar bocina"
+   ],
+   "correcta": 0,
+   "explicacion": "Los peatones que cruzan lícitamente por la senda tienen prioridad; el conductor debe detenerse si los pone en peligro.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "41",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-012",
+   "tema": "prioridad",
+   "enunciado": "Sale de un camino de tierra a uno pavimentado. ¿Tiene prioridad?",
+   "opciones": [
+    "No, pierde la prioridad",
+    "Sí, si viene por la derecha",
+    "Solo de día"
+   ],
+   "correcta": 0,
+   "explicacion": "Quien desemboca desde una vía de tierra a una pavimentada pierde la prioridad en cualquier circunstancia.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "41",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-013",
+   "tema": "prioridad",
+   "enunciado": "En una cuesta estrecha donde no pasan dos vehículos, ¿quién debe retroceder?",
+   "opciones": [
+    "El que desciende, salvo que lleve acoplado y el que sube no",
+    "El que sube",
+    "El más liviano"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe retroceder el que desciende, salvo que este lleve acoplado y el que asciende no.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "41",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-014",
+   "tema": "prioridad",
+   "enunciado": "Antes de ingresar o cruzar una semiautopista, usted debe:",
+   "opciones": [
+    "Tocar bocina",
+    "Detener siempre la marcha",
+    "Acelerar"
+   ],
+   "correcta": 1,
+   "explicacion": "Los vehículos que circulan por una semiautopista tienen prioridad; antes de ingresar o cruzarla se debe siempre detener la marcha.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "41",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-015",
+   "tema": "adelantamiento",
+   "enunciado": "¿Por qué lado se adelanta normalmente?",
+   "opciones": [
+    "Por la derecha",
+    "Por la banquina",
+    "Por la izquierda"
+   ],
+   "correcta": 2,
+   "explicacion": "El adelantamiento debe hacerse por la izquierda.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "42",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-016",
+   "tema": "adelantamiento",
+   "enunciado": "¿Dónde no debe iniciar un adelantamiento?",
+   "opciones": [
+    "En una recta con buena visibilidad",
+    "Cerca de una encrucijada, curva, puente o cima",
+    "En autopista"
+   ],
+   "correcta": 1,
+   "explicacion": "No se inicia la maniobra si se aproxima a una encrucijada, curva, puente, cima de la vía o lugar peligroso.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "42",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-017",
+   "tema": "adelantamiento",
+   "enunciado": "En zona rural, ¿cómo puede avisar al vehículo de adelante que lo va a sobrepasar?",
+   "opciones": [
+    "Con las balizas",
+    "Con destellos de luces o la bocina",
+    "Acercándose mucho"
+   ],
+   "correcta": 1,
+   "explicacion": "Se advierte con destellos de las luces frontales o con la bocina en zona rural, y con el indicador de giro izquierdo.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "42",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-018",
+   "tema": "adelantamiento",
+   "enunciado": "Lo están por adelantar. ¿Qué debe hacer?",
+   "opciones": [
+    "Acelerar",
+    "Encender la luz de giro derecha y frenar fuerte",
+    "Facilitar la maniobra, mantenerse a la derecha y eventualmente reducir la velocidad"
+   ],
+   "correcta": 2,
+   "explicacion": "El vehículo sobrepasado debe posibilitar el adelantamiento, circular por la derecha y eventualmente reducir su velocidad.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "42",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-019",
+   "tema": "adelantamiento",
+   "enunciado": "¿Qué indica el vehículo de adelante si pone la luz de giro izquierda para los que lo siguen?",
+   "opciones": [
+    "Que pueden adelantarlo",
+    "Que no conviene adelantarse",
+    "Que va a estacionar"
+   ],
+   "correcta": 1,
+   "explicacion": "La luz de giro izquierda indica a los de atrás la inconveniencia de adelantarse.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "42",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-020",
+   "tema": "adelantamiento",
+   "enunciado": "¿Cuándo se puede adelantar por la derecha?",
+   "opciones": [
+    "Nunca",
+    "Cuando el de adelante va a girar o detenerse a su izquierda, o en un embotellamiento con la fila izquierda más lenta",
+    "Siempre que haya lugar"
+   ],
+   "correcta": 1,
+   "explicacion": "Son las dos excepciones del inciso h) del artículo 42.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "42",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-021",
+   "tema": "adelantamiento",
+   "enunciado": "En una vía con más de dos carriles por mano, ¿cómo debe circular?",
+   "opciones": [
+    "En un mismo carril y por el centro de este",
+    "Cambiando de carril seguido",
+    "Sobre la línea divisoria"
+   ],
+   "correcta": 0,
+   "explicacion": "Se circula permaneciendo en un mismo carril y por su centro, avisando con la luz de giro cualquier cambio.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "45",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-022",
+   "tema": "adelantamiento",
+   "enunciado": "En una autopista, ¿para qué se usa el carril extremo izquierdo?",
+   "opciones": [
+    "Para circular despacio",
+    "Para detenerse",
+    "Para circular a la máxima velocidad admitida y adelantar"
+   ],
+   "correcta": 2,
+   "explicacion": "El carril izquierdo se usa para la máxima velocidad admitida y para adelantar.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "46",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-023",
+   "tema": "adelantamiento",
+   "enunciado": "¿Quiénes no pueden circular por una autopista?",
+   "opciones": [
+    "Motocicletas",
+    "Camionetas",
+    "Peatones, bicicletas, ciclomotores y vehículos de tracción a sangre"
+   ],
+   "correcta": 2,
+   "explicacion": "En autopistas no pueden circular peatones, vehículos propulsados por el conductor, de tracción a sangre, ciclomotores ni maquinaria especial.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "46",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-024",
+   "tema": "giros",
+   "enunciado": "¿Desde cuántos metros antes debe ubicarse del lado del giro que va a hacer?",
+   "opciones": [
+    "30 metros",
+    "10 metros",
+    "100 metros"
+   ],
+   "correcta": 0,
+   "explicacion": "Se circula desde treinta metros antes por el costado más próximo al giro.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "43",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-025",
+   "tema": "giros",
+   "enunciado": "En una rotonda, ¿quién tiene prioridad de paso?",
+   "opciones": [
+    "El que circula por ella, que debe cederla al que egresa",
+    "El que intenta ingresar",
+    "El que viene por la derecha"
+   ],
+   "correcta": 0,
+   "explicacion": "Tiene prioridad quien circula por la rotonda sobre el que intenta ingresar, y debe cederla al que sale, salvo señalización contraria.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "43",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-026",
+   "tema": "giros",
+   "enunciado": "¿De qué lado queda la zona central de la rotonda?",
+   "opciones": [
+    "A la derecha",
+    "A la izquierda",
+    "Depende de la rotonda"
+   ],
+   "correcta": 1,
+   "explicacion": "Se circula alrededor sin detenerse, dejando la zona central no transitable a la izquierda.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "43",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-027",
+   "tema": "giros",
+   "enunciado": "Con luz amarilla, ¿qué debe hacer?",
+   "opciones": [
+    "Detenerse si cree que no cruzará la encrucijada antes de la roja",
+    "Acelerar",
+    "Detenerse siempre en seco"
+   ],
+   "correcta": 0,
+   "explicacion": "Con luz amarilla hay que detenerse si se estima que no se alcanzará a cruzar antes de la roja.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "44",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-028",
+   "tema": "giros",
+   "enunciado": "Con luz roja intermitente, ¿qué debe hacer?",
+   "opciones": [
+    "Cruzar con precaución sin detenerse",
+    "Tocar bocina",
+    "Detener la marcha y reiniciarla solo cuando no haya riesgo"
+   ],
+   "correcta": 2,
+   "explicacion": "La luz roja intermitente advierte cruce peligroso: hay que detenerse y seguir solo si no existe riesgo.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "44",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-029",
+   "tema": "giros",
+   "enunciado": "En un paso a nivel, ¿a qué equivale el comienzo del descenso de la barrera?",
+   "opciones": [
+    "A luz amarilla",
+    "A luz verde",
+    "A luz roja intermitente"
+   ],
+   "correcta": 0,
+   "explicacion": "El comienzo del descenso de la barrera equivale al significado de la luz amarilla.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "44",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-030",
+   "tema": "giros",
+   "enunciado": "En una vía de doble mano con semáforos, ¿puede girar a la izquierda?",
+   "opciones": [
+    "No, salvo señal que lo permita",
+    "Sí, siempre",
+    "Solo de noche"
+   ],
+   "correcta": 0,
+   "explicacion": "En vías de doble mano no se debe girar a la izquierda salvo señal que lo permita.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "44",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-031",
+   "tema": "giros",
+   "enunciado": "Tiene luz verde pero del otro lado de la encrucijada no hay espacio para usted. ¿Qué debe hacer?",
+   "opciones": [
+    "No iniciar el cruce",
+    "Avanzar igual",
+    "Tocar bocina"
+   ],
+   "correcta": 0,
+   "explicacion": "No se debe iniciar el cruce, ni con luz verde, si del otro lado no hay espacio suficiente.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "44",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-032",
+   "tema": "luces",
+   "enunciado": "En rutas nacionales, ¿cuándo deben ir encendidas las luces bajas o diurnas?",
+   "opciones": [
+    "De día y de noche",
+    "Solo de noche",
+    "Solo con lluvia"
+   ],
+   "correcta": 0,
+   "explicacion": "En rutas nacionales las luces bajas o diurnas (DRL) van encendidas de día y de noche.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "47",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-033",
+   "tema": "luces",
+   "enunciado": "¿Dónde es obligatoria la luz alta?",
+   "opciones": [
+    "Solo en zona rural y autopistas, cuando la luz natural sea insuficiente",
+    "En ciudad de noche",
+    "Nunca"
+   ],
+   "correcta": 0,
+   "explicacion": "La luz alta es obligatoria solo en zona rural y autopistas cuando la luz natural o la visibilidad lo exijan.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "47",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-034",
+   "tema": "luces",
+   "enunciado": "¿Para qué deben usarse las luces intermitentes de emergencia?",
+   "opciones": [
+    "Para indicar detención en peajes, zonas peligrosas o maniobras riesgosas",
+    "Para estacionar en doble fila",
+    "Para agradecer"
+   ],
+   "correcta": 0,
+   "explicacion": "Se usan para indicar la detención en peajes, zonas peligrosas o maniobras riesgosas.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "47",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-035",
+   "tema": "luces",
+   "enunciado": "¿Cuándo se usa el destello (guiño de luces)?",
+   "opciones": [
+    "Para saludar",
+    "Para pedir paso en un semáforo",
+    "En cruces de vías y para advertir sobrepasos"
+   ],
+   "correcta": 2,
+   "explicacion": "El destello se usa en los cruces de vías y para advertir los sobrepasos.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "47",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-036",
+   "tema": "prohibiciones",
+   "enunciado": "¿Qué alcoholemia máxima se permite para conducir cualquier vehículo?",
+   "opciones": [
+    "Cero",
+    "0,5 g por litro",
+    "0,2 g por litro"
+   ],
+   "correcta": 0,
+   "explicacion": "Desde la Ley 27.714 de 2023 está prohibido conducir con una alcoholemia superior a cero.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "48",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-037",
+   "tema": "prohibiciones",
+   "enunciado": "¿Cuándo se puede circular marcha atrás?",
+   "opciones": [
+    "Cuando quiera",
+    "Nunca",
+    "Solo para estacionar, salir de un garaje o de una calle sin salida"
+   ],
+   "correcta": 2,
+   "explicacion": "Está prohibido circular marcha atrás, excepto para estacionar, salir de un garaje o de una calle sin salida.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "48",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-038",
+   "tema": "prohibiciones",
+   "enunciado": "¿Cuándo está prohibido cruzar un paso a nivel?",
+   "opciones": [
+    "Solo de noche",
+    "Si se acerca un tren, hay señales de advertencia o las barreras están bajas o en movimiento",
+    "Nunca está prohibido"
+   ],
+   "correcta": 1,
+   "explicacion": "Además, no se puede detener sobre los rieles ni a menos de cinco metros si no hay barreras.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "48",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-039",
+   "tema": "prohibiciones",
+   "enunciado": "¿Está permitido conducir con auriculares?",
+   "opciones": [
+    "Sí, con volumen bajo",
+    "Solo en ruta",
+    "No"
+   ],
+   "correcta": 2,
+   "explicacion": "Se prohíbe conducir con auriculares y sistemas de comunicación de operación manual continua.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "48",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-040",
+   "tema": "prohibiciones",
+   "enunciado": "¿Cuándo se puede usar la bocina?",
+   "opciones": [
+    "Siempre que quiera",
+    "Para saludar",
+    "En caso de peligro o en zona rural"
+   ],
+   "correcta": 2,
+   "explicacion": "Está prohibido usar la bocina salvo en caso de peligro o en zona rural.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "48",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-041",
+   "tema": "prohibiciones",
+   "enunciado": "En curvas, encrucijadas y zonas peligrosas está prohibido:",
+   "opciones": [
+    "Cambiar de carril, adelantarse y detenerse",
+    "Reducir la velocidad",
+    "Usar luces bajas"
+   ],
+   "correcta": 0,
+   "explicacion": "En esas zonas se prohíbe cambiar de carril o fila, adelantarse, no respetar la velocidad precautoria y detenerse.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "48",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-042",
+   "tema": "prohibiciones",
+   "enunciado": "¿Puede estacionar en la banquina sin una emergencia?",
+   "opciones": [
+    "Sí",
+    "No",
+    "Solo de día"
+   ],
+   "correcta": 1,
+   "explicacion": "Está prohibida la detención irregular sobre la calzada y el estacionamiento o detención en la banquina sin emergencia.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "48",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-043",
+   "tema": "prohibiciones",
+   "enunciado": "Tiene paso, pero si entra a la bocacalle quedará trabado bloqueando a otros. ¿Qué hace?",
+   "opciones": [
+    "No avanza hasta que haya espacio del otro lado",
+    "Avanza porque tiene derecho",
+    "Toca bocina"
+   ],
+   "correcta": 0,
+   "explicacion": "Está prohibido obstruir la bocacalle avanzando, aun con derecho a hacerlo, si no hay espacio para despejarla.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "48",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-044",
+   "tema": "estacionamiento",
+   "enunciado": "En zona urbana, ¿qué espacio mínimo debe dejar entre vehículos estacionados?",
+   "opciones": [
+    "20 cm",
+    "50 cm",
+    "1 metro"
+   ],
+   "correcta": 1,
+   "explicacion": "Se estaciona paralelo al cordón dejando entre vehículos no menos de 50 cm.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "49",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-045",
+   "tema": "estacionamiento",
+   "enunciado": "¿A cuántos metros de una parada de colectivo no se puede estacionar?",
+   "opciones": [
+    "5 metros antes",
+    "10 metros antes y después",
+    "20 metros después"
+   ],
+   "correcta": 1,
+   "explicacion": "No se puede estacionar en los diez metros anteriores y posteriores a la parada del transporte de pasajeros.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "49",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-046",
+   "tema": "estacionamiento",
+   "enunciado": "Frente a la puerta de un hospital o una escuela, ¿hasta qué distancia no se puede estacionar?",
+   "opciones": [
+    "10 metros a cada lado",
+    "5 metros a cada lado",
+    "No hay límite"
+   ],
+   "correcta": 0,
+   "explicacion": "Hasta diez metros a cada lado, salvo los vehículos relacionados con el establecimiento.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "49",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-047",
+   "tema": "estacionamiento",
+   "enunciado": "En zona rural, ¿dónde debe estacionar?",
+   "opciones": [
+    "En la banquina",
+    "Sobre la calzada con balizas",
+    "Lo más lejos posible de la calzada y la banquina"
+   ],
+   "correcta": 2,
+   "explicacion": "En zona rural se estaciona lo más lejos posible de la calzada y banquina, sin afectar la visibilidad.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "49",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-048",
+   "tema": "velocidad",
+   "enunciado": "¿Qué es la velocidad precautoria?",
+   "opciones": [
+    "Una velocidad que le permita siempre el total dominio del vehículo según las condiciones",
+    "La máxima de la ruta",
+    "La mínima de autopista"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe circularse a una velocidad que, según salud, vehículo, carga, visibilidad, vía, tiempo y tránsito, permita dominar siempre el vehículo.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "50",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-049",
+   "tema": "velocidad",
+   "enunciado": "¿Cuál es la velocidad máxima en calles urbanas?",
+   "opciones": [
+    "30 km/h",
+    "40 km/h",
+    "60 km/h"
+   ],
+   "correcta": 1,
+   "explicacion": "En zona urbana el máximo es 40 km/h en calles y 60 km/h en avenidas.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "51",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-050",
+   "tema": "velocidad",
+   "enunciado": "¿Cuál es la velocidad máxima en avenidas urbanas?",
+   "opciones": [
+    "50 km/h",
+    "60 km/h",
+    "80 km/h"
+   ],
+   "correcta": 1,
+   "explicacion": "En avenidas el máximo es 60 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "51",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-051",
+   "tema": "velocidad",
+   "enunciado": "Para un automóvil en zona rural, ¿cuál es el límite máximo?",
+   "opciones": [
+    "100 km/h",
+    "110 km/h",
+    "120 km/h"
+   ],
+   "correcta": 1,
+   "explicacion": "En zona rural motos, autos y camionetas tienen un máximo de 110 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "51",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-052",
+   "tema": "velocidad",
+   "enunciado": "¿Hasta qué velocidad puede ir un automóvil en autopista?",
+   "opciones": [
+    "130 km/h",
+    "110 km/h",
+    "120 km/h"
+   ],
+   "correcta": 0,
+   "explicacion": "En autopistas motocicletas y automóviles pueden llegar hasta 130 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "51",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-053",
+   "tema": "velocidad",
+   "enunciado": "¿Y en una semiautopista?",
+   "opciones": [
+    "110 km/h",
+    "120 km/h",
+    "130 km/h"
+   ],
+   "correcta": 1,
+   "explicacion": "En semiautopistas el límite para motos y autos es 120 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "51",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-054",
+   "tema": "velocidad",
+   "enunciado": "En una encrucijada urbana sin semáforo, ¿qué velocidad no debe superar?",
+   "opciones": [
+    "30 km/h",
+    "20 km/h",
+    "40 km/h"
+   ],
+   "correcta": 0,
+   "explicacion": "Velocidad precautoria, nunca superior a 30 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "51",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-055",
+   "tema": "velocidad",
+   "enunciado": "En un paso a nivel sin barrera ni semáforo, ¿cuál es el máximo?",
+   "opciones": [
+    "20 km/h",
+    "10 km/h",
+    "30 km/h"
+   ],
+   "correcta": 0,
+   "explicacion": "No más de 20 km/h, y después de asegurarse de que no viene un tren.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "51",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-056",
+   "tema": "velocidad",
+   "enunciado": "Cerca de una escuela durante su funcionamiento, ¿a cuánto como máximo?",
+   "opciones": [
+    "20 km/h",
+    "30 km/h",
+    "40 km/h"
+   ],
+   "correcta": 0,
+   "explicacion": "En proximidad de establecimientos escolares, deportivos o de gran afluencia: no más de 20 km/h durante su funcionamiento.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "51",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-057",
+   "tema": "velocidad",
+   "enunciado": "Una ruta atraviesa una zona urbana y no hay señales. ¿Cuál es el máximo?",
+   "opciones": [
+    "40 km/h",
+    "80 km/h",
+    "60 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "En rutas que atraviesan zonas urbanas el máximo es 60 km/h, salvo señalización en contrario.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "51",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-058",
+   "tema": "velocidad",
+   "enunciado": "¿Cuál es la velocidad mínima en una autopista?",
+   "opciones": [
+    "40 km/h",
+    "No hay mínima",
+    "La mitad del máximo fijado"
+   ],
+   "correcta": 2,
+   "explicacion": "En zona urbana y autopistas la mínima es la mitad del máximo fijado para cada tipo de vía.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "52",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-059",
+   "tema": "accidentes",
+   "enunciado": "¿Qué debe hacer si participa en un accidente de tránsito?",
+   "opciones": [
+    "Retirarse si no fue su culpa",
+    "Solo llamar al seguro",
+    "Detenerse inmediatamente, dar los datos de licencia y seguro y denunciar el hecho"
+   ],
+   "correcta": 2,
+   "explicacion": "El artículo 65 obliga a detenerse, suministrar los datos de licencia y seguro, denunciar el hecho y comparecer si lo citan.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "65",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  },
+  {
+   "id": "ar-lote1-060",
+   "tema": "accidentes",
+   "enunciado": "¿A quién se presume responsable de un accidente?",
+   "opciones": [
+    "Al vehículo más grande",
+    "Siempre al que va detrás",
+    "Al que carecía de prioridad de paso o cometió una infracción relacionada con la causa"
+   ],
+   "correcta": 2,
+   "explicacion": "Se presume responsable al que no tenía prioridad o cometió una infracción vinculada a la causa.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley Nacional de Tránsito 24.449",
+    "id": "L24449",
+    "articulo": "64",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/ley-24449-818/actualizacion"
+   }
+  }
+ ]
+}

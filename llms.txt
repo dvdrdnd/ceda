@@ -83,6 +83,33 @@ Es un método de estudio que te vuelve a preguntar cada pregunta justo antes de 
 
 52 preguntas repartidas en 8 temas, y 1 test completo con el formato del examen.
 
+## Licencia B1 · Argentina
+
+- Portada: https://dvdrdnd.github.io/ceda/ar/
+- Preguntas: 60; tests completos: 1; revisado: 8 de diciembre de 2026
+- App: https://dvdrdnd.github.io/ceda/ar/app/
+- Por temas: https://dvdrdnd.github.io/ceda/ar/test/
+
+### ¿Cuántas preguntas tiene el examen teórico de Argentina?
+
+Examen teórico de Argentina: 40 preguntas tipo test; se aprueba con 32 aciertos.
+
+### ¿De dónde salen las preguntas de Ceda?
+
+Son preguntas propias redactadas a partir de la ley vigente (Ley Nacional de Tránsito 24.449 (texto actualizado, argentina.gob.ar)). Cada respuesta cita el artículo en que se basa y se revisan cuando cambia la norma; última revisión: 8 de diciembre de 2026.
+
+### ¿Son las preguntas oficiales de la Agencia Nacional de Seguridad Vial?
+
+No. Ceda no tiene relación con la Agencia Nacional de Seguridad Vial y no copia sus bancos de preguntas: redacta preguntas nuevas con el mismo formato y temario.
+
+### ¿Qué es la repetición espaciada?
+
+Es un método de estudio que te vuelve a preguntar cada pregunta justo antes de que la olvides, como Anki. Ceda usa el algoritmo FSRS, así que repasas menos y recuerdas más.
+
+### ¿Cuántas preguntas hay?
+
+60 preguntas repartidas en 9 temas, y 1 test completo con el formato del examen.
+
 ## Licencia B1 · Colombia
 
 - Portada: https://dvdrdnd.github.io/ceda/co/
