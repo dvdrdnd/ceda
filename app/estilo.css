@@ -1,0 +1,123 @@
+/* VOICE: un profesor de autoescuela que va al grano
+   IDEA: panel de carretera. La banda azul es la señal; debajo, la hoja de examen en blanco
+   PICTURE: la pregunta real, en la primera pantalla, lista para contestar
+   TYPE: Overpass (familia de la letra de carretera) para el texto; Overpass Mono para cifras, letras de respuesta y la rejilla
+   COLOUR: blanco y tinta; azul señal solo en la banda y en la acción principal; verde y rojo solo para acierto y fallo
+   SHAPE: esquinas de 4 px como los paneles, sin sombras ni degradados */
+:root{color-scheme:light dark;--ancho:640px;
+--tinta:light-dark(#14181f,#e9edf2);--suave:light-dark(#4f5966,#a3adba);--fondo:light-dark(#ffffff,#10151c);
+--linea:light-dark(#c9d0d9,#323d4b);--fina:light-dark(#e6e9ee,#222b36);
+--senal:light-dark(#0a4ea3,#0b3f84);--sobre:#ffffff;--acento:light-dark(#0a4ea3,#8db8ff);
+--ok:light-dark(#0f6b37,#6fd49a);--mal:light-dark(#b3261e,#ff8f85);--okf:light-dark(#e9f5ee,#13301f);--malf:light-dark(#fcecea,#3a1815);--r:4px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@font-face{font-family:Overpass;font-weight:400;font-display:swap;src:url(fuentes/overpass-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Overpass;font-weight:600;font-display:swap;src:url(fuentes/overpass-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Overpass;font-weight:800;font-display:swap;src:url(fuentes/overpass-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:"Overpass Mono";font-weight:400;font-display:swap;src:url(fuentes/overpass-mono-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:"Overpass Mono";font-weight:600;font-display:swap;src:url(fuentes/overpass-mono-latin-600-normal.woff2) format('woff2')}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;font:17px/1.5 Overpass,system-ui,sans-serif;color:var(--tinta);background:var(--fondo);overflow-x:clip}
+body.modo-examen{--ancho:1040px}
+main,footer{max-width:var(--ancho);margin:0 auto;padding:0 20px}
+.mono,.num{font-family:"Overpass Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums}
+
+/* Banda: el panel azul de carretera */
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--senal);color:var(--sobre);
+  padding:12px max(20px,calc((100% - var(--ancho))/2 + 20px))}
+.marca{font-weight:800;font-size:24px;letter-spacing:-.01em;color:var(--sobre);text-decoration:none;line-height:1}
+.permiso{font-size:15px;font-weight:600}
+header a{color:var(--sobre)}
+
+h1{font-size:clamp(27px,5vw,36px);line-height:1.12;letter-spacing:-.015em;margin:28px 0 12px}
+h2{font-size:19px;line-height:1.3;margin:0 0 10px}
+p{margin:0 0 12px}
+a{color:var(--acento);text-underline-offset:3px}
+.nota,.sub{color:var(--suave);font-size:15px}
+footer{color:var(--suave);font-size:14px;margin-top:48px;padding-top:16px;padding-bottom:24px;border-top:1px solid var(--linea)}
+
+/* Botones: uno relleno por pantalla, el resto con borde */
+button{font:inherit;min-height:48px;border-radius:var(--r);cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
+.principal,.secundario{display:block;width:100%;padding:12px 16px;margin-top:16px;font-weight:700;text-align:center;text-decoration:none;border-radius:var(--r)}
+.principal{background:var(--senal);color:var(--sobre);border:2px solid var(--senal)}
+.principal:hover{background:light-dark(#083f85,#0d4a9b)}
+.secundario{background:transparent;color:var(--tinta);border:2px solid var(--linea)}
+.secundario:hover{border-color:var(--tinta)}
+.secundario:disabled{opacity:.45;cursor:default}
+.enlace{background:none;border:0;color:var(--acento);padding:0 4px;text-decoration:underline;text-underline-offset:3px;min-height:44px}
+:focus-visible{outline:3px solid var(--acento);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){button{transition:none}}
+
+/* Estado del día: una línea de datos, sin tarjetas */
+.dia{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--linea);font-size:15px;color:var(--suave)}
+.dia b{font-family:"Overpass Mono",monospace;font-weight:600;color:var(--tinta);font-size:17px;margin-right:4px}
+.dia .clave b{font-size:22px;color:var(--acento)}
+
+/* Pregunta */
+.cab{display:flex;justify-content:space-between;align-items:center;gap:12px;color:var(--suave);font-size:15px;padding:8px 0;border-bottom:1px solid var(--linea)}
+.tema{color:var(--suave);font-size:15px;margin:24px 0 6px}
+.enunciado{font-size:22px;line-height:1.38;font-weight:600;margin:0 0 20px}
+.opciones,.ex-ops{display:grid;gap:8px}
+.opcion,.ex-op{display:flex;gap:14px;align-items:center;text-align:left;width:100%;background:var(--fondo);color:var(--tinta);
+  border:2px solid var(--linea);padding:10px 14px}
+.letra,.ex-letra{flex:none;display:grid;place-items:center;width:30px;height:30px;border:2px solid currentColor;border-radius:2px;
+  font:600 15px/1 "Overpass Mono",monospace;color:var(--suave)}
+.opcion:hover:not(:disabled),.ex-op:hover:not(:disabled){border-color:var(--tinta)}
+.opcion:disabled,.ex-op:disabled{cursor:default;color:var(--tinta)}
+.opcion.ok,.ex-op.ok{border-color:var(--ok);background:var(--okf)}.opcion.ok .letra,.ex-op.ok .ex-letra{color:var(--ok)}
+.opcion.mal,.ex-op.mal{border-color:var(--mal);background:var(--malf)}.opcion.mal .letra,.ex-op.mal .ex-letra{color:var(--mal)}
+.ex-op.sel{border-color:var(--acento)}.ex-op.sel .ex-letra{background:var(--acento);border-color:var(--acento);color:var(--fondo)}
+.veredicto{font-weight:800;margin:20px 0 6px}
+.txt-ok{color:var(--ok);font-weight:700}.txt-mal{color:var(--mal);font-weight:700}
+.fuente{font-size:15px;color:var(--suave)}
+
+/* Resto de la portada */
+.bloque{margin-top:40px}
+.fila{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+label{display:block;font-weight:600;margin-bottom:6px}
+input[type=date]{font:inherit;min-height:48px;padding:8px 12px;border:2px solid var(--linea);border-radius:var(--r);background:var(--fondo);color:var(--tinta)}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;font-weight:600;color:var(--suave);padding:6px 0;border-bottom:1px solid var(--linea)}
+td{padding:8px 0;border-bottom:1px solid var(--fina);vertical-align:baseline}
+th.num,td.num{text-align:right;padding-left:12px;white-space:nowrap}
+.flojo td:first-child{font-weight:600}
+details{margin:16px 0}
+summary{cursor:pointer;font-weight:600;padding:10px 0}
+.cifra{font:600 44px/1.1 "Overpass Mono",monospace;letter-spacing:-.02em;margin:24px 0 6px}
+
+/* Simulacro: misma disposición que la pantalla del examen (imagen a la izquierda, rejilla abajo) */
+.ex-cab{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:15px;color:var(--suave);border-bottom:1px solid var(--linea);padding:8px 0}
+.ex-cab b{color:var(--tinta);font:600 17px "Overpass Mono",monospace}
+.ex-cuerpo{display:grid;gap:24px;margin:24px 0}
+@media (min-width:760px){.ex-cuerpo:has(.ex-img){grid-template-columns:300px 1fr}}
+.ex-img{margin:0}.ex-img img{width:100%;border:1px solid var(--linea);border-radius:var(--r)}
+.ex-enun{font-size:22px;line-height:1.38;font-weight:600;margin:0 0 18px}
+.ex-n{font-family:"Overpass Mono",monospace;color:var(--acento);margin-right:6px}
+.ex-expl{margin-top:16px}
+.ex-nav{display:grid;grid-template-columns:64px 1fr 1fr;gap:8px;margin-top:20px}.ex-nav button{margin:0}
+.ex-rejilla{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;border-top:1px solid var(--linea);padding-top:16px}
+@media (min-width:760px){.ex-rejilla{grid-template-columns:repeat(15,1fr)}}
+.ex-num{min-height:44px;padding:0;background:var(--fondo);border:1px solid var(--linea);border-radius:2px;color:var(--suave);font:400 15px "Overpass Mono",monospace}
+.ex-num.n-si{background:var(--tinta);border-color:var(--tinta);color:var(--fondo)}
+.ex-num.actual{outline:3px solid var(--acento);outline-offset:1px}
+.ex-num.n-ok{background:var(--okf);border-color:var(--ok);color:var(--ok)}.ex-num.n-mal{background:var(--malf);border-color:var(--mal);color:var(--mal)}
+.ex-leyenda{font-size:14px;color:var(--suave);display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:10px}
+.ex-leyenda i{display:inline-block;width:20px;height:14px;border:1px solid var(--linea)}.ex-leyenda i.n-si{background:var(--tinta)}
+.ex-leyenda i.n-ok{background:var(--okf);border-color:var(--ok)}.ex-leyenda i.n-mal{background:var(--malf);border-color:var(--mal)}
+.doble{font:600 13px "Overpass Mono",monospace;color:var(--acento);border:1px solid var(--acento);border-radius:2px;padding:1px 6px;vertical-align:middle;white-space:nowrap}
+
+/* Web pública: las mismas piezas, sin JavaScript */
+main ul,main ol{padding-left:1.2em}main li{padding:3px 0}
+.lista-op{list-style:none;padding:0!important;display:grid;gap:8px;margin:0 0 8px}
+.lista-op li{display:flex;gap:14px;align-items:center;border:2px solid var(--linea);border-radius:var(--r);padding:10px 14px}
+.lista-op li.ok{border-color:var(--ok);background:var(--okf)}
+.test{padding-left:0!important;list-style:none;counter-reset:t}
+.test>li{counter-increment:t;padding:20px 0;border-bottom:1px solid var(--linea)}
+.test>li>p{font-weight:600;font-size:18px}
+.test>li>p::before{content:counter(t) ". ";font-family:"Overpass Mono",monospace;color:var(--acento)}
+.tests{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0!important}
+.tests a,.tests strong{display:grid;place-items:center;min-width:48px;min-height:48px;padding:0 10px;border:2px solid var(--linea);border-radius:var(--r);
+  font:600 16px "Overpass Mono",monospace;text-decoration:none;color:var(--tinta)}
+.tests a:hover{border-color:var(--tinta)}.tests strong{background:var(--tinta);border-color:var(--tinta);color:var(--fondo)}
+.miga{font-size:15px;color:var(--suave);margin:20px 0 0}
+.indice{columns:2 240px;column-gap:32px;padding-left:0!important;list-style:none}
+.indice li{break-inside:avoid;display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid var(--fina);padding:8px 0}

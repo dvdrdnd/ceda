@@ -1,0 +1,6169 @@
+{
+ "pais": "ES",
+ "nombre_pais": "España",
+ "examen": {
+  "titulo": "Prueba de control de conocimientos · Permiso B",
+  "preguntas": 30,
+  "minutos": 30,
+  "fallos_max": 3,
+  "opciones": 3
+ },
+ "actualizado": "2026-12-08",
+ "normas": [
+  {
+   "id": "BOE-A-2003-23514",
+   "nombre": "Reglamento General de Circulación (RD 1428/2003)",
+   "leido": "2026-12-08"
+  },
+  {
+   "id": "BOE-A-2015-11722",
+   "nombre": "Texto refundido de la Ley de Tráfico (RDL 6/2015)",
+   "leido": "2026-12-08"
+  },
+  {
+   "id": "BOE-A-2009-9481",
+   "nombre": "Reglamento General de Conductores (RD 818/2009)",
+   "leido": "2026-12-08"
+  },
+  {
+   "id": "BOE-A-2017-12841",
+   "nombre": "Inspección técnica de vehículos (RD 920/2017)",
+   "leido": "2026-12-08"
+  },
+  {
+   "id": "BOE-A-2004-18911",
+   "nombre": "Ley de responsabilidad civil y seguro en la circulación (RDL 8/2004)",
+   "leido": "2026-12-08"
+  }
+ ],
+ "temas": {
+  "velocidad": "Velocidad",
+  "alcohol": "Alcohol y drogas",
+  "atencion": "Atención y distracciones",
+  "distancias": "Distancias",
+  "prioridad": "Prioridad de paso",
+  "adelantamiento": "Adelantamiento",
+  "parada": "Parada y estacionamiento",
+  "seguridad": "Cinturón, casco y retención infantil",
+  "emergencias": "Averías y accidentes",
+  "alumbrado": "Alumbrado",
+  "senales_conductor": "Señales del conductor",
+  "senales": "Señales y su prioridad",
+  "marcas": "Marcas viales",
+  "permisos": "Permisos y documentación",
+  "puntos": "Puntos y sanciones",
+  "autopistas": "Autopistas, arcenes y carriles",
+  "maniobras": "Incorporación, giros y marcha atrás",
+  "agentes": "Señales de los agentes",
+  "semaforos": "Semáforos",
+  "peatones": "Peatones y usuarios vulnerables",
+  "animales": "Animales en la vía",
+  "pasos": "Pasos a nivel y túneles",
+  "documentacion": "ITV, seguro y documentación",
+  "carga": "Carga y personas transportadas",
+  "abandonar": "Abandonar el vehículo, puertas y claxon"
+ },
+ "preguntas": [
+  {
+   "id": "es-lote1-001",
+   "tema": "velocidad",
+   "enunciado": "¿Cuál es la velocidad máxima genérica de un turismo en una autovía?",
+   "opciones": [
+    "120 km/h",
+    "100 km/h",
+    "130 km/h"
+   ],
+   "correcta": 0,
+   "explicacion": "Turismos y motocicletas: 120 km/h en autopistas y autovías.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 48,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a48"
+   }
+  },
+  {
+   "id": "es-lote1-002",
+   "tema": "velocidad",
+   "enunciado": "¿Cuál es la velocidad máxima genérica de un turismo en una carretera convencional?",
+   "opciones": [
+    "90 km/h",
+    "100 km/h",
+    "80 km/h"
+   ],
+   "correcta": 0,
+   "explicacion": "En carretera convencional el límite genérico de turismos y motocicletas es 90 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 48,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a48"
+   }
+  },
+  {
+   "id": "es-lote1-003",
+   "tema": "velocidad",
+   "enunciado": "En una carretera convencional con separación física entre ambos sentidos, ¿hasta qué velocidad puede fijar el titular de la vía el límite de un turismo?",
+   "opciones": [
+    "110 km/h",
+    "90 km/h",
+    "100 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "El titular de la vía puede fijar hasta 100 km/h para turismos, motocicletas y autocaravanas de hasta 3.500 kg.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 48,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a48"
+   }
+  },
+  {
+   "id": "es-lote1-004",
+   "tema": "velocidad",
+   "enunciado": "Un turismo que arrastra un remolque circula por una autovía. ¿Cuál es su velocidad máxima genérica?",
+   "opciones": [
+    "100 km/h",
+    "90 km/h",
+    "120 km/h"
+   ],
+   "correcta": 1,
+   "explicacion": "Los automóviles con remolque tienen un límite de 90 km/h en autopistas y autovías.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 48,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a48"
+   }
+  },
+  {
+   "id": "es-lote1-005",
+   "tema": "velocidad",
+   "enunciado": "¿Cuál es la velocidad máxima genérica en una vía sin pavimentar?",
+   "opciones": [
+    "40 km/h",
+    "50 km/h",
+    "30 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "En vías sin pavimentar el límite máximo es 30 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 48,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a48"
+   }
+  },
+  {
+   "id": "es-lote1-006",
+   "tema": "velocidad",
+   "enunciado": "¿Cuál es la velocidad máxima de un ciclomotor de dos ruedas?",
+   "opciones": [
+    "45 km/h",
+    "50 km/h",
+    "40 km/h"
+   ],
+   "correcta": 0,
+   "explicacion": "Ciclos, ciclomotores y cuadriciclos ligeros: 45 km/h.",
+   "permisos": [
+    "B",
+    "AM"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 48,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a48"
+   }
+  },
+  {
+   "id": "es-lote1-007",
+   "tema": "velocidad",
+   "enunciado": "Un vehículo que transporta mercancías peligrosas, ¿cómo ve afectada su velocidad máxima fuera de poblado?",
+   "opciones": [
+    "Se reduce en 20 km/h",
+    "Se reduce en 10 km/h",
+    "No cambia"
+   ],
+   "correcta": 1,
+   "explicacion": "Transporte escolar, de menores y de mercancías peligrosas: 10 km/h menos que el límite de su tipo de vehículo y vía.",
+   "permisos": [
+    "B",
+    "C",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 48,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a48"
+   }
+  },
+  {
+   "id": "es-lote1-008",
+   "tema": "velocidad",
+   "enunciado": "¿Cuál es la velocidad mínima en una autovía para un turismo, si no hay circunstancias que lo impidan?",
+   "opciones": [
+    "50 km/h",
+    "70 km/h",
+    "60 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "Se prohíbe circular por autopistas y autovías a menos de 60 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 49,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a49"
+   }
+  },
+  {
+   "id": "es-lote1-009",
+   "tema": "velocidad",
+   "enunciado": "En una carretera convencional con límite genérico de 90 km/h, ¿cuál es la velocidad mínima de un turismo?",
+   "opciones": [
+    "60 km/h",
+    "40 km/h",
+    "45 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "Fuera de autopistas y autovías, la mínima es la mitad de la genérica de la vía: 90 / 2 = 45 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 49,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a49"
+   }
+  },
+  {
+   "id": "es-lote1-010",
+   "tema": "velocidad",
+   "enunciado": "Si su vehículo no puede alcanzar la velocidad mínima y existe peligro de alcance, debe…",
+   "opciones": [
+    "encender las luces de largo alcance",
+    "encender la señal de emergencia",
+    "circular por el arcén obligatoriamente"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe usar las luces indicadoras de dirección con señal de emergencia.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 49,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a49"
+   }
+  },
+  {
+   "id": "es-lote1-011",
+   "tema": "velocidad",
+   "enunciado": "¿Cuál es el límite genérico en una vía urbana con un único carril por sentido?",
+   "opciones": [
+    "50 km/h",
+    "30 km/h",
+    "20 km/h"
+   ],
+   "correcta": 1,
+   "explicacion": "Vías urbanas de un carril por sentido: 30 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 50,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a50"
+   }
+  },
+  {
+   "id": "es-lote1-012",
+   "tema": "velocidad",
+   "enunciado": "¿Cuál es el límite genérico en una calle de plataforma única, con calzada y acera al mismo nivel?",
+   "opciones": [
+    "30 km/h",
+    "10 km/h",
+    "20 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "Plataforma única de calzada y acera: 20 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 50,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a50"
+   }
+  },
+  {
+   "id": "es-lote1-013",
+   "tema": "velocidad",
+   "enunciado": "¿Cuál es el límite genérico en una vía urbana con dos carriles por sentido?",
+   "opciones": [
+    "50 km/h",
+    "30 km/h",
+    "40 km/h"
+   ],
+   "correcta": 0,
+   "explicacion": "Dos o más carriles por sentido: 50 km/h. Los carriles reservados (bus, bici) no cuentan.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 50,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a50"
+   }
+  },
+  {
+   "id": "es-lote1-014",
+   "tema": "velocidad",
+   "enunciado": "Una calle tiene un carril normal y un carril bus en su sentido. ¿Qué límite genérico tiene?",
+   "opciones": [
+    "50 km/h",
+    "40 km/h",
+    "30 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "Los carriles reservados no se cuentan, así que es vía de un único carril por sentido: 30 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 50,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a50"
+   }
+  },
+  {
+   "id": "es-lote1-015",
+   "tema": "velocidad",
+   "enunciado": "¿Cuál es el límite genérico en una travesía?",
+   "opciones": [
+    "30 km/h",
+    "40 km/h",
+    "50 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "En travesías el límite genérico es 50 km/h para todo tipo de vehículos.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 50,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a50"
+   }
+  },
+  {
+   "id": "es-lote1-016",
+   "tema": "velocidad",
+   "enunciado": "¿Cuál es el límite genérico, sin señal, en una autovía que transcurre dentro de poblado?",
+   "opciones": [
+    "50 km/h",
+    "100 km/h",
+    "80 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "Autopistas y autovías dentro de poblado: 80 km/h salvo señalización.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 50,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a50"
+   }
+  },
+  {
+   "id": "es-lote1-017",
+   "tema": "velocidad",
+   "enunciado": "Adecuar la velocidad significa poder detener el vehículo…",
+   "opciones": [
+    "en menos de 50 metros",
+    "dentro del campo de visión y ante cualquier obstáculo previsible",
+    "solo cuando lo indique una señal"
+   ],
+   "correcta": 1,
+   "explicacion": "Hay que poder detenerlo dentro de los límites del campo de visión y ante cualquier obstáculo.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 45,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a45"
+   }
+  },
+  {
+   "id": "es-lote1-018",
+   "tema": "velocidad",
+   "enunciado": "¿En cuál de estos casos debe moderar la velocidad?",
+   "opciones": [
+    "Al adelantar en autovía",
+    "Al aproximarse a un autobús escolar parado",
+    "Al incorporarse a una autopista"
+   ],
+   "correcta": 1,
+   "explicacion": "Hay que moderar al acercarse a un autobús parado, sobre todo si es de transporte escolar.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 46,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a46"
+   }
+  },
+  {
+   "id": "es-lote1-019",
+   "tema": "velocidad",
+   "enunciado": "¿Qué velocidad prevalece sobre las velocidades genéricas?",
+   "opciones": [
+    "La que marca el GPS",
+    "La que indique una señal",
+    "La del vehículo que va delante"
+   ],
+   "correcta": 1,
+   "explicacion": "Prevalecen las velocidades fijadas por señales, por circunstancias del conductor, para noveles o por el vehículo o su carga.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 52,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a52"
+   }
+  },
+  {
+   "id": "es-lote1-020",
+   "tema": "alcohol",
+   "enunciado": "¿Cuál es la tasa máxima de alcohol en aire espirado para un conductor de turismo con más de dos años de permiso?",
+   "opciones": [
+    "0,25 mg/l",
+    "0,15 mg/l",
+    "0,5 mg/l"
+   ],
+   "correcta": 0,
+   "explicacion": "Conductores en general: 0,5 g/l en sangre o 0,25 mg/l en aire espirado.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 20,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a20"
+   }
+  },
+  {
+   "id": "es-lote1-021",
+   "tema": "alcohol",
+   "enunciado": "¿Cuál es la tasa máxima de alcohol en sangre para un conductor en general?",
+   "opciones": [
+    "0,3 g/l",
+    "0,5 g/l",
+    "0,8 g/l"
+   ],
+   "correcta": 1,
+   "explicacion": "0,5 gramos por litro en sangre (0,25 mg/l en aire).",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 20,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a20"
+   }
+  },
+  {
+   "id": "es-lote1-022",
+   "tema": "alcohol",
+   "enunciado": "Durante los dos años siguientes a obtener el permiso, la tasa máxima de alcohol en aire espirado es…",
+   "opciones": [
+    "0,25 mg/l",
+    "0,0 mg/l",
+    "0,15 mg/l"
+   ],
+   "correcta": 2,
+   "explicacion": "Noveles: 0,3 g/l en sangre y 0,15 mg/l en aire espirado.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 20,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a20"
+   }
+  },
+  {
+   "id": "es-lote1-023",
+   "tema": "alcohol",
+   "enunciado": "¿A qué conductores se aplica la tasa de 0,3 g/l en sangre?",
+   "opciones": [
+    "Solo a los de motocicletas",
+    "A los de turismos por la noche",
+    "A los de camiones de más de 3.500 kg y autobuses de más de 9 plazas"
+   ],
+   "correcta": 2,
+   "explicacion": "También a servicio público, transporte escolar, mercancías peligrosas, urgencias y transportes especiales.",
+   "permisos": [
+    "B",
+    "C",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 20,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a20"
+   }
+  },
+  {
+   "id": "es-lote1-024",
+   "tema": "alcohol",
+   "enunciado": "¿Están sujetos los ciclistas a los límites de alcohol?",
+   "opciones": [
+    "No, solo los vehículos a motor",
+    "Solo en vías interurbanas",
+    "Sí, a los mismos límites generales"
+   ],
+   "correcta": 2,
+   "explicacion": "El artículo incluye expresamente a los conductores de bicicletas.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 20,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a20"
+   }
+  },
+  {
+   "id": "es-lote1-025",
+   "tema": "alcohol",
+   "enunciado": "¿Quién está obligado a someterse a las pruebas de alcoholemia?",
+   "opciones": [
+    "Todos los conductores de vehículos y de bicicletas",
+    "Solo los conductores implicados en un accidente",
+    "Solo los conductores profesionales"
+   ],
+   "correcta": 0,
+   "explicacion": "Todos los conductores de vehículos y bicicletas, y los demás usuarios implicados en un accidente.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 21,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a21"
+   }
+  },
+  {
+   "id": "es-lote1-026",
+   "tema": "atencion",
+   "enunciado": "¿Se puede usar el teléfono móvil mientras se conduce?",
+   "opciones": [
+    "No, salvo que la comunicación sea sin usar las manos ni cascos o auriculares",
+    "Sí, si se sujeta con la mano en semáforos",
+    "Sí, en vías urbanas"
+   ],
+   "correcta": 0,
+   "explicacion": "Está prohibido, salvo comunicación sin manos y sin cascos, auriculares o similares.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 18,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a18"
+   }
+  },
+  {
+   "id": "es-lote1-027",
+   "tema": "atencion",
+   "enunciado": "¿Puede conducir con auriculares conectados a un reproductor de música?",
+   "opciones": [
+    "Sí, si el volumen es bajo",
+    "No, está prohibido",
+    "Sí, con uno solo puesto"
+   ],
+   "correcta": 1,
+   "explicacion": "Se prohíbe conducir con cascos de audio, auriculares o instrumentos similares.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 18,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a18"
+   }
+  },
+  {
+   "id": "es-lote1-028",
+   "tema": "atencion",
+   "enunciado": "¿Qué pantalla puede usar el conductor con el vehículo en movimiento?",
+   "opciones": [
+    "Un monitor de televisión",
+    "El navegador GPS",
+    "Una tableta con internet"
+   ],
+   "correcta": 1,
+   "explicacion": "Se exceptúa el GPS y los monitores de cámara de maniobras o de acceso de peatones.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 18,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a18"
+   }
+  },
+  {
+   "id": "es-lote1-029",
+   "tema": "atencion",
+   "enunciado": "Los avisadores que informan de la posición de los radares…",
+   "opciones": [
+    "están prohibidos",
+    "están permitidos",
+    "solo se permiten en autopistas"
+   ],
+   "correcta": 1,
+   "explicacion": "Se prohíben los detectores e inhibidores, pero no los avisadores de la posición de los sistemas de vigilancia.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 18,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a18"
+   }
+  },
+  {
+   "id": "es-lote1-030",
+   "tema": "distancias",
+   "enunciado": "¿Qué separación mínima debe dejar un camión de más de 3.500 kg con el vehículo que le precede, si no va a adelantar, fuera de poblado y en una vía de un carril por sentido?",
+   "opciones": [
+    "50 metros",
+    "30 metros",
+    "100 metros"
+   ],
+   "correcta": 0,
+   "explicacion": "Vehículos de más de 3.500 kg o más de 10 m de longitud: separación mínima de 50 metros.",
+   "permisos": [
+    "B",
+    "C",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 54,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a54"
+   }
+  },
+  {
+   "id": "es-lote1-031",
+   "tema": "distancias",
+   "enunciado": "La distancia de seguridad con el vehículo de delante debe permitir…",
+   "opciones": [
+    "adelantarlo en cualquier momento",
+    "detenerse sin chocar si frena bruscamente",
+    "ver su matrícula"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe permitir detenerse en caso de frenado brusco sin colisionar.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 54,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a54"
+   }
+  },
+  {
+   "id": "es-lote1-032",
+   "tema": "prioridad",
+   "enunciado": "En una intersección sin señalizar, ¿a quién debe ceder el paso?",
+   "opciones": [
+    "A los que vienen por la izquierda",
+    "Al vehículo más grande",
+    "A los que vienen por la derecha"
+   ],
+   "correcta": 2,
+   "explicacion": "En defecto de señal, se cede el paso a los que se aproximan por la derecha, salvo excepciones.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 57,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a57"
+   }
+  },
+  {
+   "id": "es-lote1-033",
+   "tema": "prioridad",
+   "enunciado": "En una glorieta sin señalizar, ¿quién tiene preferencia?",
+   "opciones": [
+    "Los que quieren entrar por la derecha",
+    "Los vehículos pesados",
+    "Los que circulan dentro de la glorieta"
+   ],
+   "correcta": 2,
+   "explicacion": "Los que se hallan dentro de la vía circular tienen preferencia sobre los que acceden.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 57,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a57"
+   }
+  },
+  {
+   "id": "es-lote1-034",
+   "tema": "prioridad",
+   "enunciado": "En un cruce sin señales, un vehículo llega por una vía sin pavimentar y otro por una pavimentada. ¿Quién tiene preferencia?",
+   "opciones": [
+    "El que viene por la derecha",
+    "El que llegó primero",
+    "El que circula por la vía pavimentada"
+   ],
+   "correcta": 2,
+   "explicacion": "La vía pavimentada tiene preferencia frente a la no pavimentada.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 57,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a57"
+   }
+  },
+  {
+   "id": "es-lote1-035",
+   "tema": "prioridad",
+   "enunciado": "¿Tiene preferencia un tranvía sobre los demás usuarios en una intersección sin señalizar?",
+   "opciones": [
+    "Sí, los vehículos que circulan por raíles tienen prioridad",
+    "No, cede a la derecha como todos",
+    "Solo si hace sonar el timbre"
+   ],
+   "correcta": 0,
+   "explicacion": "Los vehículos que circulan por raíles tienen prioridad de paso.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 57,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a57"
+   }
+  },
+  {
+   "id": "es-lote1-036",
+   "tema": "prioridad",
+   "enunciado": "Ante una señal de stop, debe…",
+   "opciones": [
+    "detenerse solo si vienen vehículos",
+    "reducir la velocidad sin detenerse",
+    "detenerse siempre por completo y ceder el paso"
+   ],
+   "correcta": 2,
+   "explicacion": "El stop obliga a detenerse por completo y ceder el paso a los vehículos de la vía preferente.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 56,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a56"
+   }
+  },
+  {
+   "id": "es-lote1-037",
+   "tema": "prioridad",
+   "enunciado": "Aunque tenga prioridad, no debe entrar en una intersección si…",
+   "opciones": [
+    "previsiblemente va a quedar detenido obstruyendo la circulación transversal",
+    "el semáforo está en verde",
+    "viene un vehículo por la izquierda"
+   ],
+   "correcta": 0,
+   "explicacion": "Nadie debe entrar en una intersección o paso si puede quedar detenido bloqueando el tráfico transversal.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 59,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a59"
+   }
+  },
+  {
+   "id": "es-lote1-038",
+   "tema": "prioridad",
+   "enunciado": "El conductor que debe ceder el paso tiene que demostrarlo…",
+   "opciones": [
+    "reduciendo la velocidad de forma paulatina y con antelación",
+    "con la bocina",
+    "encendiendo las luces de emergencia"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe mostrar con antelación, sobre todo reduciendo paulatinamente la velocidad, que va a ceder el paso.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 58,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a58"
+   }
+  },
+  {
+   "id": "es-lote1-039",
+   "tema": "adelantamiento",
+   "enunciado": "Como norma general, ¿por qué lado se adelanta?",
+   "opciones": [
+    "Por la derecha",
+    "Por el lado con más espacio",
+    "Por la izquierda"
+   ],
+   "correcta": 2,
+   "explicacion": "El adelantamiento se efectúa como norma general por la izquierda.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 82,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a82"
+   }
+  },
+  {
+   "id": "es-lote1-040",
+   "tema": "adelantamiento",
+   "enunciado": "¿Cuándo se puede adelantar por la derecha fuera de poblado?",
+   "opciones": [
+    "Cuando el de delante circula despacio",
+    "Nunca",
+    "Cuando el de delante indica claramente que va a girar a la izquierda"
+   ],
+   "correcta": 2,
+   "explicacion": "Por la derecha, si hay espacio, cuando el adelantado indica que va a girar a la izquierda o parar en ese lado, y a tranvías por la zona central.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 82,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a82"
+   }
+  },
+  {
+   "id": "es-lote1-041",
+   "tema": "adelantamiento",
+   "enunciado": "Dentro de poblado, en una calzada con dos carriles en su sentido delimitados por marcas, ¿se puede adelantar por la derecha?",
+   "opciones": [
+    "Sí, cerciorándose de que no hay peligro",
+    "No, nunca",
+    "Solo a motocicletas"
+   ],
+   "correcta": 0,
+   "explicacion": "Dentro de poblado, con al menos dos carriles por sentido, se permite adelantar por la derecha sin peligro para los demás.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 82,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a82"
+   }
+  },
+  {
+   "id": "es-lote1-042",
+   "tema": "adelantamiento",
+   "enunciado": "Al adelantar a un ciclista, ¿qué separación lateral mínima debe dejar?",
+   "opciones": [
+    "1 metro",
+    "1,5 metros",
+    "2 metros"
+   ],
+   "correcta": 1,
+   "explicacion": "Al menos 1,5 metros; con más de un carril por sentido, cambio completo de carril.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 85,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a85"
+   }
+  },
+  {
+   "id": "es-lote1-043",
+   "tema": "adelantamiento",
+   "enunciado": "Fuera de poblado, al adelantar a un ciclista, ¿qué debe hacer con la velocidad?",
+   "opciones": [
+    "Reducirla al menos 20 km/h respecto al límite de la vía",
+    "Aumentarla para adelantar cuanto antes",
+    "Mantenerla constante"
+   ],
+   "correcta": 0,
+   "explicacion": "Antes y durante el adelantamiento debe ir al menos 20 km/h por debajo del límite de la vía.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 85,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a85"
+   }
+  },
+  {
+   "id": "es-lote1-044",
+   "tema": "adelantamiento",
+   "enunciado": "Un grupo de ciclistas que circula en pelotón se considera, a efectos de adelantamiento…",
+   "opciones": [
+    "una única unidad móvil",
+    "tantos vehículos como ciclistas",
+    "un obstáculo fijo"
+   ],
+   "correcta": 0,
+   "explicacion": "Los ciclistas en grupo se consideran una única unidad móvil.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 85,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a85"
+   }
+  },
+  {
+   "id": "es-lote1-045",
+   "tema": "adelantamiento",
+   "enunciado": "Si tras iniciar un adelantamiento ve que no puede terminarlo con seguridad, debe…",
+   "opciones": [
+    "acelerar al máximo",
+    "reducir la marcha, volver a su carril y avisar a los de detrás",
+    "detenerse en el carril contrario"
+   ],
+   "correcta": 1,
+   "explicacion": "Reducirá rápidamente, regresará a su carril y lo advertirá a los que le siguen.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 85,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a85"
+   }
+  },
+  {
+   "id": "es-lote1-046",
+   "tema": "adelantamiento",
+   "enunciado": "Si otro vehículo le está adelantando, usted debe…",
+   "opciones": [
+    "acelerar para facilitar la maniobra",
+    "ceñirse al borde derecho y no aumentar la velocidad",
+    "frenar bruscamente"
+   ],
+   "correcta": 1,
+   "explicacion": "Se ceñirá a la derecha y se prohíbe aumentar la velocidad o dificultar el adelantamiento.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 86,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a86"
+   }
+  },
+  {
+   "id": "es-lote1-047",
+   "tema": "adelantamiento",
+   "enunciado": "¿Puede adelantar a un vehículo que ya está adelantando a otro si para ello invade el sentido contrario?",
+   "opciones": [
+    "No, está prohibido en todo caso",
+    "Sí, si hay visibilidad",
+    "Solo en autovías"
+   ],
+   "correcta": 0,
+   "explicacion": "Se prohíbe en todo caso si el tercer vehículo debe invadir la parte reservada al sentido contrario.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 84,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a84"
+   }
+  },
+  {
+   "id": "es-lote1-048",
+   "tema": "adelantamiento",
+   "enunciado": "¿Dónde está prohibido adelantar?",
+   "opciones": [
+    "En los pasos para peatones señalizados y sus proximidades",
+    "En rectas con buena visibilidad",
+    "En autopistas"
+   ],
+   "correcta": 0,
+   "explicacion": "Se prohíbe en pasos de peatones señalizados, intersecciones con vías ciclistas, pasos a nivel y sus proximidades.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 87,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a87"
+   }
+  },
+  {
+   "id": "es-lote1-049",
+   "tema": "adelantamiento",
+   "enunciado": "Al rebasar un vehículo averiado que ocupa parte de su carril, ¿qué debe hacer?",
+   "opciones": [
+    "Dejar al menos 1,5 m y reducir 20 km/h respecto al límite",
+    "Tocar el claxon y mantener la velocidad",
+    "Detenerse detrás hasta que lo retiren"
+   ],
+   "correcta": 0,
+   "explicacion": "Anchura de seguridad de al menos 1,5 m y reducción de al menos 20 km/h respecto al límite.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 88,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a88"
+   }
+  },
+  {
+   "id": "es-lote1-050",
+   "tema": "adelantamiento",
+   "enunciado": "En un tramo con prohibición de adelantar, ¿puede adelantar a un ciclista invadiendo el carril contrario?",
+   "opciones": [
+    "No, nunca",
+    "Solo si el ciclista se lo indica",
+    "Sí, si se puede hacer sin peligro"
+   ],
+   "correcta": 2,
+   "explicacion": "Se permite adelantar a ciclos, ciclomotores y otros usuarios lentos si se hace sin riesgo.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 88,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a88"
+   }
+  },
+  {
+   "id": "es-lote1-051",
+   "tema": "parada",
+   "enunciado": "En una vía interurbana, la parada debe hacerse…",
+   "opciones": [
+    "en la calzada, junto al borde izquierdo",
+    "fuera de la calzada, a la derecha, dejando libre la parte transitable del arcén",
+    "en el arcén, ocupándolo entero"
+   ],
+   "correcta": 1,
+   "explicacion": "Siempre fuera de la calzada, en el lado derecho y dejando libre la parte transitable del arcén.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 90,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a90"
+   }
+  },
+  {
+   "id": "es-lote1-052",
+   "tema": "parada",
+   "enunciado": "En una calle urbana de sentido único, ¿en qué lado se puede estacionar?",
+   "opciones": [
+    "Solo en el derecho",
+    "En el derecho o en el izquierdo",
+    "Solo en el izquierdo"
+   ],
+   "correcta": 1,
+   "explicacion": "En vías urbanas de sentido único también se puede en el lado izquierdo.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 90,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a90"
+   }
+  },
+  {
+   "id": "es-lote1-053",
+   "tema": "parada",
+   "enunciado": "Se considera estacionamiento peligroso cuando la distancia entre su vehículo y el borde opuesto de la calzada es inferior a…",
+   "opciones": [
+    "2 metros",
+    "3 metros",
+    "4 metros"
+   ],
+   "correcta": 1,
+   "explicacion": "Menos de 3 metros hasta el borde opuesto o una línea continua.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 91,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a91"
+   }
+  },
+  {
+   "id": "es-lote1-054",
+   "tema": "parada",
+   "enunciado": "Al estacionar un turismo con caja de cambios manual en pendiente ascendente, debe dejar puesta…",
+   "opciones": [
+    "la primera velocidad",
+    "la marcha atrás",
+    "el punto muerto"
+   ],
+   "correcta": 0,
+   "explicacion": "Primera en pendiente ascendente y marcha atrás en descendente.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 92,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a92"
+   }
+  },
+  {
+   "id": "es-lote1-055",
+   "tema": "parada",
+   "enunciado": "¿Está permitido parar en un paso para ciclistas?",
+   "opciones": [
+    "Sí, si es un momento",
+    "No",
+    "Solo por la noche"
+   ],
+   "correcta": 1,
+   "explicacion": "Se prohíbe parar en pasos a nivel, pasos para ciclistas y pasos para peatones.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 94,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a94"
+   }
+  },
+  {
+   "id": "es-lote1-056",
+   "tema": "parada",
+   "enunciado": "¿Se puede estacionar en doble fila sin conductor?",
+   "opciones": [
+    "Sí, con las luces de emergencia",
+    "Sí, durante menos de 2 minutos",
+    "No, está prohibido"
+   ],
+   "correcta": 2,
+   "explicacion": "Está prohibido estacionar en doble fila.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 94,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a94"
+   }
+  },
+  {
+   "id": "es-lote1-057",
+   "tema": "parada",
+   "enunciado": "En una autovía, ¿dónde se puede parar?",
+   "opciones": [
+    "Solo en las zonas habilitadas para ello",
+    "En el arcén",
+    "En el carril derecho"
+   ],
+   "correcta": 0,
+   "explicacion": "En autopistas y autovías se prohíbe parar salvo en zonas habilitadas.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 94,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a94"
+   }
+  },
+  {
+   "id": "es-lote1-058",
+   "tema": "seguridad",
+   "enunciado": "¿Qué menores deben usar sistema de retención infantil?",
+   "opciones": [
+    "Los menores de 12 años",
+    "Los menores de 3 años",
+    "Los de estatura igual o inferior a 135 cm"
+   ],
+   "correcta": 2,
+   "explicacion": "Los menores de estatura igual o inferior a 135 cm.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 117,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a117"
+   }
+  },
+  {
+   "id": "es-lote1-059",
+   "tema": "seguridad",
+   "enunciado": "Por norma general, los niños que necesitan sistema de retención infantil deben ir…",
+   "opciones": [
+    "en el asiento delantero",
+    "en cualquier asiento",
+    "en los asientos traseros"
+   ],
+   "correcta": 2,
+   "explicacion": "Deben situarse en los asientos traseros, salvo las excepciones previstas.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 117,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a117"
+   }
+  },
+  {
+   "id": "es-lote1-060",
+   "tema": "seguridad",
+   "enunciado": "Una silla infantil orientada hacia atrás en el asiento delantero solo puede usarse si…",
+   "opciones": [
+    "el airbag frontal está desactivado",
+    "el niño pesa más de 10 kg",
+    "el trayecto es urbano"
+   ],
+   "correcta": 0,
+   "explicacion": "Si hay airbag frontal, solo pueden ir orientados hacia atrás con el airbag desactivado.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 117,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a117"
+   }
+  },
+  {
+   "id": "es-lote1-061",
+   "tema": "seguridad",
+   "enunciado": "¿Puede el conductor quitarse el cinturón para hacer una maniobra de marcha atrás?",
+   "opciones": [
+    "Sí",
+    "No",
+    "Solo en garajes"
+   ],
+   "correcta": 0,
+   "explicacion": "Al hacer marcha atrás o estacionar se puede circular sin cinturón.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 119,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a119"
+   }
+  },
+  {
+   "id": "es-lote1-062",
+   "tema": "seguridad",
+   "enunciado": "Los conductores de motocicletas, además del casco, deben llevar guantes de protección…",
+   "opciones": [
+    "en todo tipo de vías",
+    "en vías interurbanas",
+    "solo de noche"
+   ],
+   "correcta": 1,
+   "explicacion": "Guantes de protección en vías interurbanas; casco y calzado cerrado en todo tipo de vías.",
+   "permisos": [
+    "A",
+    "A1",
+    "A2",
+    "AM",
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 118,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a118"
+   }
+  },
+  {
+   "id": "es-lote1-063",
+   "tema": "seguridad",
+   "enunciado": "¿Cuándo es obligatorio el casco para un ciclista adulto que no es profesional?",
+   "opciones": [
+    "En todas las vías",
+    "Nunca",
+    "En vías interurbanas"
+   ],
+   "correcta": 2,
+   "explicacion": "En vías interurbanas; los menores de 16 años en todo tipo de vías.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 118,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a118"
+   }
+  },
+  {
+   "id": "es-lote1-064",
+   "tema": "seguridad",
+   "enunciado": "¿Cuándo debe ponerse el chaleco reflectante el conductor de un turismo?",
+   "opciones": [
+    "Siempre que conduzca de noche",
+    "Solo en autopistas",
+    "Al salir del vehículo y ocupar la calzada o el arcén en vía interurbana"
+   ],
+   "correcta": 2,
+   "explicacion": "Al salir del vehículo y ocupar la calzada o el arcén de vías interurbanas.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 118,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a118"
+   }
+  },
+  {
+   "id": "es-lote1-065",
+   "tema": "emergencias",
+   "enunciado": "Tras una avería en autovía sin posibilidad de seguir, si hay un lugar seguro fuera de la vía, los ocupantes deben…",
+   "opciones": [
+    "salir por el lado contrario al tráfico y ponerse en lugar seguro",
+    "quedarse dentro con el cinturón",
+    "colocarse detrás del vehículo en el arcén"
+   ],
+   "correcta": 0,
+   "explicacion": "Deben abandonarlo por el lado contrario al tráfico, sin permanecer en carriles ni arcenes.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 130,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a130"
+   }
+  },
+  {
+   "id": "es-lote1-066",
+   "tema": "emergencias",
+   "enunciado": "Si no pueden salir del vehículo con seguridad tras una avería, los ocupantes…",
+   "opciones": [
+    "saldrán al arcén igualmente",
+    "se sentarán en el quitamiedos",
+    "permanecerán dentro con el cinturón abrochado"
+   ],
+   "correcta": 2,
+   "explicacion": "Si no es seguro salir, se quedan en el habitáculo con el cinturón abrochado.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 130,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a130"
+   }
+  },
+  {
+   "id": "es-lote1-067",
+   "tema": "emergencias",
+   "enunciado": "¿Dónde debe rellenarse el parte amistoso tras un accidente?",
+   "opciones": [
+    "En el arcén, junto a los vehículos",
+    "Dentro del vehículo en la calzada",
+    "En un lugar seguro fuera de la vía"
+   ],
+   "correcta": 2,
+   "explicacion": "Se prohíbe hacerlo en la plataforma de circulación.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 130,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a130"
+   }
+  },
+  {
+   "id": "es-lote1-068",
+   "tema": "emergencias",
+   "enunciado": "Un vehículo averiado que puede seguir circulando y necesita auxilio debe…",
+   "opciones": [
+    "detenerse en el carril izquierdo",
+    "parar en la mediana",
+    "dirigirse a la primera salida usando el arcén derecho"
+   ],
+   "correcta": 2,
+   "explicacion": "Abandonará cuanto antes los carriles y usará el arcén derecho hacia la primera salida.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 130,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a130"
+   }
+  },
+  {
+   "id": "es-lote1-069",
+   "tema": "alumbrado",
+   "enunciado": "¿A partir de qué anchura debe llevar encendidas las luces de gálibo un vehículo de noche?",
+   "opciones": [
+    "Más de 2,50 m",
+    "Más de 1,80 m",
+    "Más de 2,10 m"
+   ],
+   "correcta": 2,
+   "explicacion": "Si la anchura excede de 2,10 metros, también la de gálibo.",
+   "permisos": [
+    "B",
+    "C",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 99,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a99"
+   }
+  },
+  {
+   "id": "es-lote1-070",
+   "tema": "alumbrado",
+   "enunciado": "¿Cuándo es obligatoria la luz de largo alcance?",
+   "opciones": [
+    "De noche, fuera de poblado, en vías insuficientemente iluminadas y a más de 40 km/h",
+    "Siempre de noche",
+    "En cualquier túnel"
+   ],
+   "correcta": 0,
+   "explicacion": "Fuera de poblado, de noche, en vías mal iluminadas y a más de 40 km/h, salvo que deba usarse la de cruce.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 100,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a100"
+   }
+  },
+  {
+   "id": "es-lote1-071",
+   "tema": "alumbrado",
+   "enunciado": "Una vía está insuficientemente iluminada cuando no puede leerse una matrícula a…",
+   "opciones": [
+    "5 metros",
+    "10 metros",
+    "25 metros"
+   ],
+   "correcta": 1,
+   "explicacion": "O cuando no se distingue un vehículo oscuro a 50 metros.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 100,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a100"
+   }
+  },
+  {
+   "id": "es-lote1-072",
+   "tema": "alumbrado",
+   "enunciado": "¿Puede llevar encendida la luz de largo alcance con el vehículo estacionado?",
+   "opciones": [
+    "Sí",
+    "No",
+    "Solo en vías sin iluminar"
+   ],
+   "correcta": 1,
+   "explicacion": "Se prohíbe la luz de largo alcance con el vehículo parado o estacionado.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 100,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a100"
+   }
+  },
+  {
+   "id": "es-lote1-073",
+   "tema": "alumbrado",
+   "enunciado": "Si otro vehículo le deslumbra, debe…",
+   "opciones": [
+    "deslumbrarle también",
+    "acelerar para pasar rápido",
+    "reducir la velocidad lo necesario, incluso hasta detenerse"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe reducir lo necesario, incluso hasta detenerse.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 102,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a102"
+   }
+  },
+  {
+   "id": "es-lote1-074",
+   "tema": "alumbrado",
+   "enunciado": "¿Qué vehículos deben llevar la luz de cruce encendida también de día en cualquier vía?",
+   "opciones": [
+    "Los turismos",
+    "Las motocicletas",
+    "Los camiones"
+   ],
+   "correcta": 1,
+   "explicacion": "Las motocicletas en cualquier vía, y todos los vehículos en carriles reversibles o adicionales.",
+   "permisos": [
+    "A",
+    "A1",
+    "A2",
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 104,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a104"
+   }
+  },
+  {
+   "id": "es-lote1-075",
+   "tema": "alumbrado",
+   "enunciado": "¿Cuándo se debe encender la luz antiniebla trasera?",
+   "opciones": [
+    "Con cualquier lluvia",
+    "Siempre en túneles",
+    "Con niebla espesa, lluvia muy intensa o fuerte nevada"
+   ],
+   "correcta": 2,
+   "explicacion": "Solo en condiciones especialmente desfavorables.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 106,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a106"
+   }
+  },
+  {
+   "id": "es-lote1-076",
+   "tema": "alumbrado",
+   "enunciado": "¿Se puede usar la luz antiniebla delantera sin niebla?",
+   "opciones": [
+    "Sí, en vías estrechas con muchas curvas de 6,50 m de calzada o menos, señalizadas",
+    "No, nunca",
+    "Sí, siempre de noche"
+   ],
+   "correcta": 0,
+   "explicacion": "También en vías estrechas con muchas curvas, con calzada de 6,50 m o menos y señal de curvas sucesivas.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 106,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a106"
+   }
+  },
+  {
+   "id": "es-lote1-077",
+   "tema": "senales_conductor",
+   "enunciado": "Cuando cambia de carril, ¿cuándo debe apagar el intermitente?",
+   "opciones": [
+    "Pasados 100 metros",
+    "Cuando le adelanten",
+    "Tan pronto como el vehículo adopte la nueva trayectoria"
+   ],
+   "correcta": 2,
+   "explicacion": "Solo se avisa el desplazamiento lateral; la advertencia concluye al adoptar la nueva trayectoria.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 109,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a109"
+   }
+  },
+  {
+   "id": "es-lote1-078",
+   "tema": "senales_conductor",
+   "enunciado": "Al detenerse en una autovía por una emergencia, debe señalizarlo con…",
+   "opciones": [
+    "la bocina",
+    "la luz de emergencia y, en su caso, las de posición",
+    "la luz antiniebla trasera"
+   ],
+   "correcta": 1,
+   "explicacion": "En autopistas, autovías o con poca visibilidad: luz de emergencia y, en su caso, de posición.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 109,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a109"
+   }
+  },
+  {
+   "id": "es-lote2-001",
+   "tema": "senales",
+   "enunciado": "Si un agente le ordena pasar y el semáforo está en rojo, ¿qué debe hacer?",
+   "opciones": [
+    "Obedecer al agente",
+    "Esperar al verde",
+    "Pitar para avisar al agente"
+   ],
+   "correcta": 0,
+   "explicacion": "Las órdenes de los agentes prevalecen sobre cualquier otra señal.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 133,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a133"
+   }
+  },
+  {
+   "id": "es-lote2-002",
+   "tema": "senales",
+   "enunciado": "¿Qué prevalece, un semáforo o una señal vertical?",
+   "opciones": [
+    "La señal vertical",
+    "El semáforo",
+    "La que esté más cerca"
+   ],
+   "correcta": 1,
+   "explicacion": "Orden: agentes, señalización circunstancial y balizamiento, semáforos, señales verticales y marcas viales.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 133,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a133"
+   }
+  },
+  {
+   "id": "es-lote2-003",
+   "tema": "senales",
+   "enunciado": "Una señal provisional de obras indica 60 km/h y una señal fija, 80 km/h. ¿A qué velocidad máxima puede circular?",
+   "opciones": [
+    "80 km/h",
+    "70 km/h",
+    "60 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "La señalización circunstancial que modifica el régimen normal de la vía prevalece sobre las señales fijas.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 133,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a133"
+   }
+  },
+  {
+   "id": "es-lote2-004",
+   "tema": "senales",
+   "enunciado": "Dos señales del mismo tipo parecen contradecirse. ¿Cuál prevalece?",
+   "opciones": [
+    "La más restrictiva",
+    "La más reciente",
+    "La más grande"
+   ],
+   "correcta": 0,
+   "explicacion": "Entre señales del mismo tipo prevalece la más restrictiva.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 133,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a133"
+   }
+  },
+  {
+   "id": "es-lote2-005",
+   "tema": "senales",
+   "enunciado": "¿Qué ocupa el último lugar en el orden de preferencia de las señales?",
+   "opciones": [
+    "Los semáforos",
+    "Las señales verticales",
+    "Las marcas viales"
+   ],
+   "correcta": 2,
+   "explicacion": "Las marcas viales son las últimas en el orden de preferencia.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 133,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a133"
+   }
+  },
+  {
+   "id": "es-lote2-006",
+   "tema": "senales",
+   "enunciado": "Una señal de prohibición colocada junto al cartel con el nombre de un pueblo se aplica…",
+   "opciones": [
+    "solo hasta el siguiente cruce",
+    "solo a los vehículos pesados",
+    "a todo el poblado, salvo que otra señal indique lo contrario"
+   ],
+   "correcta": 2,
+   "explicacion": "Las señales de reglamentación junto al nombre del poblado rigen en todo el poblado salvo señalización distinta.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 145,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a145"
+   }
+  },
+  {
+   "id": "es-lote2-007",
+   "tema": "senales",
+   "enunciado": "¿Desde dónde rige una señal de reglamentación?",
+   "opciones": [
+    "Desde 100 metros antes",
+    "Desde la siguiente intersección",
+    "Desde el lugar donde está colocada, salvo que un panel indique otra distancia"
+   ],
+   "correcta": 2,
+   "explicacion": "Rige desde la sección donde está colocada, salvo panel complementario que indique distancia.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 145,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a145"
+   }
+  },
+  {
+   "id": "es-lote2-008",
+   "tema": "senales",
+   "enunciado": "¿Para qué sirven las señales de advertencia de peligro?",
+   "opciones": [
+    "Para indicar la proximidad de un peligro difícil de percibir a tiempo",
+    "Para prohibir maniobras",
+    "Para informar de servicios"
+   ],
+   "correcta": 0,
+   "explicacion": "Advierten de un peligro difícil de percibir a tiempo para que se adopten las normas de comportamiento adecuadas.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 144,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a144"
+   }
+  },
+  {
+   "id": "es-lote2-009",
+   "tema": "senales",
+   "enunciado": "En autopistas y autovías, ¿a qué distancia suelen colocarse las señales de preseñalización de una salida?",
+   "opciones": [
+    "150 metros",
+    "500 metros",
+    "1.000 metros"
+   ],
+   "correcta": 1,
+   "explicacion": "Como norma general, unos 500 metros en autopistas y autovías; en poblado puede reducirse a unos 50 metros.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 146,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a146"
+   }
+  },
+  {
+   "id": "es-lote2-010",
+   "tema": "marcas",
+   "enunciado": "¿Qué significa una línea longitudinal continua en el centro de la calzada?",
+   "opciones": [
+    "Que se puede pisar para adelantar",
+    "Que indica un carril reversible",
+    "Que no se debe atravesar ni circular sobre ella"
+   ],
+   "correcta": 2,
+   "explicacion": "Ningún conductor debe atravesarla ni circular sobre ella, ni por su izquierda si separa sentidos.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 167,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a167"
+   }
+  },
+  {
+   "id": "es-lote2-011",
+   "tema": "marcas",
+   "enunciado": "Hay una línea continua adosada a una discontinua. Usted circula por el lado de la discontinua. ¿Puede cruzarla para adelantar?",
+   "opciones": [
+    "No",
+    "Sí, si es seguro",
+    "Solo a ciclistas"
+   ],
+   "correcta": 1,
+   "explicacion": "Solo cuenta la línea situada en el lado por el que se circula.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 167,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a167"
+   }
+  },
+  {
+   "id": "es-lote2-012",
+   "tema": "marcas",
+   "enunciado": "¿Qué indican dos líneas discontinuas que delimitan un carril por ambos lados?",
+   "opciones": [
+    "Un carril bus",
+    "Un arcén",
+    "Un carril reversible"
+   ],
+   "correcta": 2,
+   "explicacion": "Las líneas discontinuas dobles a ambos lados indican un carril reversible.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 167,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a167"
+   }
+  },
+  {
+   "id": "es-lote2-013",
+   "tema": "marcas",
+   "enunciado": "Una línea discontinua con trazos más cortos de lo normal anuncia…",
+   "opciones": [
+    "el final de la vía",
+    "un carril de aceleración",
+    "la proximidad de una línea continua o de un tramo de riesgo especial"
+   ],
+   "correcta": 2,
+   "explicacion": "Los trazos más juntos anuncian una línea continua o un tramo de riesgo especial.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 167,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a167"
+   }
+  },
+  {
+   "id": "es-lote2-014",
+   "tema": "marcas",
+   "enunciado": "¿Se puede circular sobre una línea discontinua?",
+   "opciones": [
+    "Sí, siempre",
+    "No, salvo en calzadas con carriles de menos de 3 metros y si la seguridad lo permite",
+    "Solo de noche"
+   ],
+   "correcta": 1,
+   "explicacion": "Solo cuando es necesario en carriles estrechos de menos de tres metros.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 167,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a167"
+   }
+  },
+  {
+   "id": "es-lote2-015",
+   "tema": "marcas",
+   "enunciado": "¿Qué indica una línea transversal discontinua?",
+   "opciones": [
+    "Línea donde detenerse si hay que ceder el paso",
+    "Línea de detención por stop",
+    "Paso para peatones"
+   ],
+   "correcta": 0,
+   "explicacion": "Es la línea de detención para ceder el paso (ceda el paso, flecha verde de giro o normas de prioridad).",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 168,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a168"
+   }
+  },
+  {
+   "id": "es-lote2-016",
+   "tema": "marcas",
+   "enunciado": "¿Qué indica una línea transversal continua?",
+   "opciones": [
+    "Que se debe ceder el paso sin detenerse",
+    "El inicio de un carril bus",
+    "Línea de detención que no debe franquearse cuando una señal o un semáforo obliga a detenerse"
+   ],
+   "correcta": 2,
+   "explicacion": "Es una línea de detención vinculada a stop, semáforo, paso de peatones, agente o paso a nivel.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 168,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a168"
+   }
+  },
+  {
+   "id": "es-lote2-017",
+   "tema": "marcas",
+   "enunciado": "Tras detenerse en la línea de un stop, no ve bien la vía transversal. ¿Qué debe hacer?",
+   "opciones": [
+    "Salir despacio sin parar",
+    "Detenerse de nuevo en el punto donde tenga visibilidad",
+    "Tocar la bocina y continuar"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe detenerse otra vez donde tenga visibilidad, sin poner en peligro a nadie.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 168,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a168"
+   }
+  },
+  {
+   "id": "es-lote2-018",
+   "tema": "marcas",
+   "enunciado": "¿Cómo se marca un paso para ciclistas?",
+   "opciones": [
+    "Con franjas blancas anchas",
+    "Con dos líneas transversales discontinuas y paralelas",
+    "Con una línea amarilla"
+   ],
+   "correcta": 1,
+   "explicacion": "Dos líneas transversales discontinuas y paralelas; en ellos los ciclistas tienen preferencia.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 168,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a168"
+   }
+  },
+  {
+   "id": "es-lote2-019",
+   "tema": "marcas",
+   "enunciado": "Un triángulo pintado en la calzada con el vértice hacia usted significa…",
+   "opciones": [
+    "peligro",
+    "fin de carril",
+    "ceda el paso en la próxima intersección"
+   ],
+   "correcta": 2,
+   "explicacion": "Es la señal horizontal de ceda el paso.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 169,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a169"
+   }
+  },
+  {
+   "id": "es-lote2-020",
+   "tema": "marcas",
+   "enunciado": "Una flecha en el centro de la calzada que apunta a la derecha anuncia…",
+   "opciones": [
+    "una salida",
+    "la proximidad de una línea continua: debe volver al carril derecho",
+    "el final de la autovía"
+   ],
+   "correcta": 1,
+   "explicacion": "Es la flecha de retorno: anuncia una línea continua y obliga a volver al carril derecho cuanto antes.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 169,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a169"
+   }
+  },
+  {
+   "id": "es-lote2-021",
+   "tema": "marcas",
+   "enunciado": "Hay una velocidad pintada en un carril delimitado por líneas. ¿A quién afecta?",
+   "opciones": [
+    "Solo a los vehículos de ese carril",
+    "A todos los carriles",
+    "A los vehículos pesados"
+   ],
+   "correcta": 0,
+   "explicacion": "Si está en un carril delimitado, la limitación solo afecta a ese carril.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 169,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a169"
+   }
+  },
+  {
+   "id": "es-lote2-022",
+   "tema": "marcas",
+   "enunciado": "¿Puede entrar con su vehículo en una zona cebreada (franjas oblicuas enmarcadas por línea continua)?",
+   "opciones": [
+    "Sí, para adelantar",
+    "No, salvo los vehículos obligados a circular por el arcén",
+    "Sí, para girar"
+   ],
+   "correcta": 1,
+   "explicacion": "Ningún conductor debe entrar en el cebreado, salvo los obligados a circular por el arcén.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 170,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a170"
+   }
+  },
+  {
+   "id": "es-lote2-023",
+   "tema": "marcas",
+   "enunciado": "¿Qué anuncian las letras «P» y «N» pintadas a cada lado de un aspa?",
+   "opciones": [
+    "Una parada de autobús",
+    "Una zona de parking",
+    "Un paso a nivel próximo"
+   ],
+   "correcta": 2,
+   "explicacion": "Indican la proximidad de un paso a nivel.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 170,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a170"
+   }
+  },
+  {
+   "id": "es-lote2-024",
+   "tema": "permisos",
+   "enunciado": "¿Qué edad mínima se exige para obtener el permiso B?",
+   "opciones": [
+    "17 años",
+    "18 años",
+    "16 años"
+   ],
+   "correcta": 1,
+   "explicacion": "Permiso B: 18 años cumplidos.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Conductores",
+    "id": "BOE-A-2009-9481",
+    "articulo": 4,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a4"
+   }
+  },
+  {
+   "id": "es-lote2-025",
+   "tema": "permisos",
+   "enunciado": "¿Qué edad mínima se exige para el permiso AM?",
+   "opciones": [
+    "15 años",
+    "14 años",
+    "16 años"
+   ],
+   "correcta": 0,
+   "explicacion": "AM: 15 años cumplidos.",
+   "permisos": [
+    "AM",
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Conductores",
+    "id": "BOE-A-2009-9481",
+    "articulo": 4,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a4"
+   }
+  },
+  {
+   "id": "es-lote2-026",
+   "tema": "permisos",
+   "enunciado": "¿Cuál es la masa máxima autorizada de un automóvil que se puede conducir con el permiso B?",
+   "opciones": [
+    "4.250 kg",
+    "3.500 kg",
+    "7.500 kg"
+   ],
+   "correcta": 1,
+   "explicacion": "Automóviles de hasta 3.500 kg de MMA y no más de 8 pasajeros además del conductor.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Conductores",
+    "id": "BOE-A-2009-9481",
+    "articulo": 4,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a4"
+   }
+  },
+  {
+   "id": "es-lote2-027",
+   "tema": "permisos",
+   "enunciado": "Con el permiso B, ¿cuántos pasajeros como máximo puede llevar además del conductor?",
+   "opciones": [
+    "8",
+    "9",
+    "7"
+   ],
+   "correcta": 0,
+   "explicacion": "No más de ocho pasajeros además del conductor.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Conductores",
+    "id": "BOE-A-2009-9481",
+    "articulo": 4,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a4"
+   }
+  },
+  {
+   "id": "es-lote2-028",
+   "tema": "permisos",
+   "enunciado": "Con el permiso B, ¿qué remolque puede enganchar sin más requisitos?",
+   "opciones": [
+    "Uno de hasta 1.500 kg de MMA",
+    "Uno de hasta 750 kg de MMA",
+    "Cualquiera si el conjunto no supera 3.500 kg"
+   ],
+   "correcta": 1,
+   "explicacion": "Remolques de hasta 750 kg; con más de 750 kg, el conjunto no puede superar 4.250 kg (y por encima de 3.500 kg se exige prueba o formación).",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Conductores",
+    "id": "BOE-A-2009-9481",
+    "articulo": 4,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a4"
+   }
+  },
+  {
+   "id": "es-lote2-029",
+   "tema": "permisos",
+   "enunciado": "Con el permiso B, ¿hasta qué masa máxima del conjunto puede llevar un remolque de más de 750 kg?",
+   "opciones": [
+    "4.250 kg",
+    "3.500 kg",
+    "5.000 kg"
+   ],
+   "correcta": 0,
+   "explicacion": "El conjunto no puede superar 4.250 kg; si pasa de 3.500 kg, hace falta superar la prueba o la formación correspondiente.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Conductores",
+    "id": "BOE-A-2009-9481",
+    "articulo": 4,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a4"
+   }
+  },
+  {
+   "id": "es-lote2-030",
+   "tema": "permisos",
+   "enunciado": "¿Qué antigüedad del permiso B se necesita para conducir en España motocicletas de la clase A1?",
+   "opciones": [
+    "Más de 2 años",
+    "Más de 3 años",
+    "Más de 5 años"
+   ],
+   "correcta": 1,
+   "explicacion": "Con un B de más de tres años se pueden conducir en territorio nacional las motos que autoriza el A1.",
+   "permisos": [
+    "B",
+    "A1"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Conductores",
+    "id": "BOE-A-2009-9481",
+    "articulo": 4,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a4"
+   }
+  },
+  {
+   "id": "es-lote2-031",
+   "tema": "permisos",
+   "enunciado": "¿Autoriza el permiso B a conducir ciclomotores?",
+   "opciones": [
+    "No",
+    "Solo de tres ruedas",
+    "Sí"
+   ],
+   "correcta": 2,
+   "explicacion": "El permiso B incluye ciclomotores, triciclos y cuatriciclos de motor.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Conductores",
+    "id": "BOE-A-2009-9481",
+    "articulo": 4,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a4"
+   }
+  },
+  {
+   "id": "es-lote2-032",
+   "tema": "permisos",
+   "enunciado": "Para obtener el permiso C, ¿qué permiso hay que tener antes?",
+   "opciones": [
+    "El A2",
+    "El B en vigor",
+    "El C1 con 2 años"
+   ],
+   "correcta": 1,
+   "explicacion": "Los permisos C1, C, D1 y D solo se expiden a titulares de un permiso B en vigor.",
+   "permisos": [
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Conductores",
+    "id": "BOE-A-2009-9481",
+    "articulo": 5,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a5"
+   }
+  },
+  {
+   "id": "es-lote2-033",
+   "tema": "permisos",
+   "enunciado": "¿Cuánto dura el permiso B para un conductor de 40 años?",
+   "opciones": [
+    "5 años",
+    "10 años",
+    "15 años"
+   ],
+   "correcta": 1,
+   "explicacion": "10 años hasta los 65; a partir de esa edad, 5 años.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Conductores",
+    "id": "BOE-A-2009-9481",
+    "articulo": 12,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a12"
+   }
+  },
+  {
+   "id": "es-lote2-034",
+   "tema": "permisos",
+   "enunciado": "¿Cuánto dura el permiso B a partir de los 65 años?",
+   "opciones": [
+    "3 años",
+    "5 años",
+    "2 años"
+   ],
+   "correcta": 1,
+   "explicacion": "A partir de los 65 años, 5 años.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Conductores",
+    "id": "BOE-A-2009-9481",
+    "articulo": 12,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a12"
+   }
+  },
+  {
+   "id": "es-lote2-035",
+   "tema": "permisos",
+   "enunciado": "¿Puede conducir con el permiso caducado si renueva la semana que viene?",
+   "opciones": [
+    "Sí, durante un mes",
+    "No, el permiso vencido no autoriza a conducir",
+    "Sí, llevando el justificante de cita"
+   ],
+   "correcta": 1,
+   "explicacion": "El permiso cuya vigencia ha vencido no autoriza a conducir y puede ser intervenido.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Conductores",
+    "id": "BOE-A-2009-9481",
+    "articulo": 12,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a12"
+   }
+  },
+  {
+   "id": "es-lote2-036",
+   "tema": "permisos",
+   "enunciado": "¿Cuánto dura el permiso C o D para un conductor menor de 65 años?",
+   "opciones": [
+    "5 años",
+    "10 años",
+    "3 años"
+   ],
+   "correcta": 0,
+   "explicacion": "C1, C, D1, D y sus +E: 5 años hasta los 65 y 3 años después.",
+   "permisos": [
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Conductores",
+    "id": "BOE-A-2009-9481",
+    "articulo": 12,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481#a12"
+   }
+  },
+  {
+   "id": "es-lote2-037",
+   "tema": "puntos",
+   "enunciado": "¿Con cuántos puntos empieza un conductor novel?",
+   "opciones": [
+    "12",
+    "10",
+    "8"
+   ],
+   "correcta": 2,
+   "explicacion": "Ocho puntos para titulares con antigüedad no superior a tres años.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": 63,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a63"
+   }
+  },
+  {
+   "id": "es-lote2-038",
+   "tema": "puntos",
+   "enunciado": "¿Con cuántos puntos empieza un conductor con más de 3 años de permiso?",
+   "opciones": [
+    "15",
+    "12",
+    "8"
+   ],
+   "correcta": 1,
+   "explicacion": "El crédito inicial general es de 12 puntos.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": 63,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a63"
+   }
+  },
+  {
+   "id": "es-lote2-039",
+   "tema": "puntos",
+   "enunciado": "¿Cuál es el número máximo de puntos que se puede acumular?",
+   "opciones": [
+    "15",
+    "12",
+    "14"
+   ],
+   "correcta": 0,
+   "explicacion": "Con bonificaciones por no cometer infracciones y cursos se llega como máximo a 15 puntos.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": 63,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a63"
+   }
+  },
+  {
+   "id": "es-lote2-040",
+   "tema": "puntos",
+   "enunciado": "Si tiene permiso B y obtiene el C, ¿cuántos créditos de puntos tiene?",
+   "opciones": [
+    "Uno único para todos",
+    "Uno por cada permiso",
+    "Ninguno en el C hasta 3 años"
+   ],
+   "correcta": 0,
+   "explicacion": "El crédito de puntos es único para todas las autorizaciones del conductor.",
+   "permisos": [
+    "B",
+    "C",
+    "D"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": 63,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a63"
+   }
+  },
+  {
+   "id": "es-lote2-041",
+   "tema": "puntos",
+   "enunciado": "¿Cuántos puntos se recuperan al superar un curso de conducción segura y eficiente?",
+   "opciones": [
+    "4",
+    "2",
+    "6"
+   ],
+   "correcta": 1,
+   "explicacion": "Dos puntos adicionales, hasta un máximo de 15, con un curso de cada tipo cada dos años como máximo.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": 63,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a63"
+   }
+  },
+  {
+   "id": "es-lote2-042",
+   "tema": "puntos",
+   "enunciado": "Como norma general, ¿cuántos puntos como máximo se pueden perder en un mismo día?",
+   "opciones": [
+    "6",
+    "8",
+    "12"
+   ],
+   "correcta": 1,
+   "explicacion": "No más de 8 puntos por día, salvo determinadas infracciones muy graves.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": 64,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a64"
+   }
+  },
+  {
+   "id": "es-lote2-043",
+   "tema": "puntos",
+   "enunciado": "¿Cuántos puntos se pierden por usar el móvil sujetándolo con la mano mientras se conduce?",
+   "opciones": [
+    "3",
+    "4",
+    "6"
+   ],
+   "correcta": 2,
+   "explicacion": "Sujetar el móvil con la mano: 6 puntos.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": "Anexo II",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#anii"
+   }
+  },
+  {
+   "id": "es-lote2-044",
+   "tema": "puntos",
+   "enunciado": "¿Cuántos puntos se pierden por no usar el cinturón de seguridad?",
+   "opciones": [
+    "4",
+    "3",
+    "2"
+   ],
+   "correcta": 0,
+   "explicacion": "No usar, o usar mal, el cinturón, los sistemas de retención infantil, el casco y otros elementos de protección: 4 puntos.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": "Anexo II",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#anii"
+   }
+  },
+  {
+   "id": "es-lote2-045",
+   "tema": "puntos",
+   "enunciado": "¿Cuántos puntos se pierden por adelantar a un ciclista sin dejar 1,5 metros?",
+   "opciones": [
+    "6",
+    "4",
+    "3"
+   ],
+   "correcta": 0,
+   "explicacion": "Adelantar poniendo en peligro a ciclistas o sin la separación de 1,5 m: 6 puntos.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": "Anexo II",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#anii"
+   }
+  },
+  {
+   "id": "es-lote2-046",
+   "tema": "puntos",
+   "enunciado": "Un conductor general da 0,40 mg/l en aire espirado. ¿Cuántos puntos pierde?",
+   "opciones": [
+    "6",
+    "4",
+    "2"
+   ],
+   "correcta": 1,
+   "explicacion": "Más de 0,25 y hasta 0,50 mg/l: 4 puntos; más de 0,50 mg/l: 6 puntos.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": "Anexo II",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#anii"
+   }
+  },
+  {
+   "id": "es-lote2-047",
+   "tema": "puntos",
+   "enunciado": "¿Cuántos puntos se pierden por negarse a las pruebas de alcohol o drogas?",
+   "opciones": [
+    "4",
+    "8",
+    "6"
+   ],
+   "correcta": 2,
+   "explicacion": "Negarse a las pruebas de detección: 6 puntos.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": "Anexo II",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#anii"
+   }
+  },
+  {
+   "id": "es-lote2-048",
+   "tema": "puntos",
+   "enunciado": "¿Cuántos puntos se pierden por saltarse un semáforo en rojo?",
+   "opciones": [
+    "3",
+    "6",
+    "4"
+   ],
+   "correcta": 2,
+   "explicacion": "No detenerse en stop, ceda el paso o semáforo en rojo, o no respetar la preferencia: 4 puntos.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": "Anexo II",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#anii"
+   }
+  },
+  {
+   "id": "es-lote2-049",
+   "tema": "puntos",
+   "enunciado": "¿Cuántos puntos se pierden por hacer marcha atrás en una autovía?",
+   "opciones": [
+    "3",
+    "6",
+    "4"
+   ],
+   "correcta": 2,
+   "explicacion": "Marcha atrás en autopistas y autovías: 4 puntos.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": "Anexo II",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#anii"
+   }
+  },
+  {
+   "id": "es-lote2-050",
+   "tema": "puntos",
+   "enunciado": "¿Cuántos puntos se pierden por conducir con auriculares conectados a un reproductor?",
+   "opciones": [
+    "2",
+    "3",
+    "4"
+   ],
+   "correcta": 1,
+   "explicacion": "Auriculares, móvil entre el casco y la cabeza o uso manual del navegador: 3 puntos.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": "Anexo II",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#anii"
+   }
+  },
+  {
+   "id": "es-lote2-051",
+   "tema": "puntos",
+   "enunciado": "¿Cuántos puntos se pierden por llevar un detector de radares?",
+   "opciones": [
+    "3",
+    "6",
+    "Ninguno, está permitido"
+   ],
+   "correcta": 0,
+   "explicacion": "Detectores: 3 puntos. Los inhibidores: 6 puntos.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": "Anexo II",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#anii"
+   }
+  },
+  {
+   "id": "es-lote2-052",
+   "tema": "puntos",
+   "enunciado": "¿Cuántos puntos se pierden por no mantener la distancia de seguridad?",
+   "opciones": [
+    "4",
+    "2",
+    "6"
+   ],
+   "correcta": 0,
+   "explicacion": "No mantener la distancia de seguridad: 4 puntos.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": "Anexo II",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#anii"
+   }
+  },
+  {
+   "id": "es-lote2-053",
+   "tema": "puntos",
+   "enunciado": "¿Cuál es la multa por una infracción grave?",
+   "opciones": [
+    "100 euros",
+    "500 euros",
+    "200 euros"
+   ],
+   "correcta": 2,
+   "explicacion": "Leves: hasta 100 €; graves: 200 €; muy graves: 500 € (la velocidad tiene su propio cuadro).",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": 80,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a80"
+   }
+  },
+  {
+   "id": "es-lote2-054",
+   "tema": "puntos",
+   "enunciado": "¿Cuál es la multa por una infracción muy grave, en general?",
+   "opciones": [
+    "1.000 euros",
+    "500 euros",
+    "200 euros"
+   ],
+   "correcta": 1,
+   "explicacion": "Muy graves: 500 €, salvo casos específicos como alcohol con tasa doble o reincidencia (1.000 €).",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": 80,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a80"
+   }
+  },
+  {
+   "id": "es-lote2-055",
+   "tema": "puntos",
+   "enunciado": "¿Qué multa corresponde a quien circula con una tasa de alcohol superior al doble de la permitida?",
+   "opciones": [
+    "1.000 euros",
+    "500 euros",
+    "6.000 euros"
+   ],
+   "correcta": 0,
+   "explicacion": "1.000 € para quien supera el doble de la tasa o reincide en el año anterior.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": 80,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a80"
+   }
+  },
+  {
+   "id": "es-lote2-056",
+   "tema": "emergencias",
+   "enunciado": "Si presencia un accidente, ¿está obligado a hacer algo aunque no esté implicado?",
+   "opciones": [
+    "No",
+    "Sí, a auxiliar o pedir auxilio y colaborar",
+    "Solo si es médico"
+   ],
+   "correcta": 1,
+   "explicacion": "Quien se vea implicado, presencie o conozca un accidente debe auxiliar o pedir auxilio y colaborar.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de Tráfico",
+    "id": "BOE-A-2015-11722",
+    "articulo": 51,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11722#a51"
+   }
+  },
+  {
+   "id": "es-lote3-001",
+   "tema": "autopistas",
+   "enunciado": "En una autovía de dos carriles por sentido hay un atasco y los coches van a paso de peatón. ¿Dónde debe formarse el carril de emergencia?",
+   "opciones": [
+    "En el centro, entre los dos carriles",
+    "En el arcén derecho",
+    "En el carril izquierdo"
+   ],
+   "correcta": 0,
+   "explicacion": "Con dos carriles, el hueco para los vehículos prioritarios se deja en el centro (reforma en vigor desde el 1-10-2026).",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 32,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a32"
+   }
+  },
+  {
+   "id": "es-lote3-002",
+   "tema": "autopistas",
+   "enunciado": "En una autopista de tres carriles por sentido hay retención. Usted va por el carril central. ¿Hacia dónde debe orillarse?",
+   "opciones": [
+    "Hacia la izquierda",
+    "Hacia la derecha",
+    "No debe moverse"
+   ],
+   "correcta": 1,
+   "explicacion": "El carril izquierdo se orilla a la izquierda y los demás a la derecha; el hueco queda entre el izquierdo y el contiguo.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 32,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a32"
+   }
+  },
+  {
+   "id": "es-lote3-003",
+   "tema": "autopistas",
+   "enunciado": "En una autopista de tres carriles por sentido hay retención. Usted va por el carril izquierdo. ¿Qué debe hacer?",
+   "opciones": [
+    "Moverse todo lo posible a la izquierda",
+    "Cambiarse al carril central",
+    "Moverse a la derecha"
+   ],
+   "correcta": 0,
+   "explicacion": "Los vehículos del carril más a la izquierda deben moverse lo más a la izquierda posible.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 32,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a32"
+   }
+  },
+  {
+   "id": "es-lote3-004",
+   "tema": "autopistas",
+   "enunciado": "En una autovía con la calzada dificultada por la nieve, ¿qué está prohibido?",
+   "opciones": [
+    "Adelantar",
+    "Circular a menos de 60 km/h",
+    "Usar las luces de cruce"
+   ],
+   "correcta": 0,
+   "explicacion": "Con nieve se prohíbe adelantar y hay que ir por el carril derecho, dejando libres los demás para emergencias y quitanieves.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 32,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a32"
+   }
+  },
+  {
+   "id": "es-lote3-005",
+   "tema": "autopistas",
+   "enunciado": "Con nieve en una autovía de dos carriles por sentido, ¿por qué carril debe circular?",
+   "opciones": [
+    "Por el izquierdo",
+    "Por cualquiera",
+    "Por el derecho"
+   ],
+   "correcta": 2,
+   "explicacion": "Obligatorio el carril más a la derecha (con tres o más carriles se puede usar también su contiguo).",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 32,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a32"
+   }
+  },
+  {
+   "id": "es-lote3-006",
+   "tema": "autopistas",
+   "enunciado": "Si está señalizado, ¿pueden las motocicletas circular por el arcén derecho en un atasco? ¿A qué velocidad máxima?",
+   "opciones": [
+    "Sí, a 50 km/h",
+    "Sí, a 30 km/h como máximo y en fila de a uno",
+    "No, nunca"
+   ],
+   "correcta": 1,
+   "explicacion": "Solo en tramos señalizados, con el tráfico detenido por congestión, a 30 km/h máximo y en columna de a uno.",
+   "permisos": [
+    "A",
+    "A1",
+    "A2",
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 36,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a36"
+   }
+  },
+  {
+   "id": "es-lote3-007",
+   "tema": "autopistas",
+   "enunciado": "¿Pueden los ciclistas circular en columna de a dos por el arcén?",
+   "opciones": [
+    "Sí",
+    "No, siempre en fila",
+    "Solo en poblado"
+   ],
+   "correcta": 0,
+   "explicacion": "Pueden ir en columna de a dos por el arcén; en hilera en tramos sin visibilidad, de noche o con poca visibilidad.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 36,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a36"
+   }
+  },
+  {
+   "id": "es-lote3-008",
+   "tema": "autopistas",
+   "enunciado": "Si un ciclomotor adelanta a otro por el arcén, ¿cuánto tiempo puede ir en paralelo como máximo?",
+   "opciones": [
+    "15 segundos",
+    "30 segundos",
+    "No hay límite"
+   ],
+   "correcta": 0,
+   "explicacion": "No más de 15 segundos ni más de 200 metros en paralelo (no aplica a bicicletas).",
+   "permisos": [
+    "AM",
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 36,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a36"
+   }
+  },
+  {
+   "id": "es-lote3-009",
+   "tema": "autopistas",
+   "enunciado": "¿Puede circular una bicicleta por una autovía?",
+   "opciones": [
+    "Sí, por el arcén, si el ciclista tiene más de 14 años y no hay prohibición señalizada",
+    "Nunca",
+    "Sí, por el carril derecho"
+   ],
+   "correcta": 0,
+   "explicacion": "Los ciclistas mayores de 14 años pueden usar el arcén de las autovías salvo prohibición señalizada (en autopistas, no).",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 38,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a38"
+   }
+  },
+  {
+   "id": "es-lote3-010",
+   "tema": "autopistas",
+   "enunciado": "¿Puede circular un patinete eléctrico (vehículo de movilidad personal) por una travesía?",
+   "opciones": [
+    "Sí",
+    "Solo de día",
+    "No"
+   ],
+   "correcta": 2,
+   "explicacion": "Se prohíbe a los VMP circular por autopistas, autovías y travesías, y por vías interurbanas salvo vías ciclistas.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 38,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a38"
+   }
+  },
+  {
+   "id": "es-lote3-011",
+   "tema": "autopistas",
+   "enunciado": "Si una emergencia le obliga a circular por una autovía a velocidad anormalmente reducida, debe…",
+   "opciones": [
+    "abandonarla por la primera salida",
+    "seguir por el arcén hasta su destino",
+    "circular por el carril izquierdo"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe abandonar la autopista o autovía por la primera salida.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 38,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a38"
+   }
+  },
+  {
+   "id": "es-lote3-012",
+   "tema": "autopistas",
+   "enunciado": "¿Está permitido hacer marcha atrás en una autopista para tomar una salida que se ha pasado?",
+   "opciones": [
+    "Sí, por el arcén",
+    "Sí, si no viene nadie",
+    "No"
+   ],
+   "correcta": 2,
+   "explicacion": "Se prohíbe la marcha atrás en autopistas y autovías.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 80,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a80"
+   }
+  },
+  {
+   "id": "es-lote3-013",
+   "tema": "maniobras",
+   "enunciado": "Como maniobra complementaria del estacionamiento, ¿qué recorrido máximo se permite marcha atrás?",
+   "opciones": [
+    "25 metros",
+    "50 metros",
+    "15 metros"
+   ],
+   "correcta": 2,
+   "explicacion": "No más de 15 metros ni invadiendo un cruce.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 80,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a80"
+   }
+  },
+  {
+   "id": "es-lote3-014",
+   "tema": "maniobras",
+   "enunciado": "¿Cómo debe hacerse la marcha atrás?",
+   "opciones": [
+    "Lentamente y tras comprobar que no hay peligro, incluso bajándose o con ayuda",
+    "Rápido, para ocupar poco tiempo la vía",
+    "Solo con cámara trasera"
+   ],
+   "correcta": 0,
+   "explicacion": "Lentamente, advirtiéndolo y comprobando que no hay peligro, incluso apeándose o con indicaciones de otra persona.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 81,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a81"
+   }
+  },
+  {
+   "id": "es-lote3-015",
+   "tema": "maniobras",
+   "enunciado": "Al salir a una vía pública desde un camino privado, ¿a quién debe ceder el paso?",
+   "opciones": [
+    "Solo a los que vienen por la izquierda",
+    "A todos los vehículos que circulen por la vía, vengan por donde vengan",
+    "A nadie si lleva el intermitente"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe ceder el paso a los vehículos de la vía cualquiera que sea su sentido y salir a velocidad que le permita detenerse.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 72,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a72"
+   }
+  },
+  {
+   "id": "es-lote3-016",
+   "tema": "maniobras",
+   "enunciado": "Al usar un carril de aceleración, ¿qué debe hacer al principio del carril?",
+   "opciones": [
+    "Comprobar que puede incorporarse sin peligro, incluso deteniéndose si es necesario",
+    "Acelerar al máximo",
+    "Poner las luces de emergencia"
+   ],
+   "correcta": 0,
+   "explicacion": "Al principio del carril comprueba el tráfico (incluso deteniéndose) y luego acelera hasta la velocidad adecuada.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 72,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a72"
+   }
+  },
+  {
+   "id": "es-lote3-017",
+   "tema": "maniobras",
+   "enunciado": "En poblado, un autobús urbano señala que sale de su parada. ¿Qué debe hacer?",
+   "opciones": [
+    "Mantener su velocidad, tiene preferencia",
+    "Facilitarle la salida, desplazándose o reduciendo la velocidad y deteniéndose si hace falta",
+    "Tocar el claxon"
+   ],
+   "correcta": 1,
+   "explicacion": "En poblado los demás deben desplazarse o reducir la velocidad, incluso detenerse, para que el autobús salga de la parada.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 73,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a73"
+   }
+  },
+  {
+   "id": "es-lote3-018",
+   "tema": "maniobras",
+   "enunciado": "Para cambiar de carril, ¿quién tiene prioridad?",
+   "opciones": [
+    "El que ya circula por el carril que se quiere ocupar",
+    "El que cambia de carril",
+    "El vehículo más rápido"
+   ],
+   "correcta": 0,
+   "explicacion": "El cambio de carril debe respetar la prioridad de quien circula por el carril que se pretende ocupar.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 74,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a74"
+   }
+  },
+  {
+   "id": "es-lote3-019",
+   "tema": "maniobras",
+   "enunciado": "Para girar a la izquierda en una calzada de doble sentido sin marcas viales, ¿dónde debe colocarse?",
+   "opciones": [
+    "Junto al borde derecho",
+    "En el sentido contrario",
+    "Junto al eje de la calzada, sin invadir el sentido contrario"
+   ],
+   "correcta": 2,
+   "explicacion": "Se ceñirá a la marca de separación de sentidos o, si no hay, al eje de la calzada, sin invadir el sentido contrario.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 75,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a75"
+   }
+  },
+  {
+   "id": "es-lote3-020",
+   "tema": "maniobras",
+   "enunciado": "En una calzada de doble sentido y tres carriles separados por líneas discontinuas, para girar a la izquierda debe colocarse…",
+   "opciones": [
+    "en el carril derecho",
+    "en el carril izquierdo",
+    "en el carril central"
+   ],
+   "correcta": 2,
+   "explicacion": "En calzadas de tres carriles y doble sentido se coloca en el carril central.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 75,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a75"
+   }
+  },
+  {
+   "id": "es-lote3-021",
+   "tema": "maniobras",
+   "enunciado": "Al girar a la izquierda en una intersección, ¿cómo debe dejar el centro de la intersección?",
+   "opciones": [
+    "A su derecha siempre",
+    "A su izquierda, salvo que esté señalizado de otro modo",
+    "Da igual"
+   ],
+   "correcta": 1,
+   "explicacion": "Deja a su izquierda el centro de la intersección, salvo acondicionamiento o señalización distinta.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 75,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a75"
+   }
+  },
+  {
+   "id": "es-lote3-022",
+   "tema": "maniobras",
+   "enunciado": "Si espera para cambiar de sentido y bloquea a los vehículos de detrás, debe…",
+   "opciones": [
+    "seguir esperando con el intermitente",
+    "hacer el cambio de sentido igualmente",
+    "salir de la calzada por la derecha si es posible hasta que pueda hacerlo"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe salir por su lado derecho, si es posible, hasta que las condiciones permitan la maniobra.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 78,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a78"
+   }
+  },
+  {
+   "id": "es-lote3-023",
+   "tema": "maniobras",
+   "enunciado": "¿Dónde está prohibido cambiar de sentido?",
+   "opciones": [
+    "En calles de un solo carril",
+    "En cualquier recta",
+    "En los túneles y pasos a nivel"
+   ],
+   "correcta": 2,
+   "explicacion": "Se prohíbe en pasos a nivel, túneles, autopistas y autovías (salvo lugares habilitados) y donde esté prohibido adelantar.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 79,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a79"
+   }
+  },
+  {
+   "id": "es-lote3-024",
+   "tema": "maniobras",
+   "enunciado": "¿Se puede cambiar de sentido donde está prohibido adelantar?",
+   "opciones": [
+    "Sí, siempre",
+    "Solo de noche",
+    "No, salvo que esté expresamente autorizado"
+   ],
+   "correcta": 2,
+   "explicacion": "Está prohibido en los tramos con prohibición de adelantar, salvo autorización expresa.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 79,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a79"
+   }
+  },
+  {
+   "id": "es-lote4-001",
+   "tema": "agentes",
+   "enunciado": "Un agente levanta el brazo verticalmente cuando usted ya ha entrado en la intersección. ¿Qué debe hacer?",
+   "opciones": [
+    "Detenerse en medio del cruce",
+    "Dar marcha atrás",
+    "Terminar de cruzar la intersección"
+   ],
+   "correcta": 2,
+   "explicacion": "El brazo levantado obliga a detenerse, salvo a quienes ya han entrado en la intersección o no pueden parar con seguridad.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": "anexo I",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani"
+   }
+  },
+  {
+   "id": "es-lote4-002",
+   "tema": "agentes",
+   "enunciado": "Un agente tiene el brazo extendido horizontalmente y usted se acerca por una dirección que corta la de su brazo. ¿Qué indica?",
+   "opciones": [
+    "Que debe disminuir la velocidad",
+    "Que debe detenerse",
+    "Que puede pasar"
+   ],
+   "correcta": 1,
+   "explicacion": "Obliga a detenerse a quienes vienen de direcciones que cortan la indicada por el brazo, sea cual sea su sentido.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": "anexo I",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani"
+   }
+  },
+  {
+   "id": "es-lote4-003",
+   "tema": "agentes",
+   "enunciado": "Un agente que tenía los brazos extendidos los baja sin cambiar de posición. ¿Sigue en vigor la señal?",
+   "opciones": [
+    "No, al bajar los brazos ya puede pasar",
+    "Solo durante cinco segundos",
+    "Sí, mientras no cambie de posición ni haga otra señal"
+   ],
+   "correcta": 2,
+   "explicacion": "La señal sigue en vigor aunque baje los brazos, siempre que no cambie de posición ni haga otra señal.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": "anexo I",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani"
+   }
+  },
+  {
+   "id": "es-lote4-004",
+   "tema": "agentes",
+   "enunciado": "Un agente mueve el brazo extendido de arriba abajo. ¿Qué le pide a los conductores que se acercan por ese lado?",
+   "opciones": [
+    "Que disminuyan la velocidad",
+    "Que se detengan",
+    "Que aceleren"
+   ],
+   "correcta": 0,
+   "explicacion": "Ese movimiento obliga a reducir la velocidad a quienes se acercan por el lado del brazo que hace la señal.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": "anexo I",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani"
+   }
+  },
+  {
+   "id": "es-lote4-005",
+   "tema": "agentes",
+   "enunciado": "Por la noche, un agente balancea una luz roja hacia usted. ¿Qué significa?",
+   "opciones": [
+    "Debe encender las luces de largo alcance",
+    "Debe detenerse",
+    "Peligro más adelante, pero puede seguir"
+   ],
+   "correcta": 1,
+   "explicacion": "El balanceo de una luz roja o amarilla obliga a detenerse a los usuarios hacia los que se dirige.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": "anexo I",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani"
+   }
+  },
+  {
+   "id": "es-lote4-006",
+   "tema": "agentes",
+   "enunciado": "¿Qué ordena un toque largo de silbato de un agente?",
+   "opciones": [
+    "La detención",
+    "Que se aparte a la derecha",
+    "La reanudación de la marcha"
+   ],
+   "correcta": 2,
+   "explicacion": "Los toques cortos y frecuentes ordenan detenerse; el toque largo, reanudar la marcha.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": "anexo I",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani"
+   }
+  },
+  {
+   "id": "es-lote4-007",
+   "tema": "agentes",
+   "enunciado": "Un vehículo de los agentes lleva una bandera roja. ¿Qué indica?",
+   "opciones": [
+    "Peligro, extreme la atención",
+    "Que la calzada vuelve a estar abierta",
+    "Que la calzada queda cerrada al tráfico tras su paso"
+   ],
+   "correcta": 2,
+   "explicacion": "La bandera roja indica que, tras su paso, la calzada queda cerrada salvo para los escoltados; la verde la reabre.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": "anexo I",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani"
+   }
+  },
+  {
+   "id": "es-lote4-008",
+   "tema": "agentes",
+   "enunciado": "¿Qué indica una bandera amarilla en un vehículo de los agentes o del personal de una prueba ciclista?",
+   "opciones": [
+    "Calzada cerrada",
+    "Calzada abierta",
+    "Extremar la atención o peligro próximo"
+   ],
+   "correcta": 2,
+   "explicacion": "La bandera amarilla avisa de que hay que extremar la atención o de un peligro cercano.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": "anexo I",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani"
+   }
+  },
+  {
+   "id": "es-lote4-009",
+   "tema": "agentes",
+   "enunciado": "Un coche de policía que va detrás de usted enciende una luz roja intermitente hacia delante. ¿Qué debe hacer?",
+   "opciones": [
+    "Acelerar para dejarle paso",
+    "Detenerse en el carril izquierdo",
+    "Detenerse a la derecha, delante del vehículo policial, en un lugar seguro"
+   ],
+   "correcta": 2,
+   "explicacion": "Indica que debe parar a la derecha, delante del vehículo policial, donde no genere riesgos, y seguir sus instrucciones.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": "anexo I",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani"
+   }
+  },
+  {
+   "id": "es-lote4-010",
+   "tema": "agentes",
+   "enunciado": "¿A qué distancia mínima deben poder distinguirse las prendas de los agentes y del personal que regula el tráfico?",
+   "opciones": [
+    "50 metros",
+    "300 metros",
+    "150 metros"
+   ],
+   "correcta": 2,
+   "explicacion": "Deben llevar prendas llamativas y elementos retrorreflectantes visibles al menos a 150 metros.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 141,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a141"
+   }
+  },
+  {
+   "id": "es-lote4-011",
+   "tema": "agentes",
+   "enunciado": "¿Puede el personal de obras regular el paso de vehículos?",
+   "opciones": [
+    "No, solo los agentes",
+    "Sí, con gestos con la mano",
+    "Sí, con una paleta con señales oficiales, en ausencia de agentes o para auxiliarlos"
+   ],
+   "correcta": 2,
+   "explicacion": "En ausencia de agentes o para auxiliarlos, el personal de obras puede regular el paso con señales del catálogo en una paleta.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 141,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a141"
+   }
+  },
+  {
+   "id": "es-lote4-012",
+   "tema": "semaforos",
+   "enunciado": "Se enciende el amarillo fijo y usted está tan cerca que no puede detenerse con seguridad. ¿Qué debe hacer?",
+   "opciones": [
+    "Frenar en seco",
+    "Acelerar para pasar antes del rojo",
+    "Continuar con precaución"
+   ],
+   "correcta": 2,
+   "explicacion": "El amarillo fijo obliga a detenerse como el rojo, salvo que no pueda hacerlo con seguridad por estar muy cerca.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": "anexo I",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani"
+   }
+  },
+  {
+   "id": "es-lote4-013",
+   "tema": "semaforos",
+   "enunciado": "¿Qué significa un semáforo con luz amarilla intermitente?",
+   "opciones": [
+    "Prohibido pasar",
+    "Extremar la precaución y, si procede, ceder el paso",
+    "Paso con prioridad"
+   ],
+   "correcta": 1,
+   "explicacion": "Obliga a extremar la precaución y ceder el paso cuando corresponda; no exime de otras señales de detención.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": "anexo I",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani"
+   }
+  },
+  {
+   "id": "es-lote4-014",
+   "tema": "semaforos",
+   "enunciado": "Delante de un paso a nivel hay dos luces rojas que se encienden alternativamente. ¿Qué indican?",
+   "opciones": [
+    "Precaución, puede pasar despacio",
+    "Prohibido temporalmente el paso",
+    "Paso a nivel sin barreras, pase"
+   ],
+   "correcta": 1,
+   "explicacion": "Una luz roja intermitente o dos alternativas prohíben temporalmente el paso (pasos a nivel, puentes móviles, bomberos…).",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": "anexo I",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani"
+   }
+  },
+  {
+   "id": "es-lote4-015",
+   "tema": "semaforos",
+   "enunciado": "El semáforo está en rojo, pero se ilumina una flecha verde hacia la derecha. ¿Qué puede hacer?",
+   "opciones": [
+    "Girar a la derecha con precaución, dejando pasar a quien circula por el carril al que se incorpora",
+    "Nada, manda el rojo",
+    "Seguir de frente"
+   ],
+   "correcta": 0,
+   "explicacion": "La flecha verde permite el movimiento indicado sea cual sea la otra luz, con precaución y sin poner en peligro a nadie.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": "anexo I",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani"
+   }
+  },
+  {
+   "id": "es-lote4-016",
+   "tema": "semaforos",
+   "enunciado": "¿Qué significa una flecha negra sobre una luz roja?",
+   "opciones": [
+    "Que el rojo solo afecta al movimiento indicado por la flecha",
+    "Que puede girar en ese sentido",
+    "Que el semáforo está averiado"
+   ],
+   "correcta": 0,
+   "explicacion": "La flecha negra no cambia el significado de la luz, pero lo limita al movimiento que indica.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": "anexo I",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani"
+   }
+  },
+  {
+   "id": "es-lote4-017",
+   "tema": "semaforos",
+   "enunciado": "Sobre su carril hay un semáforo con un aspa roja. ¿Qué debe hacer?",
+   "opciones": [
+    "Detenerse bajo el semáforo",
+    "Reducir a 40 km/h",
+    "Abandonar ese carril lo antes posible"
+   ],
+   "correcta": 2,
+   "explicacion": "El aspa roja prohíbe ocupar ese carril; hay que dejarlo en el menor tiempo posible.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": "anexo I",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani"
+   }
+  },
+  {
+   "id": "es-lote4-018",
+   "tema": "semaforos",
+   "enunciado": "Sobre su carril hay una flecha verde apuntando hacia abajo. ¿Le exime de detenerse ante un semáforo circular en rojo?",
+   "opciones": [
+    "Sí",
+    "Solo de noche",
+    "No"
+   ],
+   "correcta": 2,
+   "explicacion": "Permite circular por ese carril, pero no exime de detenerse ante un rojo ni de otras señales de detención o ceda el paso.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": "anexo I",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani"
+   }
+  },
+  {
+   "id": "es-lote4-019",
+   "tema": "semaforos",
+   "enunciado": "Sobre su carril se enciende una flecha amarilla oblicua apuntando hacia abajo. ¿Qué indica?",
+   "opciones": [
+    "Que puede adelantar",
+    "Que el carril está reservado a autobuses",
+    "Que su carril va a cerrarse y debe cambiarse al que señala la flecha"
+   ],
+   "correcta": 2,
+   "explicacion": "Avisa de que su carril se cerrará pronto y debe incorporarse con seguridad al carril que indica la flecha.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": "anexo I",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani"
+   }
+  },
+  {
+   "id": "es-lote4-020",
+   "tema": "semaforos",
+   "enunciado": "¿A quién se dirige un semáforo con una franja blanca iluminada sobre fondo negro?",
+   "opciones": [
+    "A los ciclistas",
+    "A tranvías y autobuses de línea regular (o a quien use su carril reservado)",
+    "A los peatones"
+   ],
+   "correcta": 1,
+   "explicacion": "Las franjas blancas se dirigen a tranvías y autobuses de línea, o a los vehículos del carril reservado si lo hay.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": "anexo I",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani"
+   }
+  },
+  {
+   "id": "es-lote4-021",
+   "tema": "semaforos",
+   "enunciado": "El semáforo de peatones pasa a verde intermitente. ¿Qué indica a los peatones?",
+   "opciones": [
+    "Que el tiempo para terminar de cruzar se acaba",
+    "Que pueden empezar a cruzar tranquilos",
+    "Que el semáforo está averiado"
+   ],
+   "correcta": 0,
+   "explicacion": "El verde intermitente avisa de que se va a encender el rojo; queda poco tiempo para terminar de cruzar.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": "anexo I",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#ani"
+   }
+  },
+  {
+   "id": "es-lote4-022",
+   "tema": "semaforos",
+   "enunciado": "¿Cuál de estos NO es un tipo de semáforo del Reglamento?",
+   "opciones": [
+    "Semáforos cuadrados o de carril",
+    "Semáforos triangulares de advertencia",
+    "Semáforos reservados a determinados vehículos"
+   ],
+   "correcta": 1,
+   "explicacion": "Los tipos son: para peatones, circulares, cuadrados o de carril y reservados a determinados vehículos.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 143,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a143"
+   }
+  },
+  {
+   "id": "es-lote4-023",
+   "tema": "peatones",
+   "enunciado": "En una carretera sin acera ni zona peatonal, ¿por dónde debe caminar un peatón como norma general?",
+   "opciones": [
+    "Por el arcén derecho",
+    "Por el arcén izquierdo en su sentido de marcha",
+    "Por el centro de la calzada"
+   ],
+   "correcta": 1,
+   "explicacion": "Por el arcén izquierdo si existe y es practicable o, si no, por la calzada, lo más lejos posible de los vehículos.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 122,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a122"
+   }
+  },
+  {
+   "id": "es-lote4-024",
+   "tema": "peatones",
+   "enunciado": "Una persona que empuja una bicicleta por una carretera, ¿por qué lado debe ir?",
+   "opciones": [
+    "Por la derecha",
+    "Por la izquierda",
+    "Por el que quiera"
+   ],
+   "correcta": 0,
+   "explicacion": "Quien empuja o arrastra un ciclo, ciclomotor o VMP debe circular por la derecha.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 122,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a122"
+   }
+  },
+  {
+   "id": "es-lote4-025",
+   "tema": "peatones",
+   "enunciado": "De noche, un peatón camina por el arcén de una carretera. ¿Qué debe llevar?",
+   "opciones": [
+    "Nada, si va por el arcén",
+    "Una linterna apuntando a los coches",
+    "Un elemento luminoso o reflectante visible a 150 metros"
+   ],
+   "correcta": 2,
+   "explicacion": "Entre el ocaso y la salida del sol o con poca visibilidad debe llevar un elemento luminoso o reflectante visible a 150 m.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 123,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a123"
+   }
+  },
+  {
+   "id": "es-lote4-026",
+   "tema": "peatones",
+   "enunciado": "En un paso de peatones sin semáforo, ¿tiene preferencia el peatón?",
+   "opciones": [
+    "No",
+    "Sí, pero solo debe entrar cuando la distancia y velocidad de los vehículos permitan hacerlo con seguridad",
+    "Solo si levanta la mano"
+   ],
+   "correcta": 1,
+   "explicacion": "Tiene preferencia, pero solo debe pisar la calzada cuando puede hacerlo con seguridad.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 124,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a124"
+   }
+  },
+  {
+   "id": "es-lote4-027",
+   "tema": "peatones",
+   "enunciado": "¿Pueden los peatones cruzar una glorieta por su calzada?",
+   "opciones": [
+    "Sí, por el camino más corto",
+    "Solo de noche",
+    "No, deben rodearla salvo que haya un paso de peatones habilitado"
+   ],
+   "correcta": 2,
+   "explicacion": "Deben rodear plazas y glorietas, salvo paso de peatones habilitado.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 124,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a124"
+   }
+  },
+  {
+   "id": "es-lote4-028",
+   "tema": "peatones",
+   "enunciado": "¿Quiénes gozan de prioridad de paso y estancia en las vías públicas según las normas generales del Reglamento?",
+   "opciones": [
+    "Los peatones, especialmente niños, mayores y personas con movilidad reducida o discapacidad",
+    "Los vehículos de motor",
+    "Los ciclistas solamente"
+   ],
+   "correcta": 0,
+   "explicacion": "La reforma refuerza la prioridad de los peatones, en especial de los más vulnerables; los conductores deben extremar el cuidado.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 121,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a121"
+   }
+  },
+  {
+   "id": "es-lote4-029",
+   "tema": "peatones",
+   "enunciado": "Va a rebasar un vehículo averiado que ocupa parte de su carril. ¿Qué debe hacer, además de dejar 1,5 m de separación?",
+   "opciones": [
+    "Tocar el claxon",
+    "Mantener la velocidad",
+    "Reducir la velocidad al menos 20 km/h respecto al límite de la vía"
+   ],
+   "correcta": 2,
+   "explicacion": "Hay que dejar al menos 1,5 m, aunque haya que ocupar el sentido contrario, y bajar al menos 20 km/h respecto al límite.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 88,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a88"
+   }
+  },
+  {
+   "id": "es-lote4-030",
+   "tema": "peatones",
+   "enunciado": "En un tramo con prohibición de adelantar, ¿puede rebasar a un ciclista invadiendo el sentido contrario?",
+   "opciones": [
+    "Sí, si por su velocidad puede hacerse sin riesgo y tras comprobar que no hay peligro",
+    "Nunca",
+    "Sí, siempre que toque el claxon"
+   ],
+   "correcta": 0,
+   "explicacion": "Se permite rebasar ciclistas, peatones, animales o vehículos agrícolas lentos si puede hacerse sin riesgo.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 88,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a88"
+   }
+  },
+  {
+   "id": "es-lote4-031",
+   "tema": "animales",
+   "enunciado": "¿Qué edad mínima debe tener quien conduce animales por una vía?",
+   "opciones": [
+    "Más de 18 años",
+    "16 años",
+    "14 años"
+   ],
+   "correcta": 0,
+   "explicacion": "Deben ir conducidos al menos por una persona mayor de 18 años capaz de dominarlos.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 127,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a127"
+   }
+  },
+  {
+   "id": "es-lote4-032",
+   "tema": "animales",
+   "enunciado": "Un rebaño circula por una carretera. ¿Qué parte de la calzada puede ocupar como máximo?",
+   "opciones": [
+    "Toda la calzada",
+    "Solo el arcén",
+    "La mitad derecha"
+   ],
+   "correcta": 2,
+   "explicacion": "Los animales en manada o rebaño nunca ocuparán más de la mitad derecha de la calzada.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 127,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a127"
+   }
+  },
+  {
+   "id": "es-lote4-033",
+   "tema": "animales",
+   "enunciado": "¿Pueden circular animales o carros de tracción animal por una autovía?",
+   "opciones": [
+    "Sí, por el arcén",
+    "No",
+    "Solo de día"
+   ],
+   "correcta": 1,
+   "explicacion": "Se prohíbe la circulación de animales y de vehículos de tracción animal por autopistas y autovías.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 128,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a128"
+   }
+  },
+  {
+   "id": "es-lote4-034",
+   "tema": "pasos",
+   "enunciado": "Al llegar a un paso a nivel con la barrera bajando, ¿qué debe hacer?",
+   "opciones": [
+    "Pasar rápido antes de que baje",
+    "Detenerse uno detrás de otro en su carril hasta tener paso libre",
+    "Rodear la semibarrera"
+   ],
+   "correcta": 1,
+   "explicacion": "Con el paso cerrado o la barrera en movimiento, hay que detenerse en fila en el carril correspondiente.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 95,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a95"
+   }
+  },
+  {
+   "id": "es-lote4-035",
+   "tema": "pasos",
+   "enunciado": "En un paso a nivel sin barreras ni semáforos, ¿qué debe hacer antes de cruzar?",
+   "opciones": [
+    "Cruzar sin parar",
+    "Asegurarse de que no se acerca ningún tren",
+    "Tocar el claxon"
+   ],
+   "correcta": 1,
+   "explicacion": "No se debe entrar sin cerciorarse de que no se acerca ningún vehículo sobre raíles.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 96,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a96"
+   }
+  },
+  {
+   "id": "es-lote4-036",
+   "tema": "pasos",
+   "enunciado": "Su coche se queda detenido dentro de un paso a nivel. ¿Qué es lo primero?",
+   "opciones": [
+    "Llamar a la grúa y esperar dentro",
+    "Hacer salir a los ocupantes y despejar el paso cuanto antes; si no puede, avisar del peligro",
+    "Intentar arrancar sin bajar a nadie"
+   ],
+   "correcta": 1,
+   "explicacion": "Hay que desalojar rápidamente a los ocupantes y dejar el paso libre; si no se consigue, advertir al tren y a los demás.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 97,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a97"
+   }
+  },
+  {
+   "id": "es-lote4-037",
+   "tema": "pasos",
+   "enunciado": "Dentro de un túnel, sin intención de adelantar, ¿qué distancia mínima debe guardar un turismo con el vehículo de delante?",
+   "opciones": [
+    "50 metros o 2 segundos",
+    "100 metros o 4 segundos",
+    "150 metros o 6 segundos"
+   ],
+   "correcta": 1,
+   "explicacion": "100 m o 4 s; los vehículos de más de 3.500 kg, 150 m o 6 s.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 95,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a95"
+   }
+  },
+  {
+   "id": "es-lote4-038",
+   "tema": "pasos",
+   "enunciado": "En un túnel con un carril por sentido y circulación en ambos sentidos, ¿se puede adelantar?",
+   "opciones": [
+    "No",
+    "Sí, con buena visibilidad",
+    "Solo a motos"
+   ],
+   "correcta": 0,
+   "explicacion": "Prohibido adelantar en túneles de doble sentido salvo que haya más de un carril para su sentido.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 95,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a95"
+   }
+  },
+  {
+   "id": "es-lote4-039",
+   "tema": "pasos",
+   "enunciado": "Su vehículo arde dentro de un túnel. ¿Qué debe hacer con la llave y las puertas?",
+   "opciones": [
+    "Dejar la llave puesta y las puertas abiertas",
+    "Llevarse la llave y cerrar",
+    "Dejar el motor encendido"
+   ],
+   "correcta": 0,
+   "explicacion": "Arrimarse a la derecha, apagar el motor, dejar la llave puesta y las puertas abiertas, y salir en sentido contrario al fuego.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 97,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a97"
+   }
+  },
+  {
+   "id": "es-lote4-040",
+   "tema": "pasos",
+   "enunciado": "En un túnel, el tráfico se detiene por un atasco. ¿Qué deben hacer los ocupantes?",
+   "opciones": [
+    "Salir del vehículo y caminar a la salida",
+    "Permanecer en el vehículo con el motor apagado y las luces de posición",
+    "Bajar y avisar a los de detrás"
+   ],
+   "correcta": 1,
+   "explicacion": "Si se queda parado por necesidades del tráfico no se abandona el vehículo; motor apagado, luces de posición.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 97,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a97"
+   }
+  },
+  {
+   "id": "es-lote4-041",
+   "tema": "emergencias",
+   "enunciado": "Su coche queda inmovilizado en la autovía y hay un lugar seguro fuera de la vía. ¿Por qué lado deben salir los ocupantes?",
+   "opciones": [
+    "Por el lado contrario al flujo del tráfico",
+    "Por el lado del tráfico",
+    "Por el maletero"
+   ],
+   "correcta": 0,
+   "explicacion": "Deben salir por el lado contrario al tráfico y no permanecer en carriles ni arcenes; si no es seguro salir, quedarse con el cinturón puesto.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 130,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a130"
+   }
+  },
+  {
+   "id": "es-lote4-042",
+   "tema": "emergencias",
+   "enunciado": "Tras un golpe leve, ¿dónde se debe rellenar el parte amistoso?",
+   "opciones": [
+    "En el arcén, junto a los coches",
+    "En un lugar seguro fuera de la vía",
+    "En el carril, para no mover los coches"
+   ],
+   "correcta": 1,
+   "explicacion": "Se prohíbe rellenar el parte en la plataforma de circulación; se hace en un lugar seguro fuera de la vía.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 130,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a130"
+   }
+  },
+  {
+   "id": "es-lote4-043",
+   "tema": "emergencias",
+   "enunciado": "En un accidente solo con daños materiales y el dueño del otro coche no está, ¿qué debe hacer?",
+   "opciones": [
+    "Marcharse",
+    "Esperar indefinidamente",
+    "Hacerle llegar su nombre y dirección, directamente o a través de los agentes"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe tomar medidas para proporcionarle cuanto antes su nombre y dirección, directamente o por los agentes.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 129,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a129"
+   }
+  },
+  {
+   "id": "es-lote4-044",
+   "tema": "emergencias",
+   "enunciado": "Si en un accidente parece haber muertos o heridos graves, ¿qué debe evitar?",
+   "opciones": [
+    "Llamar al 112",
+    "Señalizar el accidente",
+    "Modificar el estado de las cosas y las huellas, salvo para proteger a los heridos o la circulación"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe evitar alterar el lugar y las pruebas, salvo que perjudique a los heridos o la seguridad de la circulación.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 129,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a129"
+   }
+  },
+  {
+   "id": "es-lote4-045",
+   "tema": "documentacion",
+   "enunciado": "¿Cuándo pasa su primera ITV periódica un turismo nuevo?",
+   "opciones": [
+    "A los 4 años",
+    "Al año",
+    "A los 2 años"
+   ],
+   "correcta": 0,
+   "explicacion": "Los turismos (M1) están exentos hasta los 4 años; después, cada 2 años y, a partir de 10 años, cada año.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Real Decreto 920/2017 de inspección técnica de vehículos",
+    "id": "BOE-A-2017-12841",
+    "articulo": 6,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841#a6"
+   }
+  },
+  {
+   "id": "es-lote4-046",
+   "tema": "documentacion",
+   "enunciado": "Un turismo de 12 años, ¿cada cuánto pasa la ITV?",
+   "opciones": [
+    "Cada dos años",
+    "Cada año",
+    "Cada seis meses"
+   ],
+   "correcta": 1,
+   "explicacion": "Los turismos de más de 10 años pasan la ITV anualmente.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Real Decreto 920/2017 de inspección técnica de vehículos",
+    "id": "BOE-A-2017-12841",
+    "articulo": 6,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841#a6"
+   }
+  },
+  {
+   "id": "es-lote4-047",
+   "tema": "documentacion",
+   "enunciado": "¿Cada cuánto pasa la ITV una moto de 6 años?",
+   "opciones": [
+    "Cada año",
+    "Cada dos años",
+    "No pasa ITV"
+   ],
+   "correcta": 1,
+   "explicacion": "Las motocicletas (categoría L salvo ciclomotores) están exentas hasta 4 años y después pasan cada 2 años.",
+   "permisos": [
+    "A1",
+    "A2",
+    "A",
+    "B"
+   ],
+   "fuente": {
+    "norma": "Real Decreto 920/2017 de inspección técnica de vehículos",
+    "id": "BOE-A-2017-12841",
+    "articulo": 6,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841#a6"
+   }
+  },
+  {
+   "id": "es-lote4-048",
+   "tema": "documentacion",
+   "enunciado": "¿Cuándo pasa su primera ITV un ciclomotor?",
+   "opciones": [
+    "Al cumplir 4 años",
+    "Al cumplir 3 años",
+    "Nunca"
+   ],
+   "correcta": 1,
+   "explicacion": "Los ciclomotores están exentos hasta los 3 años y después pasan la ITV cada 2 años.",
+   "permisos": [
+    "AM",
+    "B"
+   ],
+   "fuente": {
+    "norma": "Real Decreto 920/2017 de inspección técnica de vehículos",
+    "id": "BOE-A-2017-12841",
+    "articulo": 6,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841#a6"
+   }
+  },
+  {
+   "id": "es-lote4-049",
+   "tema": "documentacion",
+   "enunciado": "Una furgoneta de mercancías de menos de 3.500 kg con 8 años, ¿cada cuánto pasa la ITV?",
+   "opciones": [
+    "Cada año",
+    "Cada dos años",
+    "Cada seis meses"
+   ],
+   "correcta": 0,
+   "explicacion": "Las N1 están exentas hasta 2 años; de 2 a 6 años, bienal; de 6 a 10, anual; más de 10, semestral.",
+   "permisos": [
+    "B",
+    "C1",
+    "C"
+   ],
+   "fuente": {
+    "norma": "Real Decreto 920/2017 de inspección técnica de vehículos",
+    "id": "BOE-A-2017-12841",
+    "articulo": 6,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841#a6"
+   }
+  },
+  {
+   "id": "es-lote4-050",
+   "tema": "documentacion",
+   "enunciado": "Un autobús de 7 años, ¿cada cuánto pasa la ITV?",
+   "opciones": [
+    "Cada año",
+    "Cada seis meses",
+    "Cada dos años"
+   ],
+   "correcta": 1,
+   "explicacion": "Los autobuses (M2, M3) pasan la ITV cada año hasta 5 años y cada seis meses después.",
+   "permisos": [
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Real Decreto 920/2017 de inspección técnica de vehículos",
+    "id": "BOE-A-2017-12841",
+    "articulo": 6,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841#a6"
+   }
+  },
+  {
+   "id": "es-lote4-051",
+   "tema": "documentacion",
+   "enunciado": "Un camión de más de 3.500 kg con 4 años, ¿cada cuánto pasa la ITV?",
+   "opciones": [
+    "Cada dos años",
+    "Exento hasta 10 años",
+    "Cada año"
+   ],
+   "correcta": 2,
+   "explicacion": "Los camiones N2 y N3 pasan la ITV anualmente hasta 10 años y semestralmente después.",
+   "permisos": [
+    "C1",
+    "C"
+   ],
+   "fuente": {
+    "norma": "Real Decreto 920/2017 de inspección técnica de vehículos",
+    "id": "BOE-A-2017-12841",
+    "articulo": 6,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12841#a6"
+   }
+  },
+  {
+   "id": "es-lote4-052",
+   "tema": "documentacion",
+   "enunciado": "¿Quién está obligado a contratar el seguro obligatorio de un coche?",
+   "opciones": [
+    "El conductor habitual",
+    "El propietario del vehículo",
+    "Nadie, si el coche está parado"
+   ],
+   "correcta": 1,
+   "explicacion": "El propietario está obligado a suscribirlo y mantenerlo, aunque puede contratarlo otra persona con interés en el aseguramiento.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de responsabilidad civil y seguro en la circulación",
+    "id": "BOE-A-2004-18911",
+    "articulo": 2,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-18911#a2"
+   }
+  },
+  {
+   "id": "es-lote4-053",
+   "tema": "documentacion",
+   "enunciado": "¿Necesita seguro obligatorio una bicicleta con pedaleo asistido que supera los 25 km/h?",
+   "opciones": [
+    "Sí",
+    "No, es una bicicleta",
+    "Solo si circula por autovía"
+   ],
+   "correcta": 0,
+   "explicacion": "Desde la reforma de 2025 deben asegurar la responsabilidad civil los ciclos de pedales con propulsión auxiliar de más de 25 km/h.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de responsabilidad civil y seguro en la circulación",
+    "id": "BOE-A-2004-18911",
+    "articulo": 2,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-18911#a2"
+   }
+  },
+  {
+   "id": "es-lote4-054",
+   "tema": "documentacion",
+   "enunciado": "¿Qué consecuencia tiene circular sin seguro obligatorio?",
+   "opciones": [
+    "Solo una advertencia",
+    "Pérdida de 6 puntos y nada más",
+    "Multa de 601 a 3.005 euros y depósito o precinto del vehículo"
+   ],
+   "correcta": 2,
+   "explicacion": "Además de prohibirse su circulación, se deposita o precinta el vehículo y la multa va de 601 a 3.005 euros.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de responsabilidad civil y seguro en la circulación",
+    "id": "BOE-A-2004-18911",
+    "articulo": 3,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-18911#a3"
+   }
+  },
+  {
+   "id": "es-lote4-055",
+   "tema": "documentacion",
+   "enunciado": "Le precintan el coche por no tener seguro. ¿Cuánto dura el precinto cautelar la primera vez?",
+   "opciones": [
+    "Una semana",
+    "Un mes",
+    "Un año"
+   ],
+   "correcta": 1,
+   "explicacion": "Un mes; tres meses si reincide y un año si quebranta el precinto, y hay que demostrar que ya tiene seguro.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de responsabilidad civil y seguro en la circulación",
+    "id": "BOE-A-2004-18911",
+    "articulo": 3,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-18911#a3"
+   }
+  },
+  {
+   "id": "es-lote4-056",
+   "tema": "documentacion",
+   "enunciado": "Un pasajero herido no llevaba el cinturón. ¿Puede reducirse su indemnización?",
+   "opciones": [
+    "No, nunca",
+    "Sí, se pierde toda la indemnización",
+    "Sí, hasta un 75 % si eso agravó el daño"
+   ],
+   "correcta": 2,
+   "explicacion": "La falta de cinturón o casco que agrava el daño es culpa concurrente y reduce la indemnización hasta un 75 %.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "texto refundido de la Ley de responsabilidad civil y seguro en la circulación",
+    "id": "BOE-A-2004-18911",
+    "articulo": 1,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-18911#a1"
+   }
+  },
+  {
+   "id": "es-lote5-001",
+   "tema": "carga",
+   "enunciado": "¿Puede llevar en su turismo más personas de las plazas autorizadas si son niños?",
+   "opciones": [
+    "Sí, si son menores de 12 años",
+    "Sí, en trayectos cortos",
+    "No, nunca más personas que plazas autorizadas"
+   ],
+   "correcta": 2,
+   "explicacion": "El número de personas no puede superar las plazas autorizadas ni, con el equipaje, la masa máxima autorizada.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 9,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a9"
+   }
+  },
+  {
+   "id": "es-lote5-002",
+   "tema": "carga",
+   "enunciado": "¿Cuándo es muy grave llevar exceso de ocupantes en un turismo?",
+   "opciones": [
+    "Siempre",
+    "Cuando supera en un 50 % las plazas autorizadas, sin contar al conductor",
+    "Cuando supera en una persona"
+   ],
+   "correcta": 1,
+   "explicacion": "Superar en un 50 % las plazas autorizadas (sin contar al conductor) es muy grave y el vehículo queda inmovilizado.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 9,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a9"
+   }
+  },
+  {
+   "id": "es-lote5-003",
+   "tema": "carga",
+   "enunciado": "¿Puede viajar una persona en el maletero de un turismo?",
+   "opciones": [
+    "Sí, en trayectos cortos",
+    "No, solo en los lugares destinados y acondicionados para personas",
+    "Sí, si va sentada"
+   ],
+   "correcta": 1,
+   "explicacion": "Está prohibido transportar personas fuera del emplazamiento destinado y acondicionado para ellas.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 10,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a10"
+   }
+  },
+  {
+   "id": "es-lote5-004",
+   "tema": "carga",
+   "enunciado": "Un vehículo mixto lleva personas y carga a la vez. ¿Qué debe tener?",
+   "opciones": [
+    "Una protección que impida que la carga dañe a los ocupantes",
+    "Una señal V-20",
+    "Nada especial"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe llevar una protección adecuada para que la carga no estorbe ni dañe a los ocupantes si sale proyectada.",
+   "permisos": [
+    "B",
+    "C1",
+    "C"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 10,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a10"
+   }
+  },
+  {
+   "id": "es-lote5-005",
+   "tema": "carga",
+   "enunciado": "¿Qué edad mínima debe tener, como norma general, el pasajero de una motocicleta?",
+   "opciones": [
+    "Más de 7 años",
+    "16 años",
+    "Más de 12 años"
+   ],
+   "correcta": 2,
+   "explicacion": "Mayor de 12 años con casco; excepcionalmente mayor de 7 si conduce su padre, madre, tutor o adulto autorizado.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 12,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a12"
+   }
+  },
+  {
+   "id": "es-lote5-006",
+   "tema": "carga",
+   "enunciado": "¿Puede un niño de 9 años viajar en una moto que conduce su madre?",
+   "opciones": [
+    "Sí, con casco homologado, a horcajadas, detrás y con los pies en los reposapiés",
+    "No, en ningún caso",
+    "Sí, delante de la conductora"
+   ],
+   "correcta": 0,
+   "explicacion": "Excepción para mayores de 7 años conducidos por su padre, madre, tutor o adulto autorizado, con las mismas condiciones.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 12,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a12"
+   }
+  },
+  {
+   "id": "es-lote5-007",
+   "tema": "carga",
+   "enunciado": "¿Dónde no puede ir nunca el pasajero de una moto?",
+   "opciones": [
+    "Detrás del conductor",
+    "Entre el conductor y el manillar",
+    "En el asiento trasero"
+   ],
+   "correcta": 1,
+   "explicacion": "En ningún caso puede situarse entre quien conduce y el manillar.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 12,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a12"
+   }
+  },
+  {
+   "id": "es-lote5-008",
+   "tema": "carga",
+   "enunciado": "Una motocicleta arrastra un remolque. ¿Cuánto debe reducir su velocidad genérica?",
+   "opciones": [
+    "Un 20 %",
+    "No tiene que reducirla",
+    "Un 10 %"
+   ],
+   "correcta": 2,
+   "explicacion": "Solo de día, con buena visibilidad, sin personas en el remolque y con la velocidad reducida un 10 %.",
+   "permisos": [
+    "A1",
+    "A2",
+    "A"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 12,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a12"
+   }
+  },
+  {
+   "id": "es-lote5-009",
+   "tema": "carga",
+   "enunciado": "¿Qué masa máxima puede tener el remolque de una motocicleta?",
+   "opciones": [
+    "El 50 % de la masa en vacío de la moto",
+    "El 100 % de la masa de la moto",
+    "750 kg"
+   ],
+   "correcta": 0,
+   "explicacion": "No puede superar el 50 % de la masa en vacío del vehículo tractor.",
+   "permisos": [
+    "A1",
+    "A2",
+    "A"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 12,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a12"
+   }
+  },
+  {
+   "id": "es-lote5-010",
+   "tema": "carga",
+   "enunciado": "La carga de su vehículo tapa una luz trasera. ¿Es correcto?",
+   "opciones": [
+    "No, la carga no puede ocultar luces, placas ni distintivos",
+    "Sí, si es de día",
+    "Sí, si la carga es corta"
+   ],
+   "correcta": 0,
+   "explicacion": "La carga no puede ocultar el alumbrado, las placas o distintivos obligatorios ni las señales manuales del conductor.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 14,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a14"
+   }
+  },
+  {
+   "id": "es-lote5-011",
+   "tema": "carga",
+   "enunciado": "Transporta arena en un remolque abierto. ¿Qué debe hacer?",
+   "opciones": [
+    "Nada",
+    "Cubrirla total y eficazmente",
+    "Circular a menos de 50 km/h"
+   ],
+   "correcta": 1,
+   "explicacion": "Las materias que producen polvo o pueden caer se transportan siempre cubiertas total y eficazmente.",
+   "permisos": [
+    "B",
+    "C1",
+    "C"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 14,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a14"
+   }
+  },
+  {
+   "id": "es-lote5-012",
+   "tema": "carga",
+   "enunciado": "¿Cuál de estas condiciones debe cumplir siempre la carga?",
+   "opciones": [
+    "Ir cubierta con lona",
+    "Ir sujeta de forma que no caiga, se desplace ni comprometa la estabilidad",
+    "No sobresalir nunca"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe estar dispuesta y sujeta para no arrastrar, caer, desplazarse peligrosamente ni comprometer la estabilidad.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 14,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a14"
+   }
+  },
+  {
+   "id": "es-lote5-013",
+   "tema": "carga",
+   "enunciado": "¿Dónde deben hacerse, como norma general, las operaciones de carga y descarga?",
+   "opciones": [
+    "Fuera de la vía",
+    "En la calzada, con las luces de emergencia",
+    "En el arcén"
+   ],
+   "correcta": 0,
+   "explicacion": "Fuera de la vía; solo excepcionalmente en ella, sin peligro y respetando las normas de parada y estacionamiento.",
+   "permisos": [
+    "B",
+    "C1",
+    "C"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 16,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a16"
+   }
+  },
+  {
+   "id": "es-lote5-014",
+   "tema": "carga",
+   "enunciado": "Si la descarga debe hacerse en la vía, ¿por qué lado del vehículo se hará?",
+   "opciones": [
+    "Por el lado del tráfico",
+    "Por cualquiera",
+    "Por el más próximo al borde de la calzada"
+   ],
+   "correcta": 2,
+   "explicacion": "En lo posible, por el lado más próximo al borde de la calzada, y nunca dejando la mercancía en la calzada, arcén o acera.",
+   "permisos": [
+    "B",
+    "C1",
+    "C"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 16,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a16"
+   }
+  },
+  {
+   "id": "es-lote5-015",
+   "tema": "abandonar",
+   "enunciado": "Aparca en una cuesta hacia arriba con un coche de cambio manual. ¿Qué marcha deja puesta?",
+   "opciones": [
+    "Marcha atrás",
+    "Primera",
+    "Punto muerto"
+   ],
+   "correcta": 1,
+   "explicacion": "En pendiente ascendente se deja la primera; en descendente, la marcha atrás (o la posición de estacionamiento).",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 92,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a92"
+   }
+  },
+  {
+   "id": "es-lote5-016",
+   "tema": "abandonar",
+   "enunciado": "Aparca en una cuesta hacia abajo con cambio manual. ¿Qué marcha deja puesta?",
+   "opciones": [
+    "Primera",
+    "Punto muerto",
+    "Marcha atrás"
+   ],
+   "correcta": 2,
+   "explicacion": "En pendiente descendente se deja la marcha atrás.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 92,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a92"
+   }
+  },
+  {
+   "id": "es-lote5-017",
+   "tema": "abandonar",
+   "enunciado": "Un camión estaciona en una pendiente pronunciada. ¿Con qué puede calzarlo?",
+   "opciones": [
+    "Con piedras",
+    "No hace falta calzarlo",
+    "Con calzos destinados a ello o apoyando una rueda directriz en el bordillo"
+   ],
+   "correcta": 2,
+   "explicacion": "Calzos específicos (nunca piedras) o apoyando una rueda directriz en el bordillo; los calzos se retiran al reanudar la marcha.",
+   "permisos": [
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 92,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a92"
+   }
+  },
+  {
+   "id": "es-lote5-018",
+   "tema": "abandonar",
+   "enunciado": "Para que un camión quede calzado en una cuesta hacia arriba, ¿hacia dónde debe dejar las ruedas directrices?",
+   "opciones": [
+    "Hacia el bordillo",
+    "Rectas",
+    "Hacia el centro de la calzada"
+   ],
+   "correcta": 2,
+   "explicacion": "En pendiente ascendente se inclinan hacia el centro de la calzada; en descendente, hacia fuera.",
+   "permisos": [
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 92,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a92"
+   }
+  },
+  {
+   "id": "es-lote5-019",
+   "tema": "abandonar",
+   "enunciado": "Al dejar su puesto en un vehículo estacionado, ¿qué debe hacer siempre?",
+   "opciones": [
+    "Dejar el motor en marcha si vuelve pronto",
+    "Dejar las luces de emergencia",
+    "Parar el motor, desconectar el arranque y dejar el freno de estacionamiento"
+   ],
+   "correcta": 2,
+   "explicacion": "Parar el motor, desconectar el arranque, accionar el freno de estacionamiento y, si se aleja, impedir que se use sin permiso.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 92,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a92"
+   }
+  },
+  {
+   "id": "es-lote5-020",
+   "tema": "abandonar",
+   "enunciado": "¿Puede una autocaravana estacionada en la calle sacar su toldo?",
+   "opciones": [
+    "Sí",
+    "Sí, de día",
+    "No, no puede extender elementos fuera del perímetro del vehículo"
+   ],
+   "correcta": 2,
+   "explicacion": "Estacionada, no puede desbordar su perímetro, debe apoyarse solo en las ruedas (con calzos si acaso) y no verter fluidos.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 92,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a92"
+   }
+  },
+  {
+   "id": "es-lote5-021",
+   "tema": "abandonar",
+   "enunciado": "Antes de abrir la puerta del coche aparcado, ¿de quién debe asegurarse especialmente?",
+   "opciones": [
+    "De los peatones de la acera",
+    "De los ciclistas",
+    "De los vehículos aparcados"
+   ],
+   "correcta": 1,
+   "explicacion": "No se puede abrir sin cerciorarse de que no hay peligro, especialmente para quienes van en bicicleta.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 114,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a114"
+   }
+  },
+  {
+   "id": "es-lote5-022",
+   "tema": "abandonar",
+   "enunciado": "Como norma general, ¿por qué lado se sale del vehículo?",
+   "opciones": [
+    "Por el más próximo al borde de la vía",
+    "Por el lado del conductor",
+    "Por cualquiera"
+   ],
+   "correcta": 0,
+   "explicacion": "Se entra y sale por el lado más próximo al borde de la vía y solo con el vehículo parado.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 114,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a114"
+   }
+  },
+  {
+   "id": "es-lote5-023",
+   "tema": "abandonar",
+   "enunciado": "Está detenido en un túnel por un atasco. ¿A partir de cuánto tiempo debe apagar el motor?",
+   "opciones": [
+    "Más de 5 minutos",
+    "Más de 2 minutos",
+    "No debe apagarlo"
+   ],
+   "correcta": 1,
+   "explicacion": "Si va a estar parado más de dos minutos en un túnel o lugar cerrado, debe apagar el motor y mantener las luces de posición.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 115,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a115"
+   }
+  },
+  {
+   "id": "es-lote5-024",
+   "tema": "abandonar",
+   "enunciado": "Al repostar combustible, ¿qué debe estar apagado?",
+   "opciones": [
+    "Solo el motor",
+    "Solo el teléfono",
+    "El motor, las luces, la radio y el teléfono móvil"
+   ],
+   "correcta": 2,
+   "explicacion": "Motor parado y apagadas las luces, los sistemas eléctricos como la radio y los teléfonos móviles.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 115,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a115"
+   }
+  },
+  {
+   "id": "es-lote5-025",
+   "tema": "abandonar",
+   "enunciado": "Fuera de poblado, ¿puede usar el claxon para avisar de que va a adelantar?",
+   "opciones": [
+    "No, nunca",
+    "Sí",
+    "Solo de noche"
+   ],
+   "correcta": 1,
+   "explicacion": "Se permite fuera de poblado para advertir al otro conductor del propósito de adelantarlo.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 110,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a110"
+   }
+  },
+  {
+   "id": "es-lote5-026",
+   "tema": "abandonar",
+   "enunciado": "¿En qué caso está justificado usar el claxon?",
+   "opciones": [
+    "Para saludar a un conocido",
+    "Para que el de delante arranque en un semáforo",
+    "Para evitar un posible accidente, sobre todo en vías estrechas con muchas curvas"
+   ],
+   "correcta": 2,
+   "explicacion": "Solo excepcionalmente: evitar un accidente, avisar de un adelantamiento fuera de poblado o advertir su presencia; prohibido el uso inmotivado.",
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 110,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a110"
+   }
+  }
+ ]
+}

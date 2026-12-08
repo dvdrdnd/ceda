@@ -1,0 +1,1125 @@
+{
+ "pais": "CL",
+ "nombre_pais": "Chile",
+ "examen": {
+  "titulo": "Examen teórico · Licencia clase B",
+  "preguntas": 35,
+  "minutos": 45,
+  "opciones": 3,
+  "dobles": 3,
+  "puntos_minimos": 33,
+  "fallos_max": 4
+ },
+ "actualizado": "2026-12-08",
+ "normas": [
+  {
+   "id": "BCN-1007469",
+   "nombre": "Ley de Tránsito (DFL 1 de 2007, Ley 18.290)",
+   "leido": "2026-12-08"
+  }
+ ],
+ "temas": {
+  "velocidad": "Velocidad",
+  "alcohol": "Alcohol",
+  "conduccion": "Normas de conducción",
+  "adelantamiento": "Adelantamiento",
+  "pistas": "Pistas, distancias y rotondas",
+  "virajes": "Virajes y señales",
+  "preferencia": "Derecho preferente de paso",
+  "estacionamiento": "Estacionamiento y detención"
+ },
+ "preguntas": [
+  {
+   "id": "cl-lote1-001",
+   "tema": "velocidad",
+   "enunciado": "En zona urbana, ¿cuál es la velocidad máxima general para un automóvil?",
+   "opciones": [
+    "50 km/h",
+    "60 km/h",
+    "40 km/h"
+   ],
+   "correcta": 0,
+   "explicacion": "En zonas urbanas el límite general es 50 km/h, salvo que se fije otro mediante señales.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 145,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-002",
+   "tema": "velocidad",
+   "enunciado": "En un camino rural con una pista por sentido, ¿cuál es la velocidad máxima para un automóvil?",
+   "opciones": [
+    "90 km/h",
+    "120 km/h",
+    "100 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "En caminos rurales con una pista en cada sentido el máximo es 100 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 145,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-003",
+   "tema": "velocidad",
+   "enunciado": "En un camino rural con dos o más pistas en el mismo sentido, ¿cuál es la velocidad máxima para un automóvil?",
+   "opciones": [
+    "100 km/h",
+    "110 km/h",
+    "120 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "Con dos o más pistas en un mismo sentido el máximo es 120 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 145,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-004",
+   "tema": "velocidad",
+   "enunciado": "¿A qué velocidad máxima pueden circular los camiones de 3.860 kg o más en zona rural?",
+   "opciones": [
+    "100 km/h",
+    "120 km/h",
+    "90 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "Buses y camiones de 3.860 kg o más y vehículos escolares: 90 km/h (los buses interurbanos, 100 km/h).",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 145,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-005",
+   "tema": "velocidad",
+   "enunciado": "En una Zona de Escuela, en horario de entrada y salida de alumnos, ¿a qué velocidad máxima se puede circular?",
+   "opciones": [
+    "20 km/h",
+    "40 km/h",
+    "30 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "En Zona de Escuela, en esos horarios, no se puede superar los 30 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 146,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-006",
+   "tema": "velocidad",
+   "enunciado": "Se acerca a un furgón escolar detenido con su luz intermitente encendida. ¿Qué debe hacer?",
+   "opciones": [
+    "Reducir la velocidad hasta detenerse si es necesario y continuar con precaución",
+    "Adelantarlo rápido",
+    "Tocar la bocina"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe reducir la velocidad hasta detenerse si fuera necesario y luego continuar con precaución.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 146,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-007",
+   "tema": "velocidad",
+   "enunciado": "Aunque no supere el límite, ¿cuándo puede ser excesiva su velocidad?",
+   "opciones": [
+    "Cuando no es razonable y prudente para las condiciones existentes",
+    "Nunca, si respeta el límite",
+    "Solo de noche"
+   ],
+   "correcta": 0,
+   "explicacion": "La velocidad debe ser razonable y prudente según las condiciones y permitir controlar el vehículo para evitar accidentes.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 144,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-008",
+   "tema": "velocidad",
+   "enunciado": "¿Se puede conducir a una velocidad tan baja que entorpezca la circulación?",
+   "opciones": [
+    "Sí, siempre que vaya por la derecha",
+    "Solo en zona urbana",
+    "No"
+   ],
+   "correcta": 2,
+   "explicacion": "No se debe conducir tan lento que impida el desplazamiento normal; además pueden fijarse velocidades mínimas.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 147,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-009",
+   "tema": "velocidad",
+   "enunciado": "Si circula por debajo de la velocidad máxima permitida, ¿por qué pista debe ir?",
+   "opciones": [
+    "Por la derecha",
+    "Por la izquierda",
+    "Por la central"
+   ],
+   "correcta": 0,
+   "explicacion": "Los vehículos que van a menor velocidad que la máxima deben circular por su derecha.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 117,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-010",
+   "tema": "alcohol",
+   "enunciado": "¿A partir de qué cantidad de alcohol en la sangre se considera que conduce en estado de ebriedad?",
+   "opciones": [
+    "0,8 gramos por mil o más",
+    "0,3 gramos por mil",
+    "0,5 gramos por mil"
+   ],
+   "correcta": 0,
+   "explicacion": "Con 0,8 g/l o más hay estado de ebriedad; más de 0,3 y menos de 0,8 es conducir bajo la influencia del alcohol.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 111,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-011",
+   "tema": "alcohol",
+   "enunciado": "Un control arroja 0,5 gramos por mil de alcohol en la sangre. ¿Cómo se considera?",
+   "opciones": [
+    "Bajo la influencia del alcohol",
+    "Normal",
+    "Estado de ebriedad"
+   ],
+   "correcta": 0,
+   "explicacion": "Más de 0,3 e inferior a 0,8 g/l es conducción bajo la influencia del alcohol.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 111,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-012",
+   "tema": "alcohol",
+   "enunciado": "¿Hasta qué cantidad de alcohol en la sangre no se considera, para esta ley, una condición física deficiente?",
+   "opciones": [
+    "Hasta 0,5 gramos por mil",
+    "Cualquier cantidad",
+    "Hasta 0,3 gramos por mil"
+   ],
+   "correcta": 2,
+   "explicacion": "Una dosificación igual o inferior a 0,3 g/l no se considera por sí sola condición física o psíquica deficiente.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 109,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-013",
+   "tema": "alcohol",
+   "enunciado": "¿Puede un pasajero beber alcohol dentro de un auto en circulación?",
+   "opciones": [
+    "Sí, si no conduce",
+    "Solo en carretera",
+    "No, se prohíbe al conductor y a los pasajeros"
+   ],
+   "correcta": 2,
+   "explicacion": "Se prohíbe al conductor y a los pasajeros consumir bebidas alcohólicas dentro de vehículos motorizados.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 110,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-014",
+   "tema": "conduccion",
+   "enunciado": "Como norma general, ¿por qué parte de la calzada deben circular los vehículos?",
+   "opciones": [
+    "Por la mitad derecha",
+    "Por el centro",
+    "Por la mitad izquierda"
+   ],
+   "correcta": 0,
+   "explicacion": "Se circula por la mitad derecha, salvo al adelantar, ante obstáculos o en calles de un solo sentido.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 116,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-015",
+   "tema": "conduccion",
+   "enunciado": "¿Cuándo puede abrir la puerta para bajarse del vehículo?",
+   "opciones": [
+    "Cuando aún se mueve despacio",
+    "Con el vehículo completamente detenido y tras comprobar que no hay peligro",
+    "En cualquier momento si pone las luces de emergencia"
+   ],
+   "correcta": 1,
+   "explicacion": "Se prohíbe abrirla antes de la detención completa o sin asegurarse de que no entorpece ni pone en peligro a otros.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 108,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-016",
+   "tema": "conduccion",
+   "enunciado": "¿Se puede retroceder dentro de un cruce si ya pasó la línea de detención?",
+   "opciones": [
+    "Sí, con precaución",
+    "No, salvo indicación expresa de un Carabinero",
+    "Sí, si no vienen vehículos"
+   ],
+   "correcta": 1,
+   "explicacion": "No se puede retroceder en los cruces, aunque se haya pasado la línea de detención, salvo indicación de un Carabinero.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 115,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-017",
+   "tema": "adelantamiento",
+   "enunciado": "Al adelantar a un ciclista, ¿qué distancia lateral aproximada debe mantener?",
+   "opciones": [
+    "50 centímetros",
+    "1,50 metros",
+    "1 metro"
+   ],
+   "correcta": 1,
+   "explicacion": "Debe mantener aproximadamente 1,50 metros durante toda la maniobra.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 120,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-018",
+   "tema": "adelantamiento",
+   "enunciado": "Lo están adelantando. ¿Qué debe hacer?",
+   "opciones": [
+    "Acelerar para no quedar atrás",
+    "Ceder el paso y no aumentar la velocidad hasta que termine la maniobra",
+    "Tocar la bocina"
+   ],
+   "correcta": 1,
+   "explicacion": "El vehículo adelantado debe ceder el paso y no acelerar hasta que el otro complete la maniobra.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 120,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-019",
+   "tema": "adelantamiento",
+   "enunciado": "Como norma general, ¿por qué lado se adelanta?",
+   "opciones": [
+    "Por la izquierda",
+    "Por la derecha",
+    "Por cualquiera"
+   ],
+   "correcta": 0,
+   "explicacion": "Se adelanta por la izquierda y no se vuelve a la derecha hasta tener distancia suficiente y segura.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 120,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-020",
+   "tema": "adelantamiento",
+   "enunciado": "¿En cuál de estos casos se puede sobrepasar por la derecha?",
+   "opciones": [
+    "Cuando el de delante va lento en un camino rural",
+    "Nunca",
+    "Cuando el vehículo de delante va a virar a la izquierda"
+   ],
+   "correcta": 2,
+   "explicacion": "Se puede sobrepasar por la derecha si el otro vira o va a virar a la izquierda, en vías urbanas con tres o más pistas en el mismo sentido o a ciclos que van por la izquierda.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 121,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-021",
+   "tema": "adelantamiento",
+   "enunciado": "¿Puede una moto avanzar entre autos detenidos para llegar a la línea de detención?",
+   "opciones": [
+    "No, nunca",
+    "Sí, a velocidad moderada y con los vehículos detenidos",
+    "Sí, a cualquier velocidad"
+   ],
+   "correcta": 1,
+   "explicacion": "Ciclos, motocicletas y motonetas pueden sobrepasar a vehículos detenidos para alcanzar la línea de detención, a velocidad moderada.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 121,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-022",
+   "tema": "adelantamiento",
+   "enunciado": "¿A qué distancia mínima de un puente, túnel o cruce ferroviario está prohibido adelantar invadiendo el lado izquierdo?",
+   "opciones": [
+    "200 metros",
+    "50 metros",
+    "100 metros"
+   ],
+   "correcta": 0,
+   "explicacion": "Se prohíbe al atravesar puentes, viaductos, túneles o cruces de ferrocarril y al aproximarse a ellos desde 200 metros.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 122,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-023",
+   "tema": "adelantamiento",
+   "enunciado": "¿Se puede adelantar al acercarse a la cima de una cuesta?",
+   "opciones": [
+    "No",
+    "Sí, si va rápido",
+    "Solo de día"
+   ],
+   "correcta": 0,
+   "explicacion": "Está prohibido adelantar al aproximarse a la cima de una cuesta o a una curva.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 122,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-024",
+   "tema": "adelantamiento",
+   "enunciado": "¿Se puede adelantar en un paso de peatones?",
+   "opciones": [
+    "Sí, si no hay peatones",
+    "Sí, a baja velocidad",
+    "No, salvo que esté regulado"
+   ],
+   "correcta": 2,
+   "explicacion": "No se puede adelantar en un paso de peatones ni en un cruce, salvo que estén regulados.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 123,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-025",
+   "tema": "pistas",
+   "enunciado": "En una calzada de doble tránsito con tres pistas, ¿cuándo puede usar la pista central?",
+   "opciones": [
+    "Siempre",
+    "Para adelantar, para virar a la izquierda o si está señalizada para su sentido",
+    "Nunca"
+   ],
+   "correcta": 1,
+   "explicacion": "La pista central solo se usa al adelantar, para virar a la izquierda o si está señalizada para su sentido.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 125,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-026",
+   "tema": "pistas",
+   "enunciado": "¿Pueden dos motos circular en paralelo dentro de la misma pista?",
+   "opciones": [
+    "Sí, si caben",
+    "Solo en ciudad",
+    "No, en cada pista se circula uno detrás de otro"
+   ],
+   "correcta": 2,
+   "explicacion": "En cada pista se circula uno en pos de otro, sin ir en paralelo aunque el tamaño lo permita.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 125,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-027",
+   "tema": "pistas",
+   "enunciado": "Al cambiar de pista, ¿qué debe hacer?",
+   "opciones": [
+    "Avisar con anticipación y cambiar solo a la pista contigua sin entorpecer",
+    "Pasar directamente dos pistas si hay espacio",
+    "No hace falta avisar si no hay nadie"
+   ],
+   "correcta": 0,
+   "explicacion": "Hay que señalizar con anticipación y pasar solo a la pista adyacente, sin entorpecer la circulación.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 125,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-028",
+   "tema": "pistas",
+   "enunciado": "¿Qué distancia debe mantener con el vehículo de delante?",
+   "opciones": [
+    "Una distancia razonable y prudente que permita detenerse ante cualquier emergencia",
+    "Un metro",
+    "Lo que marque la señal"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe permitirle detener su vehículo ante cualquier emergencia.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 126,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-029",
+   "tema": "pistas",
+   "enunciado": "¿En grupos de cuántos en fondo pueden circular las motocicletas o bicicletas fuera de las vías exclusivas?",
+   "opciones": [
+    "De tres",
+    "Sin límite",
+    "De dos como máximo"
+   ],
+   "correcta": 2,
+   "explicacion": "No pueden transitar en grupos de más de dos en fondo, salvo en vías exclusivas.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 130,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-030",
+   "tema": "pistas",
+   "enunciado": "¿Cómo se circula en una rotonda?",
+   "opciones": [
+    "Por la derecha, dejando la rotonda a la izquierda",
+    "Por la izquierda",
+    "Como se quiera"
+   ],
+   "correcta": 0,
+   "explicacion": "Se circula siempre por la derecha, dejando el centro a la izquierda, salvo señalización contraria.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 124,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-031",
+   "tema": "pistas",
+   "enunciado": "Circula junto a un charco y hay peatones en la acera. ¿Qué debe hacer?",
+   "opciones": [
+    "Cuidar de no mojarlos",
+    "Nada",
+    "Tocar la bocina"
+   ],
+   "correcta": 0,
+   "explicacion": "El conductor debe cuidar que el agua no moje la acera, a los peatones ni a los ciclistas.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 118,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-032",
+   "tema": "virajes",
+   "enunciado": "¿Con cuánta anticipación mínima debe señalizar un viraje?",
+   "opciones": [
+    "10 metros",
+    "100 metros",
+    "30 metros"
+   ],
+   "correcta": 2,
+   "explicacion": "Todo viraje se advierte con al menos 30 metros de anticipación, con el intermitente o con el brazo.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 138,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-033",
+   "tema": "virajes",
+   "enunciado": "Con el brazo, ¿cómo se indica un viraje a la derecha?",
+   "opciones": [
+    "Brazo extendido horizontalmente",
+    "Brazo en ángulo recto hacia arriba",
+    "Brazo extendido hacia abajo"
+   ],
+   "correcta": 1,
+   "explicacion": "Derecha: brazo en ángulo recto hacia arriba; izquierda: brazo horizontal; frenar: brazo hacia abajo.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 138,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-034",
+   "tema": "virajes",
+   "enunciado": "Con el brazo, ¿cómo se indica que va a disminuir la velocidad o detenerse?",
+   "opciones": [
+    "Brazo horizontal",
+    "Brazo hacia arriba",
+    "Brazo extendido hacia abajo"
+   ],
+   "correcta": 2,
+   "explicacion": "La disminución de velocidad o detención se indica con el brazo extendido hacia abajo.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 138,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-035",
+   "tema": "virajes",
+   "enunciado": "¿Dónde está prohibido el viraje en U?",
+   "opciones": [
+    "En calles de dos pistas",
+    "En las intersecciones",
+    "En las avenidas"
+   ],
+   "correcta": 1,
+   "explicacion": "Prohibido en intersecciones, pasos de peatones, a menos de 200 m de curvas, cimas, cruces ferroviarios, puentes y túneles, y donde se señalice.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 137,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-036",
+   "tema": "virajes",
+   "enunciado": "El que va a virar, ¿tiene preferencia sobre los peatones que cruzan?",
+   "opciones": [
+    "Sí",
+    "Solo si señalizó",
+    "No, carece de toda preferencia"
+   ],
+   "correcta": 2,
+   "explicacion": "Quien vira carece de preferencia y debe respetar a vehículos, ciclos en ciclovía y peatones.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 134,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-037",
+   "tema": "virajes",
+   "enunciado": "¿Cómo se realiza un viraje a la derecha en una intersección?",
+   "opciones": [
+    "Desde la pista central",
+    "Abriéndose hacia la izquierda",
+    "Lo más cerca posible de la cuneta o borde derecho"
+   ],
+   "correcta": 2,
+   "explicacion": "Se hace tan cerca como sea posible de la cuneta derecha o del borde (o del segregador si hay ciclovía).",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 135,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-038",
+   "tema": "preferencia",
+   "enunciado": "En un cruce sin señales en zona urbana, ¿quién tiene preferencia?",
+   "opciones": [
+    "El que viene por la izquierda",
+    "El más grande",
+    "El que viene por la derecha"
+   ],
+   "correcta": 2,
+   "explicacion": "El de la izquierda cede el paso al que se acerca por la derecha.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 139,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-039",
+   "tema": "preferencia",
+   "enunciado": "En zona rural, ¿quién tiene preferencia en un cruce sin señales?",
+   "opciones": [
+    "El que circula por el camino principal",
+    "El que viene por la derecha",
+    "El que llega primero"
+   ],
+   "correcta": 0,
+   "explicacion": "En zona rural tiene preferencia quien circula por el camino principal (pavimentado o señalizado) frente al secundario.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 139,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-040",
+   "tema": "preferencia",
+   "enunciado": "Ante un signo PARE, ¿qué debe hacer?",
+   "opciones": [
+    "Reducir la velocidad",
+    "Pasar si no ve a nadie",
+    "Detenerse siempre y dejar pasar a quienes circulan por la otra vía"
+   ],
+   "correcta": 2,
+   "explicacion": "Debe detener el vehículo y reiniciar la marcha solo cuando no haya posibilidad de accidente.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 140,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-041",
+   "tema": "preferencia",
+   "enunciado": "Ante un signo CEDA EL PASO, ¿qué debe hacer?",
+   "opciones": [
+    "Detenerse siempre",
+    "Reducir la velocidad hasta detenerse si es necesario para dejar pasar",
+    "Tocar la bocina"
+   ],
+   "correcta": 1,
+   "explicacion": "Reduce la velocidad, deteniéndose si hace falta, para dejar pasar a quien circula por la otra vía.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 140,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-042",
+   "tema": "preferencia",
+   "enunciado": "Sale de un estacionamiento a la calle. ¿Quién tiene preferencia?",
+   "opciones": [
+    "Usted",
+    "Los peatones y vehículos que circulan",
+    "El que vaya más rápido"
+   ],
+   "correcta": 1,
+   "explicacion": "Quien se incorpora desde un inmueble, estacionamiento o vía particular carece de preferencia.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 141,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-043",
+   "tema": "preferencia",
+   "enunciado": "Se acerca por detrás una ambulancia con sirena y balizas. ¿Qué debe hacer?",
+   "opciones": [
+    "Apartarse hacia el lado desocupado de la calzada, deteniéndose si es necesario",
+    "Acelerar para no estorbar",
+    "Seguir igual"
+   ],
+   "correcta": 0,
+   "explicacion": "Debe ceder el paso acercándose a la solera o al eje y detenerse si es necesario hasta que pase.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 142,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-044",
+   "tema": "preferencia",
+   "enunciado": "Al incorporarse a una rotonda, ¿tiene preferencia por venir por la derecha?",
+   "opciones": [
+    "No",
+    "Sí",
+    "Solo si es de noche"
+   ],
+   "correcta": 0,
+   "explicacion": "La regla de la derecha no rige para los vehículos que se van a incorporar a una zona de rotación.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 139,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-045",
+   "tema": "estacionamiento",
+   "enunciado": "¿A qué distancia máxima de la cuneta deben quedar las ruedas al estacionar?",
+   "opciones": [
+    "50 centímetros",
+    "30 centímetros",
+    "1 metro"
+   ],
+   "correcta": 1,
+   "explicacion": "Paralelo a la cuneta derecha y con las ruedas a menos de 30 cm de ella.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 151,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-046",
+   "tema": "estacionamiento",
+   "enunciado": "¿Qué distancia mínima debe dejar entre su vehículo y el estacionado delante o detrás?",
+   "opciones": [
+    "30 centímetros",
+    "1 metro",
+    "60 centímetros"
+   ],
+   "correcta": 2,
+   "explicacion": "Hay que dejar al menos 60 cm entre vehículos.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 151,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-047",
+   "tema": "estacionamiento",
+   "enunciado": "Estaciona en una bajada. ¿Hacia dónde debe dejar las ruedas delanteras?",
+   "opciones": [
+    "Hacia la calzada",
+    "Hacia la cuneta",
+    "Rectas"
+   ],
+   "correcta": 1,
+   "explicacion": "En bajada, hacia la cuneta; en subida, hacia la calzada. Además debe frenar y apagar el motor.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 152,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-048",
+   "tema": "estacionamiento",
+   "enunciado": "¿A qué distancia mínima de un grifo para incendios se puede estacionar?",
+   "opciones": [
+    "2 metros",
+    "10 metros",
+    "5 metros"
+   ],
+   "correcta": 2,
+   "explicacion": "Se prohíbe estacionar a menos de 5 m de un grifo y de 10 m de la entrada de un cuartel de bomberos o un hospital.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 155,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-049",
+   "tema": "estacionamiento",
+   "enunciado": "¿A qué distancia mínima de una esquina se puede estacionar?",
+   "opciones": [
+    "5 metros",
+    "10 metros",
+    "20 metros"
+   ],
+   "correcta": 1,
+   "explicacion": "Se prohíbe estacionar a menos de 10 metros de una esquina.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 155,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-050",
+   "tema": "estacionamiento",
+   "enunciado": "¿A qué distancia mínima de un cruce ferroviario a nivel se puede estacionar?",
+   "opciones": [
+    "10 metros",
+    "20 metros",
+    "50 metros"
+   ],
+   "correcta": 1,
+   "explicacion": "Se prohíbe estacionar a menos de 20 metros de un cruce ferroviario a nivel.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 155,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-051",
+   "tema": "estacionamiento",
+   "enunciado": "¿Dónde está prohibido detenerse o estacionar?",
+   "opciones": [
+    "En doble fila",
+    "Junto a la cuneta derecha",
+    "En un estacionamiento señalizado"
+   ],
+   "correcta": 0,
+   "explicacion": "Entre otros lugares: doble fila, aceras, pasos de peatones, cruces, puentes, túneles, curvas y ciclovías.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 154,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  },
+  {
+   "id": "cl-lote1-052",
+   "tema": "estacionamiento",
+   "enunciado": "En un camino rural, ¿dónde debe estacionarse?",
+   "opciones": [
+    "En la calzada, junto al eje",
+    "Con todo el vehículo sobre la berma, si la hay",
+    "En cualquier lado"
+   ],
+   "correcta": 1,
+   "explicacion": "Con toda la estructura sobre la berma o, si no la hay, al costado derecho lo más cerca de la cuneta.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley de Tránsito (DFL 1, Ley 18.290)",
+    "id": "BCN-1007469",
+    "articulo": 150,
+    "url": "https://www.bcn.cl/leychile/navegar?idNorma=1007469"
+   }
+  }
+ ]
+}

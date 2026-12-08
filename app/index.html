@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ceda · Test del permiso B con repetición espaciada</title>
+<meta name="claude:search" content="Aplicación para practicar el examen teórico del permiso de conducir B en España con preguntas tipo test de tres opciones. Repasa con repetición espaciada como Anki, hace simulacros cronometrados de 30 preguntas y calcula la probabilidad de aprobar. Diseño sobrio azul y blanco, como una señal de tráfico.">
+<meta name="description" content="Practica el examen teórico del permiso B con preguntas actualizadas a la normativa vigente, repasos espaciados y una estimación real de tu probabilidad de aprobar.">
+<link rel="stylesheet" href="estilo.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0a4ea3">
+<link rel="icon" href="iconos/icono-192.png">
+<link rel="apple-touch-icon" href="iconos/apple-touch-icon.png">
+</head>
+<body>
+<header><span class="marca">Ceda</span><span class="permiso">Permiso B · España</span></header>
+<main id="vista"><p>Cargando preguntas…</p></main>
+<footer><p id="actualizado"></p><p>Preguntas propias redactadas a partir de la normativa publicada en el BOE. No somos la DGT ni tenemos relación con ella; sus tests oficiales de práctica son gratuitos en su sede electrónica.</p><p><a href="../es/legal/">Aviso legal, condiciones y privacidad</a></p></footer>
+<script src="fsrs.js"></script>
+<script src="app.js"></script>
+<script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
+</body>
+</html>
