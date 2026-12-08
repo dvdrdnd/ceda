@@ -137,6 +137,33 @@ Es un método de estudio que te vuelve a preguntar cada pregunta justo antes de 
 
 77 preguntas repartidas en 9 temas, y 1 test completo con el formato del examen.
 
+## Categoria B · Portugal
+
+- Portada: https://dvdrdnd.github.io/ceda/pt/
+- Preguntas: 70; tests completos: 2; revisado: 8 de dezembro de 2026
+- App: https://dvdrdnd.github.io/ceda/pt/app/
+- Por temas: https://dvdrdnd.github.io/ceda/pt/codigo/
+
+### Quantas perguntas tem a prova teórica?
+
+A Prova teórica em Portugal tem 30 perguntas em 35 minutos; aprova com 27 respostas certas.
+
+### De onde vêm as perguntas do Ceda?
+
+São perguntas próprias redigidas a partir de o Código da Estrada. Cada resposta cita o artigo em que se baseia; última revisão: 8 de dezembro de 2026.
+
+### São as perguntas oficiais de o IMT?
+
+Não. O Ceda não tem relação com o IMT nem copia os seus bancos de perguntas: redige perguntas novas com o mesmo formato e matéria.
+
+### O que é a repetição espaçada?
+
+É um método de estudo que volta a fazer cada pergunta pouco antes de a esquecer, como o Anki. O Ceda usa o algoritmo FSRS: revê menos e lembra-se mais.
+
+### Quantas perguntas há?
+
+70 perguntas em 10 temas e 2 teste(s) completo(s) com o formato do exame.
+
 ## Car (Class C) · California
 
 - Portada: https://dvdrdnd.github.io/ceda/us-ca/

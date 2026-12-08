@@ -1,0 +1,1506 @@
+{
+ "pais": "PT",
+ "nombre_pais": "Portugal",
+ "idioma": "pt",
+ "examen": {
+  "titulo": "Prova teórica · Categoria B",
+  "preguntas": 30,
+  "minutos": 35,
+  "opciones": 3,
+  "puntos_minimos": 27,
+  "fallos_max": 3
+ },
+ "actualizado": "2026-12-08",
+ "normas": [
+  {
+   "id": "CE",
+   "nombre": "Código da Estrada (DL n.º 114/94, versão consolidada, PGDL)",
+   "leido": "2026-12-08"
+  }
+ ],
+ "temas": {
+  "posicao": "Posição de marcha e distâncias",
+  "sinais": "Sinais sonoros e luminosos",
+  "velocidade": "Velocidade",
+  "prioridade": "Cedência de passagem",
+  "ultrapassagem": "Ultrapassagem",
+  "manobras": "Mudança de direção, inversão e marcha atrás",
+  "estacionamento": "Paragem e estacionamento",
+  "luzes": "Luzes",
+  "seguranca": "Cinto, crianças, álcool e telemóvel",
+  "avaria": "Avaria e acidentes"
+ },
+ "preguntas": [
+  {
+   "id": "pt-lote1-001",
+   "tema": "posicao",
+   "enunciado": "Numa via com duas vias de trânsito no mesmo sentido, por qual deve circular?",
+   "opciones": [
+    "Pela via mais à direita, salvo para ultrapassar ou mudar de direção",
+    "Pela via da esquerda",
+    "Por qualquer uma"
+   ],
+   "correcta": 0,
+   "explicacion": "O trânsito faz-se pela via mais à direita; pode usar-se outra se não houver lugar, para ultrapassar ou mudar de direção.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "13",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-002",
+   "tema": "posicao",
+   "enunciado": "Qual a coima para quem circula em sentido oposto ao estabelecido?",
+   "opciones": [
+    "60 a 300 euros",
+    "250 a 1250 euros",
+    "120 a 600 euros"
+   ],
+   "correcta": 1,
+   "explicacion": "Circular em sentido oposto ao estabelecido é sancionado com coima de 250 a 1250 euros.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "13",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-003",
+   "tema": "posicao",
+   "enunciado": "Vai entrar numa rotunda. A quem deve ceder a passagem?",
+   "opciones": [
+    "Só aos que vêm da direita",
+    "A ninguém, se entrar primeiro",
+    "Aos veículos que nela circulam, qualquer que seja a via"
+   ],
+   "correcta": 2,
+   "explicacion": "Entra-se na rotunda após ceder a passagem aos veículos que nela circulam.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "14-A",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-004",
+   "tema": "posicao",
+   "enunciado": "Pretende sair da rotunda na primeira saída. Que via deve ocupar?",
+   "opciones": [
+    "A via da direita",
+    "A via da esquerda",
+    "A via central"
+   ],
+   "correcta": 0,
+   "explicacion": "Para sair na primeira via de saída deve ocupar a via da direita.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "14-A",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-005",
+   "tema": "posicao",
+   "enunciado": "Pretende sair na terceira saída de uma rotunda com duas vias. Quando deve passar para a via da direita?",
+   "opciones": [
+    "Logo à entrada",
+    "Só depois de sair",
+    "Após passar a saída imediatamente anterior à sua"
+   ],
+   "correcta": 2,
+   "explicacion": "Só deve ocupar a via mais à direita depois de passar a saída imediatamente anterior àquela por onde pretende sair.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "14-A",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-006",
+   "tema": "posicao",
+   "enunciado": "Até que idade podem as crianças circular de bicicleta nos passeios?",
+   "opciones": [
+    "Até 8 anos",
+    "Até 12 anos",
+    "Até 10 anos"
+   ],
+   "correcta": 2,
+   "explicacion": "Os velocípedes conduzidos por crianças até 10 anos podem circular nos passeios sem pôr em perigo os peões.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "17",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-007",
+   "tema": "posicao",
+   "enunciado": "Que distância lateral mínima deve deixar ao passar por um velocípede na mesma faixa?",
+   "opciones": [
+    "1 m",
+    "2 m",
+    "1,5 m"
+   ],
+   "correcta": 2,
+   "explicacion": "O condutor de veículo motorizado deve manter uma distância lateral de pelo menos 1,5 m do velocípede.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "18",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-008",
+   "tema": "posicao",
+   "enunciado": "Quando se considera que a visibilidade é reduzida ou insuficiente?",
+   "opciones": [
+    "Quando não consegue ver a faixa em toda a largura numa extensão de, pelo menos, 50 m",
+    "Só quando há nevoeiro",
+    "Quando é de noite"
+   ],
+   "correcta": 0,
+   "explicacion": "A visibilidade é reduzida quando o condutor não avista a faixa de rodagem em toda a largura numa extensão de 50 m.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "19",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-009",
+   "tema": "posicao",
+   "enunciado": "Dentro das localidades, um autocarro retoma a marcha à saída de uma paragem. O que deve fazer?",
+   "opciones": [
+    "Acelerar para passar primeiro",
+    "Abrandar e, se necessário, parar",
+    "Buzinar"
+   ],
+   "correcta": 1,
+   "explicacion": "Nas localidades, os condutores devem abrandar e, se necessário, parar quando os veículos de transporte coletivo retomam a marcha.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "20",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-010",
+   "tema": "sinais",
+   "enunciado": "Quando deve assinalar a intenção de reduzir a velocidade, parar ou mudar de direção?",
+   "opciones": [
+    "Só quando já está a meio da manobra",
+    "Apenas se houver trânsito atrás",
+    "Com a necessária antecedência, mantendo o sinal durante a manobra"
+   ],
+   "correcta": 2,
+   "explicacion": "Deve assinalar com antecedência e manter o sinal enquanto efetua a manobra.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "21",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-011",
+   "tema": "sinais",
+   "enunciado": "Quando é permitido usar sinais sonoros?",
+   "opciones": [
+    "Sempre que quiser cumprimentar",
+    "Dentro das localidades para apressar o trânsito",
+    "Em caso de perigo iminente e, fora das localidades, para avisar uma ultrapassagem ou em curvas de visibilidade reduzida"
+   ],
+   "correcta": 2,
+   "explicacion": "Só são permitidos em perigo iminente e, fora das localidades, para prevenir uma ultrapassagem e em curvas, cruzamentos e lombas de visibilidade reduzida.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "22",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-012",
+   "tema": "sinais",
+   "enunciado": "Dentro das localidades, durante a noite, o que deve usar em vez da buzina?",
+   "opciones": [
+    "As luzes de nevoeiro",
+    "Os sinais luminosos (alternar máximos e médios)",
+    "Os quatro piscas"
+   ],
+   "correcta": 1,
+   "explicacion": "Dentro das localidades, à noite, é obrigatório substituir os sinais sonoros pelos luminosos.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "23",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-013",
+   "tema": "velocidade",
+   "enunciado": "Como deve regular a velocidade?",
+   "opciones": [
+    "De modo a poder parar no espaço livre e visível à sua frente",
+    "Sempre no limite máximo",
+    "Igual à dos outros veículos"
+   ],
+   "correcta": 0,
+   "explicacion": "O princípio geral é poder fazer parar o veículo no espaço livre e visível à sua frente, atendendo às condições.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "24",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-014",
+   "tema": "velocidade",
+   "enunciado": "Em qual destas situações deve moderar especialmente a velocidade?",
+   "opciones": [
+    "À aproximação de passagens para peões e de escolas sinalizadas",
+    "Numa autoestrada sem trânsito",
+    "Numa reta com boa visibilidade"
+   ],
+   "correcta": 0,
+   "explicacion": "O artigo 25.º obriga a moderar a velocidade junto a passadeiras, escolas, localidades, curvas, pontes, piso molhado, entre outros.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "25",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-015",
+   "tema": "velocidade",
+   "enunciado": "Qual o limite máximo para um automóvel ligeiro de passageiros sem reboque dentro das localidades?",
+   "opciones": [
+    "50 km/h",
+    "40 km/h",
+    "60 km/h"
+   ],
+   "correcta": 0,
+   "explicacion": "Dentro das localidades (fora das zonas de coexistência) o limite é 50 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "27",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-016",
+   "tema": "velocidade",
+   "enunciado": "Qual o limite para um ligeiro de passageiros sem reboque numa autoestrada?",
+   "opciones": [
+    "100 km/h",
+    "130 km/h",
+    "120 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "Nas autoestradas o limite para estes veículos é 120 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "27",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-017",
+   "tema": "velocidade",
+   "enunciado": "Qual o limite para um ligeiro de passageiros sem reboque nas vias reservadas a automóveis e motociclos?",
+   "opciones": [
+    "90 km/h",
+    "120 km/h",
+    "100 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "Nas vias reservadas a automóveis e motociclos o limite é 100 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "27",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-018",
+   "tema": "velocidade",
+   "enunciado": "E nas restantes vias públicas fora das localidades?",
+   "opciones": [
+    "80 km/h",
+    "100 km/h",
+    "90 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "Nas restantes vias públicas o limite é 90 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "27",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-019",
+   "tema": "velocidade",
+   "enunciado": "Qual o limite nas zonas de coexistência?",
+   "opciones": [
+    "20 km/h",
+    "10 km/h",
+    "30 km/h"
+   ],
+   "correcta": 0,
+   "explicacion": "Nas zonas de coexistência o limite é 20 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "27",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-020",
+   "tema": "velocidade",
+   "enunciado": "Com reboque, qual o limite para um ligeiro de passageiros em autoestrada?",
+   "opciones": [
+    "100 km/h",
+    "80 km/h",
+    "120 km/h"
+   ],
+   "correcta": 0,
+   "explicacion": "Com reboque, o limite em autoestrada é 100 km/h (80 nas vias reservadas e 70 nas restantes).",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "27",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-021",
+   "tema": "velocidade",
+   "enunciado": "Qual a velocidade mínima numa autoestrada?",
+   "opciones": [
+    "40 km/h",
+    "50 km/h",
+    "60 km/h"
+   ],
+   "correcta": 1,
+   "explicacion": "Nas autoestradas não se pode transitar a velocidade inferior a 50 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "27",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-022",
+   "tema": "velocidade",
+   "enunciado": "Conduzindo um ligeiro, excede o limite em 25 km/h fora das localidades. Qual a coima?",
+   "opciones": [
+    "120 a 600 euros",
+    "300 a 1500 euros",
+    "60 a 300 euros"
+   ],
+   "correcta": 2,
+   "explicacion": "Fora das localidades, exceder até 30 km/h dá coima de 60 a 300 euros.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "27",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-023",
+   "tema": "velocidade",
+   "enunciado": "Como se considera o excesso de velocidade quando é medida a velocidade média num percurso?",
+   "opciones": [
+    "Não conta",
+    "Só conta a velocidade à saída",
+    "Viola o limite quem percorrer a distância a uma velocidade média incompatível com ele"
+   ],
+   "correcta": 2,
+   "explicacion": "Percorrer uma distância a velocidade média incompatível com o limite é considerado excesso de velocidade instantânea.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "27",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-024",
+   "tema": "prioridade",
+   "enunciado": "Num cruzamento sem sinalização, a quem deve ceder a passagem?",
+   "opciones": [
+    "Aos que vêm pela esquerda",
+    "Ao maior veículo",
+    "Aos veículos que se apresentem pela direita"
+   ],
+   "correcta": 2,
+   "explicacion": "Nos cruzamentos e entroncamentos deve ceder a passagem aos veículos que se apresentem pela direita.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "30",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-025",
+   "tema": "prioridade",
+   "enunciado": "Sai de um parque de estacionamento ou de uma bomba de combustível. O que deve fazer?",
+   "opciones": [
+    "Ceder sempre a passagem",
+    "Tem prioridade se vier da direita",
+    "Buzinar e sair"
+   ],
+   "correcta": 0,
+   "explicacion": "Quem sai de parque, posto de abastecimento, prédio ou caminho particular deve sempre ceder a passagem.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "31",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-026",
+   "tema": "prioridade",
+   "enunciado": "Entra numa autoestrada pelo ramal de acesso. Quem tem prioridade?",
+   "opciones": [
+    "Os veículos que já circulam na autoestrada",
+    "O condutor que entra",
+    "Quem vier mais depressa"
+   ],
+   "correcta": 0,
+   "explicacion": "Quem entra numa autoestrada ou via reservada pelos ramais de acesso deve ceder a passagem.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "31",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-027",
+   "tema": "prioridade",
+   "enunciado": "A quem é todo o condutor obrigado a ceder a passagem?",
+   "opciones": [
+    "Aos veículos de mercadorias",
+    "Aos motociclos",
+    "Aos veículos que saiam de uma passagem de nível"
+   ],
+   "correcta": 2,
+   "explicacion": "Todo o condutor deve ceder a passagem aos veículos que saiam de uma passagem de nível.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "31",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-028",
+   "tema": "prioridade",
+   "enunciado": "Um velocípede atravessa a faixa numa passagem assinalada para velocípedes. O que deve fazer?",
+   "opciones": [
+    "Ceder a passagem",
+    "Continuar, porque tem prioridade",
+    "Buzinar"
+   ],
+   "correcta": 0,
+   "explicacion": "Os condutores devem ceder passagem aos velocípedes que atravessem nas passagens assinaladas.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "32",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-029",
+   "tema": "prioridade",
+   "enunciado": "Num cruzamento, a quem deve ceder a passagem além dos que vêm da direita?",
+   "opciones": [
+    "Aos veículos que se desloquem sobre carris (elétricos)",
+    "Aos táxis",
+    "Aos ligeiros de mercadorias"
+   ],
+   "correcta": 0,
+   "explicacion": "Nos cruzamentos e entroncamentos os condutores devem ceder passagem aos veículos que se deslocam sobre carris.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "32",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-030",
+   "tema": "prioridade",
+   "enunciado": "A faixa está parcialmente obstruída do seu lado e tem de usar a parte esquerda para contornar. Quem passa primeiro?",
+   "opciones": [
+    "Você",
+    "O veículo que vem em sentido contrário",
+    "Quem buzinar primeiro"
+   ],
+   "correcta": 1,
+   "explicacion": "Deve ceder a passagem o condutor que tiver de usar a parte esquerda da faixa para contornar o obstáculo.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "33",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-031",
+   "tema": "prioridade",
+   "enunciado": "Numa via estreita de forte inclinação, quem deve ceder a passagem?",
+   "opciones": [
+    "O veículo que sobe",
+    "O veículo que desce",
+    "O veículo mais pesado"
+   ],
+   "correcta": 1,
+   "explicacion": "Em via estreita de forte inclinação cede a passagem o condutor do veículo que desce.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "33",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-032",
+   "tema": "prioridade",
+   "enunciado": "Uma ambulância em marcha de urgência aproxima-se numa via congestionada. O que fazer?",
+   "opciones": [
+    "Encostar o mais possível à direita, ocupando a berma se necessário",
+    "Parar no meio da via",
+    "Acelerar"
+   ],
+   "correcta": 0,
+   "explicacion": "Deve ceder a passagem e, em vias congestionadas, encostar à direita, ocupando a berma se necessário (nas autoestradas deixa-se a berma livre).",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "65",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-033",
+   "tema": "prioridade",
+   "enunciado": "Numa autoestrada congestionada, como facilita a passagem de veículos de socorro?",
+   "opciones": [
+    "Ocupando a berma",
+    "Deixando a berma livre",
+    "Parando na faixa da esquerda"
+   ],
+   "correcta": 1,
+   "explicacion": "Nas autoestradas e vias reservadas os condutores devem deixar livre a berma.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "65",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-034",
+   "tema": "ultrapassagem",
+   "enunciado": "Por que lado se faz, em regra, a ultrapassagem?",
+   "opciones": [
+    "Pela direita",
+    "Por qualquer lado",
+    "Pela esquerda"
+   ],
+   "correcta": 2,
+   "explicacion": "A ultrapassagem deve efetuar-se pela esquerda.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "36",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-035",
+   "tema": "ultrapassagem",
+   "enunciado": "Quando deve ultrapassar pela direita?",
+   "opciones": [
+    "Sempre que a via da direita estiver livre",
+    "Quando o veículo da frente assinalou que vai virar à esquerda e deixou livre a direita",
+    "Nunca"
+   ],
+   "correcta": 1,
+   "explicacion": "Ultrapassa-se pela direita o veículo que assinalou a mudança de direção para a esquerda, deixando livre a parte direita.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "37",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-036",
+   "tema": "ultrapassagem",
+   "enunciado": "Ao ultrapassar um velocípede, que distância lateral mínima deve guardar?",
+   "opciones": [
+    "1 m",
+    "3 m",
+    "1,5 m"
+   ],
+   "correcta": 2,
+   "explicacion": "Na ultrapassagem de velocípedes deve guardar pelo menos 1,5 m e abrandar a velocidade.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "38",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-037",
+   "tema": "ultrapassagem",
+   "enunciado": "Antes de iniciar uma ultrapassagem deve certificar-se de que:",
+   "opciones": [
+    "O veículo da frente vai devagar",
+    "A sua velocidade é superior a 90 km/h",
+    "Ninguém atrás iniciou manobra para o ultrapassar"
+   ],
+   "correcta": 2,
+   "explicacion": "Deve verificar, entre outros, que a faixa está livre, que pode retomar a direita e que ninguém iniciou manobra para o ultrapassar.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "38",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-038",
+   "tema": "ultrapassagem",
+   "enunciado": "Está a ser ultrapassado. O que deve fazer?",
+   "opciones": [
+    "Acelerar",
+    "Travar a fundo",
+    "Desviar-se o mais possível para a direita e não aumentar a velocidade"
+   ],
+   "correcta": 2,
+   "explicacion": "Deve facultar a ultrapassagem, desviando-se para a direita e sem aumentar a velocidade.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "39",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-039",
+   "tema": "ultrapassagem",
+   "enunciado": "Onde é proibido ultrapassar?",
+   "opciones": [
+    "Em retas com boa visibilidade",
+    "Nas lombas, curvas de visibilidade reduzida e imediatamente antes das passadeiras",
+    "Em autoestradas"
+   ],
+   "correcta": 1,
+   "explicacion": "É proibido ultrapassar nas lombas, passagens de nível, cruzamentos, passadeiras, curvas de visibilidade reduzida e com visibilidade insuficiente.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "41",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-040",
+   "tema": "ultrapassagem",
+   "enunciado": "Pode ultrapassar um veículo que esteja a ultrapassar um terceiro?",
+   "opciones": [
+    "Sim, se for rápido",
+    "Só em autoestrada",
+    "Não, é proibido"
+   ],
+   "correcta": 2,
+   "explicacion": "É proibida a ultrapassagem de um veículo que esteja a ultrapassar um terceiro, salvo vias com duas ou mais filas no mesmo sentido.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "41",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-041",
+   "tema": "ultrapassagem",
+   "enunciado": "Fora das localidades, que distância devem manter os veículos de marcha lenta em relação ao veículo da frente?",
+   "opciones": [
+    "Pelo menos 50 m",
+    "Pelo menos 20 m",
+    "Pelo menos 100 m"
+   ],
+   "correcta": 0,
+   "explicacion": "Devem manter uma distância não inferior a 50 m para permitir a ultrapassagem com segurança.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "40",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-042",
+   "tema": "manobras",
+   "enunciado": "Como deve efetuar a mudança de direção para a direita?",
+   "opciones": [
+    "Aproximando-se do limite direito da faixa e pelo trajeto mais curto",
+    "Abrindo para a esquerda antes",
+    "A partir do eixo da via"
+   ],
+   "correcta": 0,
+   "explicacion": "Aproxima-se com antecedência do limite direito e efetua a manobra no trajeto mais curto.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "43",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-043",
+   "tema": "manobras",
+   "enunciado": "Numa via de dois sentidos, como se posiciona para virar à esquerda?",
+   "opciones": [
+    "Junto ao limite direito",
+    "Junto ao eixo da faixa de rodagem",
+    "Na berma"
+   ],
+   "correcta": 1,
+   "explicacion": "Aproxima-se do eixo da faixa (ou do limite esquerdo, se a via for de sentido único).",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "44",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-044",
+   "tema": "manobras",
+   "enunciado": "Onde é proibido inverter o sentido de marcha?",
+   "opciones": [
+    "Nas pontes, túneis e passagens de nível",
+    "Numa via larga e sem trânsito",
+    "Num parque de estacionamento"
+   ],
+   "correcta": 0,
+   "explicacion": "É proibido inverter a marcha em lombas, curvas de visibilidade reduzida, pontes, túneis, passagens de nível e com grande intensidade de trânsito.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "45",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-045",
+   "tema": "manobras",
+   "enunciado": "Como deve ser feita a marcha atrás?",
+   "opciones": [
+    "Rapidamente para não atrapalhar",
+    "Lentamente e no menor trajeto possível, só como manobra auxiliar",
+    "Em qualquer distância"
+   ],
+   "correcta": 1,
+   "explicacion": "A marcha atrás só é permitida como manobra auxiliar ou de recurso, lentamente e no menor trajeto possível.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "46",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-046",
+   "tema": "estacionamento",
+   "enunciado": "O que distingue a paragem do estacionamento?",
+   "opciones": [
+    "A paragem dura até 10 minutos",
+    "Na paragem o veículo fica imobilizado só o tempo necessário para entrada/saída de passageiros ou breves cargas, com o condutor pronto a seguir",
+    "Não há diferença"
+   ],
+   "correcta": 1,
+   "explicacion": "Paragem é a imobilização pelo tempo estritamente necessário, com o condutor pronto a retomar a marcha; o resto é estacionamento.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "48",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-047",
+   "tema": "estacionamento",
+   "enunciado": "Fora das localidades, onde se deve parar e estacionar?",
+   "opciones": [
+    "Fora das faixas de rodagem",
+    "Na faixa, junto ao eixo",
+    "Em qualquer lado com os quatro piscas"
+   ],
+   "correcta": 0,
+   "explicacion": "Fora das localidades, paragem e estacionamento fazem-se fora das faixas de rodagem.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "48",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-048",
+   "tema": "estacionamento",
+   "enunciado": "A que distância de um cruzamento é proibido parar ou estacionar, dentro das localidades?",
+   "opciones": [
+    "A menos de 3 m",
+    "A menos de 5 m",
+    "A menos de 10 m"
+   ],
+   "correcta": 1,
+   "explicacion": "É proibido parar ou estacionar a menos de 5 m para um e outro lado dos cruzamentos, entroncamentos ou rotundas.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "49",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-049",
+   "tema": "estacionamento",
+   "enunciado": "É proibido parar ou estacionar a menos de quantos metros antes de uma passadeira?",
+   "opciones": [
+    "3 m",
+    "10 m",
+    "5 m"
+   ],
+   "correcta": 2,
+   "explicacion": "É proibido a menos de 5 m antes e nas passagens assinaladas para peões ou velocípedes.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "49",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-050",
+   "tema": "estacionamento",
+   "enunciado": "Junto a uma paragem de autocarro, onde é proibido parar ou estacionar?",
+   "opciones": [
+    "A menos de 10 m para cada lado",
+    "Só em frente ao sinal",
+    "A menos de 5 m para a frente e 25 m para trás do sinal"
+   ],
+   "correcta": 2,
+   "explicacion": "É proibido a menos de 5 m para a frente e 25 m para trás dos sinais de paragem de transporte coletivo.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "49",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-051",
+   "tema": "estacionamento",
+   "enunciado": "Fora das localidades, a que distância de cruzamentos, curvas ou lombas de visibilidade reduzida é proibido parar?",
+   "opciones": [
+    "50 m",
+    "20 m",
+    "100 m"
+   ],
+   "correcta": 0,
+   "explicacion": "Fora das localidades é proibido parar ou estacionar a menos de 50 m desses locais.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "49",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-052",
+   "tema": "estacionamento",
+   "enunciado": "A que distância de um posto de abastecimento é proibido estacionar?",
+   "opciones": [
+    "A menos de 10 m",
+    "A menos de 5 m para um e outro lado",
+    "A menos de 20 m"
+   ],
+   "correcta": 1,
+   "explicacion": "É proibido estacionar a menos de 5 m para um e outro lado dos postos de abastecimento de combustíveis.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "50",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-053",
+   "tema": "estacionamento",
+   "enunciado": "A que distância de uma passagem de nível é proibido estacionar?",
+   "opciones": [
+    "10 m",
+    "5 m",
+    "20 m"
+   ],
+   "correcta": 0,
+   "explicacion": "É proibido estacionar a menos de 10 m para um e outro lado das passagens de nível.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "50",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-054",
+   "tema": "luzes",
+   "enunciado": "Que distância devem iluminar os médios (luz de cruzamento)?",
+   "opciones": [
+    "Até 100 m",
+    "Até 30 m",
+    "Mais de 100 m"
+   ],
+   "correcta": 1,
+   "explicacion": "A luz de cruzamento ilumina a via até 30 m; a luz de estrada (máximos) pelo menos 100 m.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "60",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-055",
+   "tema": "luzes",
+   "enunciado": "Quando deve usar os médios em vez dos máximos?",
+   "opciones": [
+    "Ao cruzar-se com outros veículos ou quando segue a menos de 100 m do veículo da frente",
+    "Só em autoestrada",
+    "Nunca à noite"
+   ],
+   "correcta": 0,
+   "explicacion": "Usa-se a luz de cruzamento ao cruzar com veículos, pessoas ou animais e a menos de 100 m do veículo da frente, entre outros casos.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "61",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-056",
+   "tema": "luzes",
+   "enunciado": "Quando é obrigatório usar os médios durante o dia?",
+   "opciones": [
+    "Nos túneis sinalizados e nas vias de sentido reversível",
+    "Em todas as estradas nacionais",
+    "Só em autoestrada"
+   ],
+   "correcta": 0,
+   "explicacion": "Durante o dia é obrigatório usar luzes de cruzamento nos túneis sinalizados e nas vias de sentido reversível.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "61",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-057",
+   "tema": "luzes",
+   "enunciado": "Pode usar as luzes de nevoeiro com tempo limpo?",
+   "opciones": [
+    "Sim, à noite",
+    "Não, é proibido quando as condições não o justificam",
+    "Só em autoestrada"
+   ],
+   "correcta": 1,
+   "explicacion": "É proibido o uso das luzes de nevoeiro quando as condições meteorológicas não o justificam.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "61",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-058",
+   "tema": "seguranca",
+   "enunciado": "Uma criança de 9 anos com 130 cm viaja num automóvel. Como deve ser transportada?",
+   "opciones": [
+    "Com o cinto normal no banco da frente",
+    "Num sistema de retenção homologado, no banco de trás",
+    "Ao colo de um adulto"
+   ],
+   "correcta": 1,
+   "explicacion": "Crianças com menos de 12 anos e menos de 135 cm usam sistema de retenção homologado, no banco da retaguarda salvo exceções.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "55",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-059",
+   "tema": "seguranca",
+   "enunciado": "Quando pode uma criança com menos de 3 anos ir no banco da frente?",
+   "opciones": [
+    "Em cadeira virada para trás, com o airbag frontal do passageiro desativado",
+    "Nunca",
+    "Sempre que vá com cinto"
+   ],
+   "correcta": 0,
+   "explicacion": "É permitido com sistema de retenção virado para a retaguarda e a almofada de ar frontal desativada.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "55",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-060",
+   "tema": "seguranca",
+   "enunciado": "Quem é obrigado a usar cinto de segurança?",
+   "opciones": [
+    "Só o condutor",
+    "O condutor e todos os passageiros, nos lugares equipados com cinto",
+    "Só nos bancos da frente"
+   ],
+   "correcta": 1,
+   "explicacion": "Condutor e passageiros de veículos a motor devem usar os cintos e demais dispositivos de segurança existentes.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "82",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-061",
+   "tema": "seguranca",
+   "enunciado": "Para um condutor com carta definitiva, a partir de que taxa de álcool no sangue se considera sob influência de álcool?",
+   "opciones": [
+    "0,5 g/l",
+    "0,2 g/l",
+    "0,8 g/l"
+   ],
+   "correcta": 0,
+   "explicacion": "Considera-se sob influência de álcool quem tenha uma taxa igual ou superior a 0,5 g/l.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "81",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-062",
+   "tema": "seguranca",
+   "enunciado": "Qual o limite de álcool para um condutor em regime probatório (carta há menos de 3 anos)?",
+   "opciones": [
+    "0,0 g/l",
+    "0,5 g/l",
+    "0,2 g/l"
+   ],
+   "correcta": 2,
+   "explicacion": "Para condutores em regime probatório, táxis, TVDE, pesados e veículos de socorro o limite é 0,2 g/l.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "81",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-063",
+   "tema": "seguranca",
+   "enunciado": "Qual a coima para quem conduz com taxa entre 0,5 e 0,8 g/l (condutor não probatório)?",
+   "opciones": [
+    "120 a 600 euros",
+    "500 a 2500 euros",
+    "250 a 1250 euros"
+   ],
+   "correcta": 2,
+   "explicacion": "Com taxa igual ou superior a 0,5 e inferior a 0,8 g/l a coima é de 250 a 1250 euros.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "81",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-064",
+   "tema": "seguranca",
+   "enunciado": "Pode usar o telemóvel ao volante?",
+   "opciones": [
+    "Sim, se for à mão por pouco tempo",
+    "Sim, parado no semáforo, sempre",
+    "Só com um único auricular ou sistema de alta voz que não implique manuseamento continuado"
+   ],
+   "correcta": 2,
+   "explicacion": "É proibido o manuseamento continuado; admite-se só auricular único ou alta voz sem manuseamento continuado.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "84",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-065",
+   "tema": "seguranca",
+   "enunciado": "É permitido instalar detetores de radar no automóvel?",
+   "opciones": [
+    "Não",
+    "Sim",
+    "Só fora das localidades"
+   ],
+   "correcta": 0,
+   "explicacion": "É proibida a instalação e utilização de aparelhos que revelem ou perturbem os instrumentos de deteção de infrações.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "84",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-066",
+   "tema": "avaria",
+   "enunciado": "O seu carro avariou na faixa de rodagem. A que distância mínima deve colocar o triângulo?",
+   "opciones": [
+    "10 m",
+    "100 m",
+    "30 m"
+   ],
+   "correcta": 2,
+   "explicacion": "O sinal de pré-sinalização coloca-se a pelo menos 30 m da retaguarda, visível a pelo menos 100 m.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "88",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-067",
+   "tema": "avaria",
+   "enunciado": "Quem coloca o triângulo de pré-sinalização deve:",
+   "opciones": [
+    "Usar o colete retrorrefletor",
+    "Ligar os máximos",
+    "Deixar o motor a trabalhar"
+   ],
+   "correcta": 0,
+   "explicacion": "Quem coloca o sinal, repara ou remove o veículo deve usar o colete retrorrefletor.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "88",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-068",
+   "tema": "avaria",
+   "enunciado": "Após uma avaria, onde devem ficar as pessoas que não estão a reparar ou remover o veículo?",
+   "opciones": [
+    "Dentro do carro, sempre",
+    "Junto ao triângulo",
+    "Fora da faixa de rodagem"
+   ],
+   "correcta": 2,
+   "explicacion": "As pessoas não envolvidas nas operações não devem permanecer na faixa de rodagem.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "87",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-069",
+   "tema": "avaria",
+   "enunciado": "Num acidente com feridos, o que deve fazer o condutor interveniente?",
+   "opciones": [
+    "Aguardar no local a chegada da autoridade",
+    "Trocar dados e ir embora",
+    "Remover logo os veículos e sair"
+   ],
+   "correcta": 0,
+   "explicacion": "Se houver mortos ou feridos, o condutor deve aguardar no local a chegada de agente de autoridade.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "89",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  },
+  {
+   "id": "pt-lote1-070",
+   "tema": "avaria",
+   "enunciado": "Pode apresentar a carta de condução e os documentos do carro através de uma aplicação móvel?",
+   "opciones": [
+    "Não, só em papel",
+    "Só a carta",
+    "Sim, através da aplicação prevista na lei ou carta de condução digital"
+   ],
+   "correcta": 2,
+   "explicacion": "Os documentos podem ser substituídos por aplicação móvel oficial ou carta de condução digital.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Código da Estrada",
+    "id": "CE",
+    "articulo": "85",
+    "url": "https://www.pgdlisboa.pt/leis/lei_mostra_articulado.php?nid=349&tabela=leis"
+   }
+  }
+ ],
+ "cita": "Artigo"
+}
