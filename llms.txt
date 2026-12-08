@@ -92,7 +92,7 @@ Es un método de estudio que te vuelve a preguntar cada pregunta justo antes de 
 
 ### ¿Cuántas preguntas tiene el examen teórico de Colombia?
 
-El prueba teórica de Colombia tiene 40 preguntas; se aprueba con 32 puntos.
+Prueba teórica de Colombia: 40 preguntas tipo test; se aprueba con 32 aciertos.
 
 ### ¿De dónde salen las preguntas de Ceda?
 
