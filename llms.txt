@@ -83,6 +83,33 @@ Es un método de estudio que te vuelve a preguntar cada pregunta justo antes de 
 
 52 preguntas repartidas en 8 temas, y 1 test completo con el formato del examen.
 
+## Licencia B1 · Colombia
+
+- Portada: https://dvdrdnd.github.io/ceda/co/
+- Preguntas: 77; tests completos: 1; revisado: 8 de diciembre de 2026
+- App: https://dvdrdnd.github.io/ceda/co/app/
+- Por temas: https://dvdrdnd.github.io/ceda/co/test/
+
+### ¿Cuántas preguntas tiene el examen teórico de Colombia?
+
+El prueba teórica de Colombia tiene 40 preguntas; se aprueba con 32 puntos.
+
+### ¿De dónde salen las preguntas de Ceda?
+
+Son preguntas propias redactadas a partir de la ley vigente (Código Nacional de Tránsito Terrestre (Ley 769 de 2002, texto vigente)). Cada respuesta cita el artículo en que se basa y se revisan cuando cambia la norma; última revisión: 8 de diciembre de 2026.
+
+### ¿Son las preguntas oficiales de el Ministerio de Transporte?
+
+No. Ceda no tiene relación con el Ministerio de Transporte y no copia sus bancos de preguntas: redacta preguntas nuevas con el mismo formato y temario.
+
+### ¿Qué es la repetición espaciada?
+
+Es un método de estudio que te vuelve a preguntar cada pregunta justo antes de que la olvides, como Anki. Ceda usa el algoritmo FSRS, así que repasas menos y recuerdas más.
+
+### ¿Cuántas preguntas hay?
+
+77 preguntas repartidas en 9 temas, y 1 test completo con el formato del examen.
+
 ## Car (Class C) · California
 
 - Portada: https://dvdrdnd.github.io/ceda/us-ca/

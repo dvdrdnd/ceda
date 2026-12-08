@@ -1,0 +1,1728 @@
+{
+ "pais": "CO",
+ "nombre_pais": "Colombia",
+ "idioma": "es",
+ "examen": {
+  "titulo": "Prueba teórica · Licencia B1",
+  "preguntas": 40,
+  "minutos": 60,
+  "opciones": 4,
+  "puntos_minimos": 32,
+  "fallos_max": 8
+ },
+ "actualizado": "2026-12-08",
+ "normas": [
+  {
+   "id": "L769",
+   "nombre": "Código Nacional de Tránsito Terrestre (Ley 769 de 2002, texto vigente)",
+   "leido": "2026-12-08"
+  }
+ ],
+ "temas": {
+  "comportamiento": "Comportamiento y usuarios vulnerables",
+  "carriles": "Carriles y adelantamiento",
+  "prelacion": "Prelación en intersecciones",
+  "senales": "Señales, semáforos y agentes",
+  "velocidad": "Velocidad y distancia",
+  "estacionamiento": "Estacionamiento y detención",
+  "seguridad": "Cinturón, luces y niños",
+  "alcohol": "Alcohol y sanciones",
+  "motos": "Motos, bicicletas y patinetas"
+ },
+ "preguntas": [
+  {
+   "id": "co-lote1-001",
+   "tema": "comportamiento",
+   "enunciado": "¿Qué obligación tiene toda persona que participa en el tránsito, sea conductor, pasajero o peatón?",
+   "opciones": [
+    "Solo obedecer a los agentes",
+    "Ceder siempre el paso a los vehículos grandes",
+    "Conocer únicamente las señales de su ciudad",
+    "Comportarse sin obstaculizar, perjudicar ni poner en riesgo a los demás, y cumplir normas y señales"
+   ],
+   "correcta": 3,
+   "explicacion": "El artículo 55 obliga a no obstaculizar, perjudicar ni poner en riesgo a los demás, conocer y cumplir las normas y señales y obedecer a las autoridades.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "55",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-002",
+   "tema": "comportamiento",
+   "enunciado": "¿Cómo debe cruzar un peatón una vía vehicular?",
+   "opciones": [
+    "Por donde le quede más cerca",
+    "Solo cuando el semáforo esté en amarillo",
+    "Corriendo para tardar menos",
+    "Respetando las señales y asegurándose de que no hay peligro"
+   ],
+   "correcta": 3,
+   "explicacion": "El peatón circula fuera de la calzada y, para cruzarla, respeta las señales y se cerciora de que no existe peligro.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "57",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-003",
+   "tema": "comportamiento",
+   "enunciado": "Un niño de cinco años debe cruzar la calle. ¿Qué exige el Código?",
+   "opciones": [
+    "Puede cruzar solo por un paso peatonal",
+    "Debe cruzar con un adulto mayor de 25 años",
+    "Debe ir acompañado por una persona mayor de dieciséis años",
+    "Solo puede cruzar con semáforo peatonal"
+   ],
+   "correcta": 2,
+   "explicacion": "Los menores de seis años, entre otros peatones especiales, deben cruzar acompañados por personas mayores de dieciséis años.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "59",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-004",
+   "tema": "comportamiento",
+   "enunciado": "¿Qué deben hacer los conductores de vehículos motorizados con peatones, ciclistas y usuarios de patinetas eléctricas?",
+   "opciones": [
+    "Pitarles para que se aparten",
+    "Adelantarlos lo más rápido posible",
+    "Respetar sus derechos e integridad y darles prelación en la vía",
+    "Ignorarlos si van por la calzada"
+   ],
+   "correcta": 2,
+   "explicacion": "Tras la reforma de la Ley 2486 de 2025, el artículo 63 obliga a darles prelación en la vía y respetar su integridad.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "63",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-005",
+   "tema": "comportamiento",
+   "enunciado": "Se acerca una ambulancia con sirena y luces. ¿Qué debe hacer?",
+   "opciones": [
+    "Acelerar para no estorbar",
+    "Detenerse en el carril donde va",
+    "Seguirla para avanzar más rápido",
+    "Orillarse al costado derecho de la calzada o carril y detenerse"
+   ],
+   "correcta": 3,
+   "explicacion": "Hay que ceder el paso orillándose a la derecha y deteniendo el vehículo cuando anuncia su presencia con luces o sirenas.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "64",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-006",
+   "tema": "comportamiento",
+   "enunciado": "En una calzada de tres carriles, ¿qué carril se procura despejar para un vehículo de emergencia?",
+   "opciones": [
+    "El derecho",
+    "El izquierdo",
+    "El del medio",
+    "Ninguno en particular"
+   ],
+   "correcta": 2,
+   "explicacion": "En calzadas de tres carriles debe procurarse despejar, como mínimo, el carril del medio.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "64",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-007",
+   "tema": "comportamiento",
+   "enunciado": "Se encuentra con un desfile o un entierro en la vía. ¿Qué indica la ley?",
+   "opciones": [
+    "Puede adelantarlos pitando",
+    "Tiene prelación por ir en vehículo",
+    "Debe pedirles que se aparten",
+    "Debe respetar esas formaciones"
+   ],
+   "correcta": 3,
+   "explicacion": "Todo conductor debe respetar desfiles, procesiones, entierros, filas estudiantiles y manifestaciones.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "62",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-008",
+   "tema": "comportamiento",
+   "enunciado": "Mientras el vehículo está en movimiento, el conductor debe:",
+   "opciones": [
+    "Poder usar el celular si va despacio",
+    "Ajustar el GPS con ambas manos",
+    "Revisar documentos si hay poco tráfico",
+    "Abstenerse de acciones que afecten la seguridad de la conducción"
+   ],
+   "correcta": 3,
+   "explicacion": "El artículo 61 obliga a abstenerse de realizar acciones que afecten la seguridad en la conducción mientras el vehículo se mueve.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "61",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-009",
+   "tema": "carriles",
+   "enunciado": "¿Cuándo puede atravesar las líneas de demarcación de su carril?",
+   "opciones": [
+    "Cuando quiera",
+    "Nunca",
+    "Solo de noche",
+    "Solo para maniobras de adelantamiento o de cruce"
+   ],
+   "correcta": 3,
+   "explicacion": "Los vehículos deben ir dentro de sus carriles y atravesarlos solamente para adelantar o cruzar.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "60",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-010",
+   "tema": "carriles",
+   "enunciado": "¿A qué distancia mínima debe adelantar a un ciclista?",
+   "opciones": [
+    "0,5 metros",
+    "1 metro",
+    "3 metros",
+    "1,5 metros"
+   ],
+   "correcta": 3,
+   "explicacion": "El parágrafo 3 del artículo 60 exige no menos de 1,50 metros al adelantar ciclistas y usuarios de vehículos eléctricos livianos.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "60",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-011",
+   "tema": "carriles",
+   "enunciado": "Si al no respetar la distancia mínima con un ciclista se le causan lesiones o la muerte, ¿qué puede pasar con la licencia?",
+   "opciones": [
+    "Nada, solo una multa",
+    "Suspensión de hasta 10 años",
+    "Suspensión de hasta 1 año",
+    "Cancelación automática"
+   ],
+   "correcta": 1,
+   "explicacion": "Puede suspenderse la licencia del infractor hasta por un término de 10 años.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "60",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-012",
+   "tema": "carriles",
+   "enunciado": "¿Por dónde no pueden transitar los vehículos automotores?",
+   "opciones": [
+    "Por el carril derecho",
+    "Por vías de doble sentido",
+    "Por autopistas",
+    "Por los bicicarriles y la zona de seguridad de la vía férrea"
+   ],
+   "correcta": 3,
+   "explicacion": "El parágrafo 1 del artículo 60 prohíbe transitar por la zona de protección de la vía férrea y por los bicicarriles.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "60",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-013",
+   "tema": "carriles",
+   "enunciado": "En una vía de un solo sentido sin velocidad reglamentada por carril, ¿por dónde se debe circular?",
+   "opciones": [
+    "Por el carril izquierdo",
+    "Por el carril derecho, usando los demás para adelantar",
+    "Por el carril central",
+    "Por cualquiera"
+   ],
+   "correcta": 1,
+   "explicacion": "Se transita por el carril derecho y los demás carriles se usan para adelantar.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "68",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-014",
+   "tema": "carriles",
+   "enunciado": "En una vía de doble sentido con cuatro carriles, ¿para qué se usan los carriles interiores?",
+   "opciones": [
+    "Para estacionar",
+    "Para vehículos de carga",
+    "Para adelantar o circular a mayor velocidad dentro de los límites",
+    "Para girar a la derecha"
+   ],
+   "correcta": 2,
+   "explicacion": "Los carriles exteriores son para el tránsito ordinario y los interiores para adelantar o circular más rápido dentro del límite.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "68",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-015",
+   "tema": "carriles",
+   "enunciado": "¿Cuándo está permitido dar reversa en la vía pública?",
+   "opciones": [
+    "Siempre que mire por el espejo",
+    "Si la calle es de un solo sentido",
+    "Solo para estacionar o en caso de emergencia",
+    "Nunca"
+   ],
+   "correcta": 2,
+   "explicacion": "No se deben hacer maniobras de retroceso en vías públicas, salvo para estacionar o en emergencia.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "69",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-016",
+   "tema": "carriles",
+   "enunciado": "¿En cuál de estos casos está prohibido adelantar?",
+   "opciones": [
+    "En una recta con buena visibilidad",
+    "Detrás de un vehículo lento en vía de doble carril",
+    "En una curva o pendiente",
+    "De día"
+   ],
+   "correcta": 2,
+   "explicacion": "Está prohibido adelantar en curvas o pendientes, en intersecciones, con línea continua, con mala visibilidad y cerca de pasos peatonales, entre otros.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "73",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-017",
+   "tema": "carriles",
+   "enunciado": "¿Se puede adelantar por la berma o por la derecha?",
+   "opciones": [
+    "No, está prohibido",
+    "Sí, si el otro va despacio",
+    "Sí, en autopistas",
+    "Solo las motos"
+   ],
+   "correcta": 0,
+   "explicacion": "El artículo 73 prohíbe adelantar por la berma o por la derecha de un vehículo.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "73",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-018",
+   "tema": "carriles",
+   "enunciado": "Hay una línea separadora central continua. ¿Puede adelantar?",
+   "opciones": [
+    "Sí, con precaución",
+    "Sí, si no viene nadie",
+    "Solo si va a más de 60 km/h",
+    "No"
+   ],
+   "correcta": 3,
+   "explicacion": "No se debe adelantar en tramos con línea separadora central continua o prohibición de adelantamiento.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "73",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-019",
+   "tema": "carriles",
+   "enunciado": "Va a arrancar un vehículo estacionado. ¿Qué debe hacer?",
+   "opciones": [
+    "Arrancar rápido para incorporarse",
+    "Usar la direccional y dar prelación a los vehículos en marcha",
+    "Pitar para que lo dejen pasar",
+    "Encender las luces altas"
+   ],
+   "correcta": 1,
+   "explicacion": "Al iniciar la marcha se usa la direccional, dando prelación a los vehículos en marcha.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "71",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-020",
+   "tema": "prelacion",
+   "enunciado": "En una intersección no señalizada (que no sea glorieta), ¿quién tiene prelación?",
+   "opciones": [
+    "El vehículo que se encuentre a la derecha",
+    "El que va más rápido",
+    "El vehículo más grande",
+    "El que llegue por la izquierda"
+   ],
+   "correcta": 0,
+   "explicacion": "En intersecciones no señalizadas, salvo glorietas, tiene prelación el vehículo que se encuentre a la derecha.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "70",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-021",
+   "tema": "prelacion",
+   "enunciado": "Dentro de una glorieta, ¿quién tiene prelación?",
+   "opciones": [
+    "El vehículo que está dentro, siempre que esté en movimiento",
+    "Los que van a entrar",
+    "El que vaya por la derecha",
+    "Los vehículos de carga"
+   ],
+   "correcta": 0,
+   "explicacion": "El vehículo que está dentro de la glorieta tiene prelación sobre los que van a entrar, siempre que esté en movimiento.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "70",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-022",
+   "tema": "prelacion",
+   "enunciado": "Dos vehículos en sentido opuesto llegan a una intersección; uno va a girar a la izquierda. ¿Quién pasa primero?",
+   "opciones": [
+    "El que sigue derecho",
+    "El que gira a la izquierda",
+    "El que llegó primero",
+    "El que haga cambio de luces"
+   ],
+   "correcta": 0,
+   "explicacion": "Tiene prelación el vehículo que va a seguir derecho.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "70",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-023",
+   "tema": "prelacion",
+   "enunciado": "En una pendiente, dos vehículos en sentido contrario no caben a la vez. ¿Quién tiene prelación?",
+   "opciones": [
+    "El que baja",
+    "El que sube",
+    "El más liviano",
+    "El que pite primero"
+   ],
+   "correcta": 1,
+   "explicacion": "En las pendientes tiene prelación el vehículo que sube.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "70",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-024",
+   "tema": "prelacion",
+   "enunciado": "Transita por una vía sin prelación y llega a un cruce sin semáforo. ¿Qué debe hacer?",
+   "opciones": [
+    "Reducir la velocidad y pasar",
+    "Detenerse completamente y seguir cuando le corresponda",
+    "Pitar y pasar",
+    "Pasar si no ve a nadie a lo lejos"
+   ],
+   "correcta": 1,
+   "explicacion": "Quien transita por una vía sin prelación debe detenerse completamente al llegar al cruce.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "66",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-025",
+   "tema": "prelacion",
+   "enunciado": "¿A qué distancia mínima de la vía férrea debe permanecer detenido un conductor?",
+   "opciones": [
+    "5 metros",
+    "2 metros",
+    "10 metros",
+    "15 metros"
+   ],
+   "correcta": 0,
+   "explicacion": "Todo conductor deberá permanecer a una distancia mínima de cinco metros de la vía férrea.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "66",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-026",
+   "tema": "prelacion",
+   "enunciado": "¿Dónde no puede detener nunca el vehículo?",
+   "opciones": [
+    "En un parqueadero",
+    "Sobre la vía férrea, un paso peatonal o una intersección",
+    "En el carril derecho con la señal de parqueo",
+    "En su garaje"
+   ],
+   "correcta": 1,
+   "explicacion": "En ningún caso se puede detener sobre la vía férrea, un paso peatonal, una intersección o un carril exclusivo del transporte masivo.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "66",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-027",
+   "tema": "prelacion",
+   "enunciado": "¿Sobre qué vías NO tienen prelación los peatones?",
+   "opciones": [
+    "Calles locales",
+    "Vías férreas, autopistas y vías arterias",
+    "Zonas peatonales",
+    "Vías secundarias"
+   ],
+   "correcta": 1,
+   "explicacion": "Los peatones tienen prelación en las vías y zonas para ellos, excepto sobre vías férreas, autopistas y vías arterias.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "105",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-028",
+   "tema": "senales",
+   "enunciado": "¿Con cuánta antelación debe poner la direccional antes de girar en zona urbana?",
+   "opciones": [
+    "30 metros",
+    "10 metros",
+    "60 metros",
+    "100 metros"
+   ],
+   "correcta": 0,
+   "explicacion": "En zonas urbanas la direccional se pone al menos 30 metros antes del giro.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "67",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-029",
+   "tema": "senales",
+   "enunciado": "¿Con cuánta antelación debe poner la direccional en carreteras o vías rápidas?",
+   "opciones": [
+    "30 metros",
+    "100 metros",
+    "60 metros",
+    "150 metros"
+   ],
+   "correcta": 2,
+   "explicacion": "En carreteras o vías rápidas se pone al menos 60 metros antes del giro.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "67",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-030",
+   "tema": "senales",
+   "enunciado": "Sus direccionales no funcionan en una emergencia. ¿Qué indica el brazo izquierdo extendido horizontalmente?",
+   "opciones": [
+    "Giro a la derecha",
+    "Que va a detenerse",
+    "Que cede el paso",
+    "Giro o cambio de carril a la izquierda"
+   ],
+   "correcta": 3,
+   "explicacion": "El brazo izquierdo extendido horizontalmente indica cruce a la izquierda o cambio de carril.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "67",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-031",
+   "tema": "senales",
+   "enunciado": "¿Qué indica el brazo izquierdo en escuadra con la mano hacia abajo?",
+   "opciones": [
+    "Giro a la izquierda",
+    "Giro a la derecha",
+    "Que puede adelantarlo",
+    "Reducción de velocidad o detención"
+   ],
+   "correcta": 3,
+   "explicacion": "El brazo en escuadra con la mano hacia abajo indica reducir la velocidad o detenerse.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "67",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-032",
+   "tema": "senales",
+   "enunciado": "¿De qué color son las señales transitorias?",
+   "opciones": [
+    "Amarillo",
+    "Naranja",
+    "Azul",
+    "Verde"
+   ],
+   "correcta": 1,
+   "explicacion": "Las señales transitorias son de color naranja y modifican temporalmente el uso normal de la vía.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "110",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-033",
+   "tema": "senales",
+   "enunciado": "¿Para qué sirven las señales preventivas?",
+   "opciones": [
+    "Para advertir de un peligro y su naturaleza",
+    "Para indicar prohibiciones",
+    "Para guiar con direcciones",
+    "Para indicar parqueaderos"
+   ],
+   "correcta": 0,
+   "explicacion": "Las preventivas advierten de la existencia de un peligro y su naturaleza; las reglamentarias indican prohibiciones o restricciones.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "110",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-034",
+   "tema": "senales",
+   "enunciado": "Un agente de tránsito indica que siga, pero el semáforo está en rojo. ¿Qué prevalece?",
+   "opciones": [
+    "El semáforo",
+    "La señal vertical",
+    "La marca en el piso",
+    "La orden del agente"
+   ],
+   "correcta": 3,
+   "explicacion": "El orden de prelación es: agentes de tránsito, señales transitorias, semáforos, señales verticales y señales horizontales.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "111",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-035",
+   "tema": "senales",
+   "enunciado": "¿Qué prevalece entre una señal transitoria y un semáforo?",
+   "opciones": [
+    "El semáforo",
+    "La señal transitoria",
+    "Ninguna",
+    "La que esté más cerca"
+   ],
+   "correcta": 1,
+   "explicacion": "Las señales transitorias tienen prelación sobre los semáforos.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "111",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-036",
+   "tema": "senales",
+   "enunciado": "Un agente de tránsito le da la espalda o el frente. ¿Qué significa?",
+   "opciones": [
+    "Vía libre",
+    "Que reduzca la velocidad",
+    "Circulación cerrada: debe detenerse",
+    "Que gire a la derecha"
+   ],
+   "correcta": 2,
+   "explicacion": "La espalda o el frente del agente indican que la circulación está cerrada y hay que detenerse.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "116",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-037",
+   "tema": "senales",
+   "enunciado": "Un agente le muestra el costado (flanco). ¿Qué significa?",
+   "opciones": [
+    "Que la vía está libre",
+    "Que se detenga",
+    "Que se orille",
+    "Que muestre documentos"
+   ],
+   "correcta": 0,
+   "explicacion": "Los flancos indican que la vía está libre.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "116",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-038",
+   "tema": "senales",
+   "enunciado": "Con el semáforo en rojo, ¿se permite girar a la derecha?",
+   "opciones": [
+    "Nunca",
+    "Sí, respetando la prelación del peatón, salvo señal que lo prohíba",
+    "Sí, sin detenerse",
+    "Solo de noche"
+   ],
+   "correcta": 1,
+   "explicacion": "El giro a la derecha en rojo está permitido respetando al peatón; su prohibición se indica con señalización especial.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "118",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-039",
+   "tema": "senales",
+   "enunciado": "Si no hay línea de pare demarcada, ¿dónde se entiende que debe detenerse ante un semáforo en rojo?",
+   "opciones": [
+    "A dos metros del semáforo",
+    "Junto al semáforo",
+    "A cinco metros del semáforo",
+    "En la mitad del cruce"
+   ],
+   "correcta": 0,
+   "explicacion": "Si la raya no está demarcada, se entiende extendida a dos metros de distancia del semáforo.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "118",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-040",
+   "tema": "senales",
+   "enunciado": "El semáforo cambia a amarillo cuando usted aún no ha entrado en la intersección. ¿Qué debe hacer?",
+   "opciones": [
+    "Acelerar para cruzar",
+    "Pitar y cruzar",
+    "No ingresar a la intersección",
+    "Iniciar la marcha si estaba detenido"
+   ],
+   "correcta": 2,
+   "explicacion": "No se debe ingresar en amarillo, ni iniciar la marcha ni aumentar la velocidad; quien ya está dentro termina el cruce.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "118",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-041",
+   "tema": "senales",
+   "enunciado": "¿A qué equivale una luz roja intermitente?",
+   "opciones": [
+    "A una señal de PARE",
+    "A un ceda el paso",
+    "A vía libre",
+    "A precaución sin detenerse"
+   ],
+   "correcta": 0,
+   "explicacion": "La señal intermitente roja se asimila a una señal de PARE.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "118",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-042",
+   "tema": "velocidad",
+   "enunciado": "¿Cuál es la velocidad máxima en vías urbanas, salvo excepción por estudio técnico?",
+   "opciones": [
+    "40 km/h",
+    "60 km/h",
+    "50 km/h",
+    "80 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "En vías urbanas la velocidad nunca podrá sobrepasar 50 km/h, salvo tramos habilitados por estudio técnico.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "106",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-043",
+   "tema": "velocidad",
+   "enunciado": "¿Cuál es la velocidad máxima en zonas escolares y residenciales?",
+   "opciones": [
+    "20 km/h",
+    "40 km/h",
+    "50 km/h",
+    "30 km/h"
+   ],
+   "correcta": 3,
+   "explicacion": "La velocidad en zonas escolares y residenciales será hasta de 30 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "106",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-044",
+   "tema": "velocidad",
+   "enunciado": "¿Cuál es el límite general en carreteras nacionales y departamentales?",
+   "opciones": [
+    "80 km/h",
+    "90 km/h",
+    "100 km/h",
+    "120 km/h"
+   ],
+   "correcta": 1,
+   "explicacion": "En carreteras nacionales y departamentales la velocidad no podrá sobrepasar 90 km/h, salvo las excepciones de la ley.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "107",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-045",
+   "tema": "velocidad",
+   "enunciado": "¿Qué velocidad máxima puede alcanzarse en vías de doble calzada sin pasos peatonales en su diseño?",
+   "opciones": [
+    "120 km/h",
+    "90 km/h",
+    "100 km/h",
+    "110 km/h"
+   ],
+   "correcta": 0,
+   "explicacion": "En vías de doble calzada que no contengan pasos peatonales, la velocidad máxima será de 120 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "107",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-046",
+   "tema": "velocidad",
+   "enunciado": "¿Cuál es el límite para el servicio público de carga en carretera?",
+   "opciones": [
+    "60 km/h",
+    "80 km/h",
+    "70 km/h",
+    "90 km/h"
+   ],
+   "correcta": 1,
+   "explicacion": "Para el servicio público de carga el límite nunca podrá exceder 80 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "107",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-047",
+   "tema": "velocidad",
+   "enunciado": "¿En cuál de estos casos debe reducir a 30 km/h?",
+   "opciones": [
+    "En una autopista sin tráfico",
+    "En la proximidad de una intersección",
+    "En una recta de carretera",
+    "Al adelantar"
+   ],
+   "correcta": 1,
+   "explicacion": "Se reduce a 30 km/h en zonas residenciales y escolares, con poca visibilidad, cuando lo ordenen las señales y cerca de una intersección.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "74",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-048",
+   "tema": "velocidad",
+   "enunciado": "Circula a 50 km/h. ¿Qué separación mínima debe guardar con el vehículo de adelante?",
+   "opciones": [
+    "10 metros",
+    "25 metros",
+    "20 metros",
+    "30 metros"
+   ],
+   "correcta": 2,
+   "explicacion": "Entre 30 y 60 km/h la separación es de 20 metros.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "108",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-049",
+   "tema": "velocidad",
+   "enunciado": "Circula a 90 km/h. ¿Qué separación mínima indica la ley?",
+   "opciones": [
+    "20 metros",
+    "30 metros",
+    "25 metros",
+    "50 metros"
+   ],
+   "correcta": 1,
+   "explicacion": "Desde 80 km/h la separación es de 30 metros o la que indique la autoridad.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "108",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-050",
+   "tema": "velocidad",
+   "enunciado": "Además de la velocidad, ¿qué debe tener en cuenta para la distancia con el vehículo de adelante?",
+   "opciones": [
+    "Solo el tamaño del otro vehículo",
+    "El color del vehículo",
+    "El estado del suelo, la humedad, la visibilidad y el peso del vehículo",
+    "La hora del día únicamente"
+   ],
+   "correcta": 2,
+   "explicacion": "El conductor atenderá al estado del suelo, humedad, visibilidad, peso del vehículo y demás condiciones que afectan el frenado.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "108",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-051",
+   "tema": "velocidad",
+   "enunciado": "¿Qué velocidad no pueden sobrepasar las patinetas y bicicletas eléctricas o a gasolina, según el artículo 106?",
+   "opciones": [
+    "25 km/h",
+    "30 km/h",
+    "40 km/h",
+    "50 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "El parágrafo 1 del artículo 106 fija 40 km/h para patinetas y bicicletas eléctricas o a gasolina.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "106",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-052",
+   "tema": "estacionamiento",
+   "enunciado": "En vía urbana donde se permite estacionar, ¿a qué distancia mínima de la intersección debe hacerlo?",
+   "opciones": [
+    "5 metros",
+    "2 metros",
+    "10 metros",
+    "15 metros"
+   ],
+   "correcta": 0,
+   "explicacion": "Se estaciona lo más cerca posible al andén y a una distancia mínima de cinco metros de la intersección.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "75",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-053",
+   "tema": "estacionamiento",
+   "enunciado": "¿A qué distancia máxima de la acera se puede estacionar?",
+   "opciones": [
+    "10 centímetros",
+    "50 centímetros",
+    "30 centímetros",
+    "1 metro"
+   ],
+   "correcta": 2,
+   "explicacion": "Está prohibido estacionar a una distancia mayor de 30 centímetros de la acera.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "76",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-054",
+   "tema": "estacionamiento",
+   "enunciado": "¿Dónde está prohibido estacionar?",
+   "opciones": [
+    "En una zona azul señalizada",
+    "En curvas, puentes, túneles y frente a hidrantes",
+    "En un parqueadero público",
+    "En una calle local sin señales de prohibición"
+   ],
+   "correcta": 1,
+   "explicacion": "El artículo 76 prohíbe estacionar, entre otros sitios, en curvas, puentes y túneles, frente a hidrantes y en doble fila.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "76",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-055",
+   "tema": "estacionamiento",
+   "enunciado": "En autopistas y zonas rurales, ¿cómo se puede estacionar?",
+   "opciones": [
+    "En la calzada con luces de parqueo",
+    "Únicamente fuera de la vía, con señales reflectivas de día y luces de noche",
+    "En la berma sin señales",
+    "No se puede estacionar nunca"
+   ],
+   "correcta": 1,
+   "explicacion": "Solo fuera de la vía, con señales reflectivas de peligro de día y luces de estacionamiento y luminosas de noche.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "77",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-056",
+   "tema": "estacionamiento",
+   "enunciado": "Al detener el vehículo en la vía pública, debe:",
+   "opciones": [
+    "Dejar el motor encendido",
+    "Encender las luces altas",
+    "Detenerse donde esté",
+    "Usar la señal luminosa intermitente y orillarse a la derecha"
+   ],
+   "correcta": 3,
+   "explicacion": "El artículo 65 exige usar la señal intermitente, orillarse a la derecha y no hacer maniobras peligrosas.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "65",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-057",
+   "tema": "estacionamiento",
+   "enunciado": "Su vehículo se vara en zona rural. ¿A qué distancia debe colocar las señales de peligro?",
+   "opciones": [
+    "Entre 10 y 20 metros",
+    "A 200 metros solo atrás",
+    "No hace falta señalizar",
+    "Entre 50 y 100 metros adelante y atrás"
+   ],
+   "correcta": 3,
+   "explicacion": "Se estaciona fuera de la zona transitable y se colocan señales de peligro entre 50 y 100 metros adelante y atrás.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "79",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-058",
+   "tema": "estacionamiento",
+   "enunciado": "¿Cómo debe hacerse el tanqueo de combustible?",
+   "opciones": [
+    "Con el motor encendido para ahorrar tiempo",
+    "Con las luces encendidas",
+    "Con el motor apagado",
+    "Con los pasajeros dentro siempre"
+   ],
+   "correcta": 2,
+   "explicacion": "El aprovisionamiento de combustible debe hacerse con el motor apagado.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "85",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-059",
+   "tema": "seguridad",
+   "enunciado": "¿Desde qué edad puede un menor viajar en el asiento delantero?",
+   "opciones": [
+    "Desde los 6 años",
+    "Desde los 12 años",
+    "Desde los 14 años",
+    "Desde los 10 años"
+   ],
+   "correcta": 3,
+   "explicacion": "Los menores de diez años no pueden viajar en el asiento delantero.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "82",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-060",
+   "tema": "seguridad",
+   "enunciado": "¿Quiénes deben usar obligatoriamente el cinturón de seguridad en todas las vías, incluidas las urbanas?",
+   "opciones": [
+    "Solo el conductor",
+    "Solo en carretera",
+    "El conductor y los pasajeros de los asientos delanteros",
+    "Solo los niños"
+   ],
+   "correcta": 2,
+   "explicacion": "Es obligatorio para el conductor y los pasajeros de los asientos delanteros en todas las vías del país.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "82",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-061",
+   "tema": "seguridad",
+   "enunciado": "¿Entre qué horas deben ir encendidas las luces exteriores del vehículo?",
+   "opciones": [
+    "De 20:00 a 5:00",
+    "Solo en carretera",
+    "De 18:00 a 6:00 y cuando la visibilidad sea adversa",
+    "Solo cuando llueve"
+   ],
+   "correcta": 2,
+   "explicacion": "Las luces exteriores van encendidas desde las 18 horas hasta las 6 horas y cuando la visibilidad sea adversa.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "86",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-062",
+   "tema": "seguridad",
+   "enunciado": "¿Qué luz debe usar dentro del perímetro urbano?",
+   "opciones": [
+    "Luz alta",
+    "Luz media",
+    "Solo las de parqueo",
+    "Exploradoras traseras"
+   ],
+   "correcta": 1,
+   "explicacion": "Dentro del perímetro urbano se usa la luz media; la luz alta puede usarse fuera, salvo al cruzarse o seguir a otro vehículo.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "86",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-063",
+   "tema": "seguridad",
+   "enunciado": "Va por carretera con luz alta y se acerca un vehículo de frente. ¿Qué debe hacer?",
+   "opciones": [
+    "Mantener la luz alta",
+    "Apagar las luces",
+    "Cambiar a luz media",
+    "Encender las exploradoras"
+   ],
+   "correcta": 2,
+   "explicacion": "La luz alta no se usa cuando se aproxima un vehículo en sentido contrario ni cuando alcanza a uno que va delante.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "86",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-064",
+   "tema": "seguridad",
+   "enunciado": "¿Cómo deben ir las puertas del vehículo en marcha?",
+   "opciones": [
+    "Pueden ir sin seguro",
+    "Abiertas para ventilar si va despacio",
+    "Da igual",
+    "Siempre debidamente cerradas"
+   ],
+   "correcta": 3,
+   "explicacion": "Los vehículos deben transitar siempre con todas sus puertas debidamente cerradas.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "81",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-065",
+   "tema": "seguridad",
+   "enunciado": "Se baja del vehículo estacionado. ¿Qué debe hacer?",
+   "opciones": [
+    "Dejarlo encendido si es un momento",
+    "Dejarlo en neutro",
+    "Nada en particular",
+    "Tomar las medidas necesarias para que no se mueva"
+   ],
+   "correcta": 3,
+   "explicacion": "El conductor debe tomar las medidas necesarias para evitar que el vehículo se ponga en movimiento.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "80",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-066",
+   "tema": "alcohol",
+   "enunciado": "¿Desde qué nivel de alcohol en sangre se aplican sanciones (grado cero)?",
+   "opciones": [
+    "Desde 0 mg",
+    "Desde 20 mg de etanol/100 ml",
+    "Desde 40 mg de etanol/100 ml",
+    "Desde 100 mg de etanol/100 ml"
+   ],
+   "correcta": 1,
+   "explicacion": "El grado cero de alcoholemia empieza en 20 mg de etanol por 100 ml de sangre.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "152",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr003.html"
+   }
+  },
+  {
+   "id": "co-lote1-067",
+   "tema": "alcohol",
+   "enunciado": "Primera vez en grado cero de alcoholemia (20 a 39 mg). ¿Cuánto tiempo se suspende la licencia?",
+   "opciones": [
+    "3 meses",
+    "1 año",
+    "6 meses",
+    "3 años"
+   ],
+   "correcta": 1,
+   "explicacion": "La primera vez en grado cero se suspende la licencia por un año, con multa de 90 smdlv y 20 horas de acciones comunitarias.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "152",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr003.html"
+   }
+  },
+  {
+   "id": "co-lote1-068",
+   "tema": "alcohol",
+   "enunciado": "Primera vez en primer grado de embriaguez (40 a 99 mg). ¿Cuánto tiempo se suspende la licencia?",
+   "opciones": [
+    "1 año",
+    "3 años",
+    "5 años",
+    "10 años"
+   ],
+   "correcta": 1,
+   "explicacion": "La primera vez en primer grado se suspende la licencia por tres años.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "152",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr003.html"
+   }
+  },
+  {
+   "id": "co-lote1-069",
+   "tema": "alcohol",
+   "enunciado": "¿Qué pasa si se niega a hacer la prueba de alcoholemia o se da a la fuga?",
+   "opciones": [
+    "Cancelación de la licencia, multa de 1.440 smdlv e inmovilización por 20 días hábiles",
+    "Solo una advertencia",
+    "Suspensión de un mes",
+    "Nada si no estaba borracho"
+   ],
+   "correcta": 0,
+   "explicacion": "Negarse a las pruebas o huir supone la cancelación de la licencia, la multa más alta y 20 días hábiles de inmovilización.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "152",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr003.html"
+   }
+  },
+  {
+   "id": "co-lote1-070",
+   "tema": "alcohol",
+   "enunciado": "¿Se puede reducir la multa por pago temprano en las infracciones por alcohol?",
+   "opciones": [
+    "Sí, a la mitad",
+    "No, no hay reducción",
+    "Sí, un 25 %",
+    "Solo la primera vez"
+   ],
+   "correcta": 1,
+   "explicacion": "El parágrafo 5 excluye estas faltas de la reducción de multas del artículo 136.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "152",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr003.html"
+   }
+  },
+  {
+   "id": "co-lote1-071",
+   "tema": "motos",
+   "enunciado": "¿Entre qué horas deben llevar chaleco o chaqueta reflectiva los motociclistas y ciclistas?",
+   "opciones": [
+    "De 20:00 a 5:00",
+    "De 18:00 a 6:00 y con poca visibilidad",
+    "Solo en carretera",
+    "Nunca es obligatorio"
+   ],
+   "correcta": 1,
+   "explicacion": "Deben vestir prendas reflectivas visibles entre las 18:00 y las 6:00 y siempre que la visibilidad sea escasa.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "94",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-072",
+   "tema": "motos",
+   "enunciado": "¿Pueden las motos adelantar entre vehículos que van por sus carriles?",
+   "opciones": [
+    "Sí, si hay espacio",
+    "No, deben usar el carril libre a la izquierda del vehículo",
+    "Sí, en trancones",
+    "Solo por la derecha"
+   ],
+   "correcta": 1,
+   "explicacion": "No deben adelantar por la derecha ni entre vehículos; siempre utilizan el carril libre a la izquierda.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "94",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-073",
+   "tema": "motos",
+   "enunciado": "¿Cuándo debe llevar una moto las luces delanteras y traseras encendidas?",
+   "opciones": [
+    "Solo de noche",
+    "Solo en carretera",
+    "Todo el tiempo que transite por vías públicas",
+    "Solo con lluvia"
+   ],
+   "correcta": 2,
+   "explicacion": "Las motocicletas deben transitar siempre con las luces delanteras y traseras encendidas.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "96",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-074",
+   "tema": "motos",
+   "enunciado": "¿Quién debe llevar casco en una moto?",
+   "opciones": [
+    "Solo el conductor",
+    "El conductor y el acompañante",
+    "Solo en carretera",
+    "Solo los menores"
+   ],
+   "correcta": 1,
+   "explicacion": "El conductor y el acompañante deben portar siempre el casco de seguridad.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "96",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-075",
+   "tema": "motos",
+   "enunciado": "¿Qué luces debe llevar una bicicleta de noche?",
+   "opciones": [
+    "Luz blanca adelante y reflectivo rojo atrás",
+    "Ninguna",
+    "Luz roja adelante",
+    "Solo un timbre"
+   ],
+   "correcta": 0,
+   "explicacion": "De noche deben llevar adelante un dispositivo de luz blanca y atrás uno que refleje luz roja.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "95",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-076",
+   "tema": "motos",
+   "enunciado": "¿Cuál es la edad mínima para conducir una patineta eléctrica u otro vehículo eléctrico liviano por las vías permitidas?",
+   "opciones": [
+    "12 años",
+    "14 años",
+    "16 años",
+    "18 años"
+   ],
+   "correcta": 2,
+   "explicacion": "La edad mínima es 16 años; entre 12 y 16 solo se puede circular por ciclo-infraestructura.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "96-1",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  },
+  {
+   "id": "co-lote1-077",
+   "tema": "motos",
+   "enunciado": "¿Cuál es la velocidad máxima de una patineta eléctrica en ciclo-infraestructura?",
+   "opciones": [
+    "15 km/h",
+    "25 km/h",
+    "40 km/h",
+    "50 km/h"
+   ],
+   "correcta": 1,
+   "explicacion": "Nunca puede superar 25 km/h en ciclo-infraestructura ni 40 km/h en las vías permitidas.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Ley 769 de 2002 (Código Nacional de Tránsito)",
+    "id": "L769",
+    "articulo": "96-1",
+    "url": "http://www.secretariasenado.gov.co/senado/basedoc/ley_0769_2002_pr002.html"
+   }
+  }
+ ]
+}
