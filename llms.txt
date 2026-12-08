@@ -164,6 +164,33 @@ Es un método de estudio que te vuelve a preguntar cada pregunta justo antes de 
 
 77 preguntas repartidas en 9 temas, y 1 test completo con el formato del examen.
 
+## Patente B · Italia
+
+- Portada: https://dvdrdnd.github.io/ceda/it/
+- Preguntas: 54; tests completos: 1; revisado: 8 dicembre 2026
+- App: https://dvdrdnd.github.io/ceda/it/app/
+- Por temas: https://dvdrdnd.github.io/ceda/it/quiz/
+
+### Quante domande ha l'esame di teoria?
+
+Esame di teoria in Italia: 30 domande in 20 minuti; si supera con 27 risposte esatte.
+
+### Da dove vengono le domande di Ceda?
+
+Sono domande originali scritte a partire da il Codice della strada. Ogni risposta cita l'articolo su cui si basa; ultima revisione: 8 dicembre 2026.
+
+### Sono le domande ufficiali di la Motorizzazione?
+
+No. Ceda non ha legami con la Motorizzazione e non copia i suoi quiz: scrive domande nuove con lo stesso formato e programma.
+
+### Che cos'è la ripetizione dilazionata?
+
+È un metodo di studio che ti ripropone ogni domanda poco prima che tu la dimentichi, come Anki. Ceda usa l'algoritmo FSRS: ripassi meno e ricordi di più.
+
+### Quante domande ci sono?
+
+54 domande in 10 argomenti e 1 simulazione/i completa/e nel formato d'esame.
+
 ## Categoria B · Portugal
 
 - Portada: https://dvdrdnd.github.io/ceda/pt/

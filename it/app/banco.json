@@ -1,0 +1,1116 @@
+{
+ "pais": "IT",
+ "nombre_pais": "Italia",
+ "idioma": "it",
+ "examen": {
+  "titulo": "Esame di teoria · Patente B (vero o falso)",
+  "preguntas": 30,
+  "minutos": 20,
+  "opciones": 2,
+  "puntos_minimos": 27,
+  "fallos_max": 3
+ },
+ "actualizado": "2026-12-08",
+ "normas": [
+  {
+   "id": "CdS",
+   "nombre": "Codice della strada (D.Lgs. 30 aprile 1992, n. 285, testo vigente su Normattiva)",
+   "leido": "2026-12-08"
+  }
+ ],
+ "temas": {
+  "velocita": "Velocità e limiti",
+  "posizione": "Posizione sulla carreggiata e distanza",
+  "precedenza": "Precedenza",
+  "sorpasso": "Sorpasso",
+  "manovre": "Cambio di direzione e manovre",
+  "luci": "Luci",
+  "sosta": "Fermata e sosta",
+  "sicurezza": "Cinture, bambini e telefono",
+  "alcol": "Alcol e neopatentati",
+  "comportamento": "Pedoni, emergenze e incidenti"
+ },
+ "preguntas": [
+  {
+   "id": "it-lote1-001",
+   "tema": "velocita",
+   "enunciado": "Il limite massimo di velocità in autostrada è, in generale, 130 km/h.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "L'articolo 142 fissa 130 km/h per le autostrade, salvo limiti diversi segnalati.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "142",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art142"
+   }
+  },
+  {
+   "id": "it-lote1-002",
+   "tema": "velocita",
+   "enunciado": "Sulle strade extraurbane principali il limite massimo è 110 km/h.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "Per le strade extraurbane principali il limite è 110 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "142",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art142"
+   }
+  },
+  {
+   "id": "it-lote1-003",
+   "tema": "velocita",
+   "enunciado": "Sulle strade extraurbane secondarie si può andare fino a 110 km/h.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "Sulle extraurbane secondarie e locali il limite è 90 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "142",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art142"
+   }
+  },
+  {
+   "id": "it-lote1-004",
+   "tema": "velocita",
+   "enunciado": "Nei centri abitati il limite generale è 50 km/h.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Nei centri abitati il limite è 50 km/h, elevabile fino a 70 km/h su strade urbane adatte e segnalate.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "142",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art142"
+   }
+  },
+  {
+   "id": "it-lote1-005",
+   "tema": "velocita",
+   "enunciado": "Nei centri abitati il limite non può mai superare i 50 km/h.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 0,
+   "explicacion": "Su strade urbane con caratteristiche adatte può essere elevato fino a 70 km/h con apposita segnaletica.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "142",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art142"
+   }
+  },
+  {
+   "id": "it-lote1-006",
+   "tema": "velocita",
+   "enunciado": "Nei primi tre anni dalla patente B non si possono superare i 100 km/h in autostrada.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "Per i neopatentati il limite è 100 km/h in autostrada e 90 km/h sulle extraurbane principali.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "117",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art117"
+   }
+  },
+  {
+   "id": "it-lote1-007",
+   "tema": "velocita",
+   "enunciado": "Nei primi tre anni dalla patente B si può guidare in autostrada fino a 130 km/h.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 0,
+   "explicacion": "Il limite per i neopatentati in autostrada è 100 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "117",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art117"
+   }
+  },
+  {
+   "id": "it-lote1-008",
+   "tema": "velocita",
+   "enunciado": "Nei primi tre anni dalla patente B il limite sulle strade extraurbane principali è 90 km/h.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "L'articolo 117 limita i neopatentati a 90 km/h sulle extraurbane principali.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "117",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art117"
+   }
+  },
+  {
+   "id": "it-lote1-009",
+   "tema": "velocita",
+   "enunciado": "Il conducente deve regolare la velocità in modo da potersi fermare entro il proprio campo di visibilità.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "Deve poter arrestare tempestivamente il veicolo entro i limiti del suo campo di visibilità.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "141",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art141"
+   }
+  },
+  {
+   "id": "it-lote1-010",
+   "tema": "velocita",
+   "enunciado": "Circolare a velocità molto ridotta è sempre consentito, anche se intralcia il traffico.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "È vietato circolare a velocità talmente ridotta da costituire intralcio o pericolo.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "141",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art141"
+   }
+  },
+  {
+   "id": "it-lote1-011",
+   "tema": "velocita",
+   "enunciado": "In prossimità delle scuole segnalate il conducente deve moderare la velocità.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "L'articolo 141 impone di regolare la velocità vicino a scuole e luoghi frequentati da bambini.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "141",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art141"
+   }
+  },
+  {
+   "id": "it-lote1-012",
+   "tema": "posizione",
+   "enunciado": "I veicoli devono circolare sulla parte destra della carreggiata anche quando la strada è libera.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Si circola a destra e in prossimità del margine destro anche con strada libera.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "143",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art143"
+   }
+  },
+  {
+   "id": "it-lote1-013",
+   "tema": "posizione",
+   "enunciado": "Su una carreggiata a due corsie per senso di marcia, fuori dai centri abitati, si percorre la corsia più libera a destra.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "La corsia o le corsie di sinistra sono riservate al sorpasso.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "143",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art143"
+   }
+  },
+  {
+   "id": "it-lote1-014",
+   "tema": "posizione",
+   "enunciado": "Fuori dai centri abitati si può viaggiare sempre nella corsia di sinistra anche se quella di destra è libera.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "Si deve percorrere la corsia libera più a destra; la sinistra è per il sorpasso.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "143",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art143"
+   }
+  },
+  {
+   "id": "it-lote1-015",
+   "tema": "posizione",
+   "enunciado": "La distanza di sicurezza deve garantire in ogni caso l'arresto tempestivo.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "L'articolo 149 chiede una distanza che eviti collisioni con il veicolo che precede.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "149",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art149"
+   }
+  },
+  {
+   "id": "it-lote1-016",
+   "tema": "posizione",
+   "enunciado": "Dietro uno spazzaneve in azione basta una distanza di 5 metri.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "La distanza di sicurezza dagli spazzaneve o spargitrici non deve essere inferiore a 20 m.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "149",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art149"
+   }
+  },
+  {
+   "id": "it-lote1-017",
+   "tema": "precedenza",
+   "enunciado": "In mancanza di segnali, si dà la precedenza a chi proviene da destra.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "Salvo diversa segnalazione, la precedenza spetta a chi proviene da destra.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "145",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art145"
+   }
+  },
+  {
+   "id": "it-lote1-018",
+   "tema": "precedenza",
+   "enunciado": "Ai passaggi a livello si deve dare la precedenza ai veicoli su rotaie.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "Negli attraversamenti di linee ferroviarie e tramviarie si dà la precedenza ai veicoli su rotaia.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "145",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art145"
+   }
+  },
+  {
+   "id": "it-lote1-019",
+   "tema": "precedenza",
+   "enunciado": "Uscendo da un passo carrabile si ha la precedenza su chi circola sulla strada.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "Uscendo da luoghi non soggetti a pubblico passaggio bisogna fermarsi e dare la precedenza.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "145",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art145"
+   }
+  },
+  {
+   "id": "it-lote1-020",
+   "tema": "precedenza",
+   "enunciado": "Si può impegnare un incrocio anche se non si potrà sgombrarlo in breve tempo, purché il semaforo sia verde.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 0,
+   "explicacion": "È vietato impegnare l'intersezione se non si può proseguire e sgombrarla in breve tempo.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "145",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art145"
+   }
+  },
+  {
+   "id": "it-lote1-021",
+   "tema": "precedenza",
+   "enunciado": "Bisogna dare la precedenza alle biciclette che circolano sulle corsie ciclabili delimitate da striscia discontinua.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "Il comma 4-ter obbliga i veicoli a motore a dare la precedenza ai velocipedi su queste corsie.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "145",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art145"
+   }
+  },
+  {
+   "id": "it-lote1-022",
+   "tema": "sorpasso",
+   "enunciado": "Prima di sorpassare bisogna accertarsi che nessuno da dietro abbia già iniziato il sorpasso.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "È uno dei controlli obbligatori prima del sorpasso.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "148",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art148"
+   }
+  },
+  {
+   "id": "it-lote1-023",
+   "tema": "sorpasso",
+   "enunciado": "Chi viene sorpassato deve accelerare per ridurre il tempo del sorpasso.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 0,
+   "explicacion": "Chi viene sorpassato deve agevolare la manovra e non accelerare.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "148",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art148"
+   }
+  },
+  {
+   "id": "it-lote1-024",
+   "tema": "sorpasso",
+   "enunciado": "Il sorpasso si effettua, di regola, a sinistra.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "Il conducente si porta sulla sinistra del veicolo da superare.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "148",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art148"
+   }
+  },
+  {
+   "id": "it-lote1-025",
+   "tema": "sorpasso",
+   "enunciado": "Dopo il sorpasso bisogna riportarsi a destra appena possibile, senza creare pericolo.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "L'articolo 148 lo richiede esplicitamente.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "148",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art148"
+   }
+  },
+  {
+   "id": "it-lote1-026",
+   "tema": "manovre",
+   "enunciado": "Prima di cambiare corsia bisogna segnalare con sufficiente anticipo la propria intenzione.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "Le manovre si segnalano con anticipo usando gli indicatori di direzione.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "154",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art154"
+   }
+  },
+  {
+   "id": "it-lote1-027",
+   "tema": "manovre",
+   "enunciado": "Per svoltare a destra ci si deve tenere il più vicino possibile al margine destro della carreggiata.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "Per voltare a destra ci si tiene vicino al margine destro.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "154",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art154"
+   }
+  },
+  {
+   "id": "it-lote1-028",
+   "tema": "manovre",
+   "enunciado": "Durante la retromarcia si ha la precedenza sui veicoli in marcia normale.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "In retromarcia e nell'immissione nel traffico si dà la precedenza ai veicoli in marcia normale.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "154",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art154"
+   }
+  },
+  {
+   "id": "it-lote1-029",
+   "tema": "manovre",
+   "enunciado": "Se le frecce non funzionano, per fermarsi si alza verticalmente il braccio.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "In mancanza degli indicatori, per fermarsi si alza il braccio verticalmente.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "154",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art154"
+   }
+  },
+  {
+   "id": "it-lote1-030",
+   "tema": "luci",
+   "enunciado": "Fuori dai centri abitati, durante la marcia, i veicoli a motore devono avere accese luci di posizione e anabbaglianti (o luci diurne).",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "L'articolo 152 lo impone; in alternativa si possono usare le luci di marcia diurna, se presenti.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "152",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art152"
+   }
+  },
+  {
+   "id": "it-lote1-031",
+   "tema": "luci",
+   "enunciado": "Nelle gallerie le luci vanno accese anche di giorno.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "Anche di giorno nelle gallerie si tengono accese luci di posizione e anabbaglianti.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "153",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art153"
+   }
+  },
+  {
+   "id": "it-lote1-032",
+   "tema": "luci",
+   "enunciado": "Gli abbaglianti possono restare accesi quando si incrocia un altro veicolo.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "Quando si sta per incrociare altri veicoli bisogna passare agli anabbaglianti.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "153",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art153"
+   }
+  },
+  {
+   "id": "it-lote1-033",
+   "tema": "luci",
+   "enunciado": "L'uso intermittente degli abbaglianti per segnalare un sorpasso è consentito anche nei centri abitati.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "Il comma 4 consente questo uso anche all'interno dei centri abitati.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "153",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art153"
+   }
+  },
+  {
+   "id": "it-lote1-034",
+   "tema": "sosta",
+   "enunciado": "Durante la fermata il conducente deve essere presente e pronto a ripartire.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "La fermata è una sospensione brevissima con il conducente presente.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "157",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art157"
+   }
+  },
+  {
+   "id": "it-lote1-035",
+   "tema": "sosta",
+   "enunciado": "Durante la sosta il motore può restare acceso.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 0,
+   "explicacion": "Durante la sosta il veicolo deve avere il motore spento.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "157",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art157"
+   }
+  },
+  {
+   "id": "it-lote1-036",
+   "tema": "sosta",
+   "enunciado": "Se manca il marciapiede, in sosta bisogna lasciare almeno un metro per il passaggio dei pedoni.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "Lo spazio per i pedoni non deve essere inferiore a un metro.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "157",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art157"
+   }
+  },
+  {
+   "id": "it-lote1-037",
+   "tema": "sosta",
+   "enunciado": "Nei centri abitati la sosta è vietata a meno di 5 metri dalle intersezioni, salvo diversa segnalazione.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "L'articolo 158 vieta fermata e sosta a meno di 5 metri dal bordo della carreggiata trasversale.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "158",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art158"
+   }
+  },
+  {
+   "id": "it-lote1-038",
+   "tema": "sosta",
+   "enunciado": "È consentito sostare sui marciapiedi se si lascia passare un pedone.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "La fermata e la sosta sui marciapiedi sono vietate, salvo diversa segnalazione.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "158",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art158"
+   }
+  },
+  {
+   "id": "it-lote1-039",
+   "tema": "sosta",
+   "enunciado": "Se la fermata dell'autobus non è delimitata, la sosta è vietata a meno di 15 metri dal segnale.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "Il divieto vale a meno di 15 metri dal segnale di fermata.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "158",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art158"
+   }
+  },
+  {
+   "id": "it-lote1-040",
+   "tema": "sosta",
+   "enunciado": "Negli spazi riservati alla ricarica dei veicoli elettrici possono sostare tutti i veicoli per un'ora.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "Sono vietate fermata e sosta; anche i veicoli elettrici non possono restare oltre un'ora dopo la ricarica (salvo dalle 23 alle 7).",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "158",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art158"
+   }
+  },
+  {
+   "id": "it-lote1-041",
+   "tema": "sicurezza",
+   "enunciado": "I bambini di statura inferiore a 1,50 m devono usare un sistema di ritenuta omologato.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "L'articolo 172 lo impone per i bambini sotto 1,50 m.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "172",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art172"
+   }
+  },
+  {
+   "id": "it-lote1-042",
+   "tema": "sicurezza",
+   "enunciado": "Chi trasporta un bambino sotto i quattro anni nel seggiolino deve usare un dispositivo antiabbandono.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "Il comma 1-bis impone il dispositivo di allarme contro l'abbandono.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "172",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art172"
+   }
+  },
+  {
+   "id": "it-lote1-043",
+   "tema": "sicurezza",
+   "enunciado": "Si può montare un seggiolino rivolto all'indietro davanti a un airbag frontale attivo.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "È vietato, a meno che l'airbag sia disattivato.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "172",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art172"
+   }
+  },
+  {
+   "id": "it-lote1-044",
+   "tema": "sicurezza",
+   "enunciado": "Durante la guida è consentito usare il telefono con vivavoce o auricolare che non richiedano l'uso delle mani.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "Sono consentiti vivavoce o auricolare, se il conducente ha adeguate capacità uditive.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "173",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art173"
+   }
+  },
+  {
+   "id": "it-lote1-045",
+   "tema": "sicurezza",
+   "enunciado": "Usare lo smartphone in mano durante la marcia comporta anche la sospensione della patente.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "Oltre alla multa da 250 a 1.000 euro è prevista la sospensione da quindici giorni a due mesi.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "173",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art173"
+   }
+  },
+  {
+   "id": "it-lote1-046",
+   "tema": "alcol",
+   "enunciado": "Per un conducente esperto il limite del tasso alcolemico è 0,5 g/l.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "La guida in stato di ebbrezza scatta oltre 0,5 g/l per i conducenti non soggetti a tasso zero.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "186",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art186"
+   }
+  },
+  {
+   "id": "it-lote1-047",
+   "tema": "alcol",
+   "enunciado": "Con un tasso tra 0,5 e 0,8 g/l si rischia solo una multa, senza sospensione della patente.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 0,
+   "explicacion": "È prevista anche la sospensione della patente da tre a sei mesi.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "186",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art186"
+   }
+  },
+  {
+   "id": "it-lote1-048",
+   "tema": "alcol",
+   "enunciado": "Nei primi tre anni dalla patente B il tasso alcolemico deve essere zero.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "Per neopatentati e conducenti sotto i 21 anni vale il tasso zero.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "186-bis",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art186bis"
+   }
+  },
+  {
+   "id": "it-lote1-049",
+   "tema": "alcol",
+   "enunciado": "Un conducente di 20 anni con patente da cinque anni può guidare con 0,4 g/l.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 0,
+   "explicacion": "Sotto i 21 anni vale il divieto di guidare dopo aver bevuto, anche con tasso basso.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "186-bis",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art186bis"
+   }
+  },
+  {
+   "id": "it-lote1-050",
+   "tema": "comportamento",
+   "enunciado": "In assenza di semafori o agenti, bisogna fermarsi per i pedoni che attraversano sulle strisce o stanno per farlo.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "Il comma 1 obbliga a dare la precedenza ai pedoni sugli attraversamenti o nelle immediate vicinanze.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "191",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art191"
+   }
+  },
+  {
+   "id": "it-lote1-051",
+   "tema": "comportamento",
+   "enunciado": "Sulle strade senza strisce pedonali si può ignorare il pedone che ha già iniziato ad attraversare.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 0,
+   "explicacion": "Bisogna consentirgli di raggiungere il lato opposto in sicurezza.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "191",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art191"
+   }
+  },
+  {
+   "id": "it-lote1-052",
+   "tema": "comportamento",
+   "enunciado": "In caso di incidente legato al proprio comportamento c'è l'obbligo di fermarsi e prestare assistenza ai feriti.",
+   "opciones": [
+    "Falso",
+    "Vero"
+   ],
+   "correcta": 1,
+   "explicacion": "L'articolo 189 impone di fermarsi e prestare assistenza.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "189",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art189"
+   }
+  },
+  {
+   "id": "it-lote1-053",
+   "tema": "comportamento",
+   "enunciado": "Non fermarsi dopo un incidente con feriti è solo una violazione amministrativa.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 1,
+   "explicacion": "È un reato punito con la reclusione da sei mesi a tre anni e la sospensione della patente.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "189",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art189"
+   }
+  },
+  {
+   "id": "it-lote1-054",
+   "tema": "comportamento",
+   "enunciado": "Gli utenti della strada devono comportarsi in modo da non costituire pericolo o intralcio.",
+   "opciones": [
+    "Vero",
+    "Falso"
+   ],
+   "correcta": 0,
+   "explicacion": "È il principio informatore dell'articolo 140.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Codice della strada",
+    "id": "CdS",
+    "articulo": "140",
+    "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:1992-04-30;285~art140"
+   }
+  }
+ ],
+ "cita": "Articolo"
+}
