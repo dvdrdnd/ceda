@@ -1,0 +1,1086 @@
+{
+ "pais": "CA-ON",
+ "nombre_pais": "Ontario (Canada)",
+ "idioma": "en",
+ "examen": {
+  "titulo": "G1 knowledge test · multiple choice",
+  "preguntas": 40,
+  "minutos": 45,
+  "opciones": 3,
+  "puntos_minimos": 32,
+  "fallos_max": 8
+ },
+ "actualizado": "2026-12-08",
+ "normas": [
+  {
+   "id": "HTA",
+   "nombre": "Highway Traffic Act, R.S.O. 1990, c. H.8 (e-Laws, current to 27 Nov 2026)",
+   "leido": "2026-12-08"
+  }
+ ],
+ "temas": {
+  "speed": "Speed and careless driving",
+  "rightofway": "Right of way and stop signs",
+  "pedestrians": "Pedestrians, crossovers and school crossings",
+  "turns": "Turns, signals and U-turns",
+  "lights": "Traffic lights",
+  "lanes": "Lanes and one-way streets",
+  "passing": "Passing and cyclists",
+  "rail": "Railway crossings, streetcars and school buses",
+  "safety": "Seat belts and phones",
+  "collisions": "Collisions"
+ },
+ "preguntas": [
+  {
+   "id": "ca-on-lote1-001",
+   "tema": "speed",
+   "enunciado": "Unless otherwise posted, what is the maximum speed within a city, town or built-up area?",
+   "opciones": [
+    "40 km/h",
+    "50 km/h",
+    "60 km/h"
+   ],
+   "correcta": 1,
+   "explicacion": "The default limit on a highway within a local municipality or built-up area is 50 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "128",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-002",
+   "tema": "speed",
+   "enunciado": "Unless otherwise posted, what is the maximum speed on a highway outside a built-up area?",
+   "opciones": [
+    "70 km/h",
+    "100 km/h",
+    "80 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "Outside a local municipality or built-up area the default limit is 80 km/h; higher limits apply only where posted.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "128",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-003",
+   "tema": "speed",
+   "enunciado": "What is the highest limit a municipal by-law may set on roads under its jurisdiction?",
+   "opciones": [
+    "100 km/h",
+    "80 km/h",
+    "110 km/h"
+   ],
+   "correcta": 0,
+   "explicacion": "A council may set a different limit by by-law, but not greater than 100 km/h.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "128",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-004",
+   "tema": "speed",
+   "enunciado": "What is careless driving?",
+   "opciones": [
+    "Driving 10 km/h over the limit",
+    "Driving without a licence",
+    "Driving without due care and attention or without reasonable consideration for others"
+   ],
+   "correcta": 2,
+   "explicacion": "Careless driving is driving without due care and attention or reasonable consideration for other road users.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "130",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-005",
+   "tema": "speed",
+   "enunciado": "A conviction for careless driving can bring a fine and a licence suspension of up to:",
+   "opciones": [
+    "30 days",
+    "Ten years",
+    "Two years"
+   ],
+   "correcta": 2,
+   "explicacion": "Careless driving carries a fine, possible jail and a licence suspension of up to two years; causing bodily harm or death raises this to five years.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "130",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-006",
+   "tema": "rightofway",
+   "enunciado": "At an intersection with no signs or signals, two vehicles arrive at about the same time. Who yields?",
+   "opciones": [
+    "The driver on the right",
+    "The larger vehicle",
+    "The driver on the left"
+   ],
+   "correcta": 2,
+   "explicacion": "When two vehicles enter at approximately the same time, the driver on the left yields to the vehicle on the right.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "135",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-007",
+   "tema": "rightofway",
+   "enunciado": "You approach an uncontrolled intersection and another vehicle is already in it. What must you do?",
+   "opciones": [
+    "Continue, as you are on the right",
+    "Sound your horn",
+    "Yield to the vehicle in the intersection"
+   ],
+   "correcta": 2,
+   "explicacion": "Yield to any vehicle already in the intersection that entered from an intersecting road.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "135",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-008",
+   "tema": "rightofway",
+   "enunciado": "At a stop sign with no stop line, where must you stop?",
+   "opciones": [
+    "Only where you can see traffic",
+    "Immediately before the nearest crosswalk, or before the intersection if there is none",
+    "In the middle of the intersection"
+   ],
+   "correcta": 1,
+   "explicacion": "Stop at the stop line; if none, before the nearest crosswalk; if none, before entering the intersection.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "136",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-009",
+   "tema": "rightofway",
+   "enunciado": "What must you do at a yield sign?",
+   "opciones": [
+    "Always stop",
+    "Speed up to merge",
+    "Slow down, stop if necessary, and yield to traffic that is an immediate hazard"
+   ],
+   "correcta": 2,
+   "explicacion": "Slow to a reasonable speed, stop if necessary, and yield to traffic close enough to be an immediate hazard.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "138",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-010",
+   "tema": "rightofway",
+   "enunciado": "You are leaving a private driveway onto a road. Who has the right of way?",
+   "opciones": [
+    "You do",
+    "Whoever is on the right",
+    "Traffic approaching on the road"
+   ],
+   "correcta": 2,
+   "explicacion": "Drivers entering from a private road or driveway yield to all traffic close enough to be an immediate hazard.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "139",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-011",
+   "tema": "pedestrians",
+   "enunciado": "A pedestrian is crossing within a pedestrian crossover. When may you proceed?",
+   "opciones": [
+    "When the pedestrian has passed your lane",
+    "Immediately if you have a green light",
+    "Only when the pedestrian is no longer on the roadway"
+   ],
+   "correcta": 2,
+   "explicacion": "You must stop before the crossover and not proceed until the pedestrian is no longer on the roadway.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "140",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-012",
+   "tema": "pedestrians",
+   "enunciado": "Within 30 metres of a pedestrian crossover, may you pass a vehicle that is approaching it?",
+   "opciones": [
+    "No",
+    "Yes, if no one is crossing",
+    "Only on the right"
+   ],
+   "correcta": 0,
+   "explicacion": "Within 30 metres of a crossover you may not let your front end pass beyond the front of another approaching vehicle.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "140",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-013",
+   "tema": "pedestrians",
+   "enunciado": "What is the fine for a first offence of not stopping for a pedestrian at a crossover?",
+   "opciones": [
+    "$85 to $200",
+    "$300 to $1,000",
+    "$2,000 to $5,000"
+   ],
+   "correcta": 1,
+   "explicacion": "Offences at crossovers and school crossings carry $300 to $1,000 for a first offence.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "44.1",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-014",
+   "tema": "pedestrians",
+   "enunciado": "A school crossing guard displays a stop sign. When may you go?",
+   "opciones": [
+    "When the children pass your side",
+    "When all persons, including the guard, have cleared the roadway",
+    "After waiting five seconds"
+   ],
+   "correcta": 1,
+   "explicacion": "Remain stopped until all persons, including the crossing guard, have left the roadway.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "176",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-015",
+   "tema": "turns",
+   "enunciado": "How should you make a right turn on a road with marked lanes?",
+   "opciones": [
+    "From the left lane",
+    "From any lane",
+    "From the right-hand lane, into the right-hand lane of the new road"
+   ],
+   "correcta": 2,
+   "explicacion": "Approach in the right-hand lane and turn into the right-hand lane of the intersecting road.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "141",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-016",
+   "tema": "turns",
+   "enunciado": "When may you turn left across the path of an oncoming vehicle?",
+   "opciones": [
+    "Whenever your light is green",
+    "Only after giving the oncoming driver a reasonable opportunity to avoid a collision",
+    "Never"
+   ],
+   "correcta": 1,
+   "explicacion": "Do not turn left across oncoming traffic unless the approaching driver has a reasonable opportunity to avoid a collision.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "141",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-017",
+   "tema": "turns",
+   "enunciado": "Before changing lanes, you must:",
+   "opciones": [
+    "Check it is safe and signal if other drivers may be affected",
+    "Only sound your horn",
+    "Slow down sharply"
+   ],
+   "correcta": 0,
+   "explicacion": "First make sure the movement is safe and give a signal plainly visible to anyone who may be affected.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "142",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-018",
+   "tema": "turns",
+   "enunciado": "How do you signal a left turn by hand?",
+   "opciones": [
+    "Arm bent upward",
+    "Arm bent downward",
+    "Arm extended horizontally out the left side"
+   ],
+   "correcta": 2,
+   "explicacion": "For a left turn, extend the hand and arm horizontally beyond the left side of the vehicle.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "142",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-019",
+   "tema": "turns",
+   "enunciado": "How do you signal a right turn by hand (driver of a car)?",
+   "opciones": [
+    "Arm extended horizontally to the left",
+    "Arm extended upward out the left side",
+    "Arm pointing down"
+   ],
+   "correcta": 1,
+   "explicacion": "For a right turn, extend the hand and arm upward beyond the left side of the vehicle.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "142",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-020",
+   "tema": "turns",
+   "enunciado": "Where is a U-turn not allowed?",
+   "opciones": [
+    "On any one-way street",
+    "On a railway crossing or within 30 metres of one",
+    "At any traffic light"
+   ],
+   "correcta": 1,
+   "explicacion": "No U-turn on or within 30 m of a railway crossing, on curves or hills with less than 150 m visibility, or within 150 m of a bridge, viaduct or tunnel with an obstructed view.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "143",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-021",
+   "tema": "turns",
+   "enunciado": "On a curve, you may not make a U-turn if you cannot see approaching traffic within:",
+   "opciones": [
+    "150 metres",
+    "50 metres",
+    "500 metres"
+   ],
+   "correcta": 0,
+   "explicacion": "A U-turn is prohibited on a curve where approaching traffic cannot be seen within 150 metres.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "143",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-022",
+   "tema": "lights",
+   "enunciado": "A traffic signal shows a red light. Where do you stop if there is no stop line?",
+   "opciones": [
+    "Immediately before the nearest crosswalk, or before the intersection if none",
+    "Right under the signal",
+    "Halfway into the intersection"
+   ],
+   "correcta": 0,
+   "explicacion": "Stop at the sign or marking; if none, before the nearest crosswalk; if none, before the intersection.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "144",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-023",
+   "tema": "lights",
+   "enunciado": "Facing a circular red light, when may you proceed straight through?",
+   "opciones": [
+    "After stopping for three seconds",
+    "When a green indication is shown",
+    "When no one is coming"
+   ],
+   "correcta": 1,
+   "explicacion": "You must stop and not proceed until a green indication is shown.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "144",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-024",
+   "tema": "lights",
+   "enunciado": "At a portable lane control signal showing amber, what should you do?",
+   "opciones": [
+    "Stop if you can do so safely",
+    "Speed up",
+    "Always continue"
+   ],
+   "correcta": 0,
+   "explicacion": "Stop if you can do so safely; otherwise proceed with caution.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "146",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-025",
+   "tema": "lights",
+   "enunciado": "At a portable lane control signal with no stop line, how far before the signal must you stop?",
+   "opciones": [
+    "At least 2 metres",
+    "At least 15 metres",
+    "At least 5 metres"
+   ],
+   "correcta": 2,
+   "explicacion": "Stop at the marked line or, if none, not less than 5 metres before the nearest portable signal.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "146",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-026",
+   "tema": "lanes",
+   "enunciado": "You are driving slower than the normal speed of traffic. Which lane should you use?",
+   "opciones": [
+    "The left lane",
+    "The centre lane",
+    "The right-hand lane, or as close as practicable to the right curb"
+   ],
+   "correcta": 2,
+   "explicacion": "Slower vehicles must use the right-hand lane or keep as close as practicable to the right edge.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "147",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-027",
+   "tema": "lanes",
+   "enunciado": "When meeting an oncoming vehicle, you must:",
+   "opciones": [
+    "Move to the right and leave it half the roadway",
+    "Flash your lights",
+    "Stop"
+   ],
+   "correcta": 0,
+   "explicacion": "Turn out to the right from the centre, allowing the other vehicle one-half of the roadway.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "148",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-028",
+   "tema": "lanes",
+   "enunciado": "On a road designated one-way, how may vehicles travel?",
+   "opciones": [
+    "Only in the designated direction",
+    "In either direction if no one is coming",
+    "Only cyclists may go the other way, anywhere"
+   ],
+   "correcta": 0,
+   "explicacion": "Vehicles must be driven only in the designated direction; a signed and marked contraflow bicycle lane is the exception.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "153",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-029",
+   "tema": "lanes",
+   "enunciado": "When may you move from one marked lane to another?",
+   "opciones": [
+    "Whenever you signal",
+    "Only after making sure it can be done safely",
+    "Only at intersections"
+   ],
+   "correcta": 1,
+   "explicacion": "Do not move from one lane to another, or to or from the shoulder, unless you first make sure it is safe.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "154",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-030",
+   "tema": "lanes",
+   "enunciado": "On a three-lane road with two-way traffic, when may you use the centre lane?",
+   "opciones": [
+    "For normal driving",
+    "To pass when clear, to prepare a left turn, or when signed for your direction",
+    "Never"
+   ],
+   "correcta": 1,
+   "explicacion": "The centre lane is only for overtaking when clear, preparing a left turn, or when designated for your direction.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "154",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-031",
+   "tema": "passing",
+   "enunciado": "Someone is passing you. What must you do?",
+   "opciones": [
+    "Move to the right and let them pass",
+    "Speed up",
+    "Move to the left"
+   ],
+   "correcta": 0,
+   "explicacion": "When being overtaken by a faster vehicle, turn out to the right and allow it to pass.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "148",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-032",
+   "tema": "passing",
+   "enunciado": "What is the minimum distance when passing a cyclist, as nearly as practicable?",
+   "opciones": [
+    "0.5 metre",
+    "1 metre",
+    "2 metres"
+   ],
+   "correcta": 1,
+   "explicacion": "Leave at least one metre between the right side of your vehicle and the left side of the bicycle until you are safely past.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "148",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-033",
+   "tema": "passing",
+   "enunciado": "Within how many metres of a level railway crossing may you not drive left of the centre line?",
+   "opciones": [
+    "15 metres",
+    "100 metres",
+    "30 metres"
+   ],
+   "correcta": 2,
+   "explicacion": "Do not drive left of centre within 30 metres of a level railway crossing.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "149",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-034",
+   "tema": "passing",
+   "enunciado": "You approach the crest of a hill on a two-lane road. May you drive left of centre to pass?",
+   "opciones": [
+    "Yes, if you are quick",
+    "Yes, if you sound your horn",
+    "No, not where your view is obstructed"
+   ],
+   "correcta": 2,
+   "explicacion": "Driving left of centre is prohibited approaching a crest or on a curve, and within 30 m of a bridge, viaduct or tunnel with an obstructed view.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "149",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-035",
+   "tema": "passing",
+   "enunciado": "When may you pass on the right?",
+   "opciones": [
+    "Whenever the shoulder is free",
+    "When the vehicle ahead is turning left, or on roads with two or more lanes in your direction, or on one-way roads, if safe",
+    "Never"
+   ],
+   "correcta": 1,
+   "explicacion": "Passing on the right is allowed only in these cases and only if it can be done safely.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "150",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-036",
+   "tema": "passing",
+   "enunciado": "May you pass another vehicle by driving on the unpaved shoulder?",
+   "opciones": [
+    "Yes, if it is wide enough",
+    "Only in the country",
+    "No"
+   ],
+   "correcta": 2,
+   "explicacion": "No driver may overtake by driving off the roadway, with narrow exceptions such as a paved shoulder beside a left-turning vehicle.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "150",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-037",
+   "tema": "rail",
+   "enunciado": "A railway crossing signal warns of a train. How far from the nearest rail must you stop?",
+   "opciones": [
+    "At least 2 metres",
+    "At least 15 metres",
+    "At least 5 metres"
+   ],
+   "correcta": 2,
+   "explicacion": "Stop not less than 5 metres from the nearest rail and do not proceed until it is safe.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "163",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-038",
+   "tema": "rail",
+   "enunciado": "The gate at a railway crossing is lowering. What must you do?",
+   "opciones": [
+    "Drive under it quickly",
+    "Never go through, around or under a closed or moving gate",
+    "Go around it if no train is visible"
+   ],
+   "correcta": 1,
+   "explicacion": "No one may drive through, around or under a crossing gate while it is closed or being opened or closed.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "164",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-039",
+   "tema": "rail",
+   "enunciado": "Before opening your car door on a road, you must:",
+   "opciones": [
+    "Make sure it will not endanger other people or vehicles",
+    "Sound your horn",
+    "Turn on your hazard lights"
+   ],
+   "correcta": 0,
+   "explicacion": "Do not open a door without first ensuring it will not interfere with or endanger anyone, such as a cyclist.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "165",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-040",
+   "tema": "rail",
+   "enunciado": "A streetcar is stopped to let passengers on or off and there is no safety zone. What must you do?",
+   "opciones": [
+    "Pass on the left",
+    "Stop at least 2 metres behind the nearest door until passengers are safe",
+    "Pass slowly on the right"
+   ],
+   "correcta": 1,
+   "explicacion": "Do not pass or come closer than 2 metres behind the rear doors until passengers are on board or safely at the side.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "166",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-041",
+   "tema": "rail",
+   "enunciado": "May you pass a streetcar on its left side?",
+   "opciones": [
+    "No, not on a road where it runs in or near the centre",
+    "Yes, if it is moving",
+    "Yes, if you signal"
+   ],
+   "correcta": 0,
+   "explicacion": "You may not pass on the left of a streetcar operating in or near the centre of the road, moving or stopped.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "166",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-042",
+   "tema": "rail",
+   "enunciado": "You come up behind a stopped school bus with red lights flashing. How far back must you stop?",
+   "opciones": [
+    "At least 20 metres",
+    "At least 5 metres",
+    "At least 50 metres"
+   ],
+   "correcta": 0,
+   "explicacion": "From behind, stop at least 20 metres before reaching the bus and wait until it moves or the lights stop flashing.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "175",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-043",
+   "tema": "rail",
+   "enunciado": "On a road with no median, an oncoming school bus stops with red lights flashing. What must you do?",
+   "opciones": [
+    "Continue, as it is on the other side",
+    "Stop until the bus moves or the lights stop flashing",
+    "Slow to 20 km/h"
+   ],
+   "correcta": 1,
+   "explicacion": "Drivers meeting the bus from the front must also stop, unless the road has a median strip.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "175",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-044",
+   "tema": "safety",
+   "enunciado": "Who must ensure that a passenger under 16 wears a seat belt or is in a child seat?",
+   "opciones": [
+    "The passenger's parents only",
+    "The passenger",
+    "The driver"
+   ],
+   "correcta": 2,
+   "explicacion": "The driver must not drive with a passenger under 16 who is not properly belted or secured in the required child seat.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "106",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-045",
+   "tema": "safety",
+   "enunciado": "From what age is a passenger personally responsible for wearing a seat belt?",
+   "opciones": [
+    "16",
+    "12",
+    "18"
+   ],
+   "correcta": 0,
+   "explicacion": "Passengers aged 16 and over must occupy a belted seat and wear the complete seat belt.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "106",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-046",
+   "tema": "safety",
+   "enunciado": "Can you hold your phone to make a call while driving?",
+   "opciones": [
+    "No; only hands-free use is allowed",
+    "Yes, at red lights",
+    "Yes, on the highway"
+   ],
+   "correcta": 0,
+   "explicacion": "No one may drive while holding or using a hand-held wireless device; hands-free mode is allowed.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "78.1",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-047",
+   "tema": "safety",
+   "enunciado": "When may a driver use a hand-held phone?",
+   "opciones": [
+    "To send a quick text",
+    "To call 911 in an emergency",
+    "At any stop sign"
+   ],
+   "correcta": 1,
+   "explicacion": "Calling ambulance, police or fire emergency services is allowed; so is use while safely and lawfully parked off the travelled road.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "78.1",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-048",
+   "tema": "collisions",
+   "enunciado": "You are involved in a collision on a highway. What must you do?",
+   "opciones": [
+    "Leave if the damage is small",
+    "Only call your insurer",
+    "Remain at or return to the scene, help, and give your details on request"
+   ],
+   "correcta": 2,
+   "explicacion": "Stay or return to the scene, render all possible assistance and give name, address, licence and insurance details on request.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "200",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-049",
+   "tema": "collisions",
+   "enunciado": "When must you report a collision immediately to the nearest police officer?",
+   "opciones": [
+    "Only if you were at fault",
+    "If anyone is injured or property damage exceeds the prescribed amount",
+    "Never; the insurer does it"
+   ],
+   "correcta": 1,
+   "explicacion": "Report it immediately when there are injuries or damage above the prescribed amount, or if a car door hit a cyclist.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "199",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  },
+  {
+   "id": "ca-on-lote1-050",
+   "tema": "collisions",
+   "enunciado": "A cyclist hits your opened car door while you are parked. Must you report it?",
+   "opciones": [
+    "Yes, it must be reported to police",
+    "No, you were parked",
+    "Only if the bike is damaged"
+   ],
+   "correcta": 0,
+   "explicacion": "A collision involving an open or opening door and a cyclist must be reported, even if the car was parked.",
+   "permisos": [
+    "B"
+   ],
+   "fuente": {
+    "norma": "Highway Traffic Act (Ontario)",
+    "id": "HTA",
+    "articulo": "199",
+    "url": "https://www.ontario.ca/laws/statute/90h08"
+   }
+  }
+ ],
+ "cita": "Section"
+}
