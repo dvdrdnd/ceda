@@ -1,6 +1,6 @@
 // Ceda Premium: suscripción vendida en Gumroad (comerciante registrado, gestiona IVA y cobro).
 // La licencia se comprueba con la API pública de Gumroad desde el navegador. Sin PRODUCTO, todo es gratis.
-const PRODUCTO = '';   // product_id de Gumroad (se rellena al crear el producto)
+const PRODUCTO = 'OKWZYzx_hyhLG6kNh6nSNA==';   // product_id de Gumroad (se rellena al crear el producto)
 const URL_COMPRA = 'https://7629286407497.gumroad.com/l/ceda-premium';
 const GRATIS = {nuevas: 10, simulacros: 1}, PREMIUM = {nuevas: 30};
 const Premium = (() => {
