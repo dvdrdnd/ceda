@@ -2,7 +2,7 @@ const PAIS = window.CEDA_PAIS || 'es';
 const CLAVE = `ceda-${PAIS}-B-v1`;
 const VACIO = '{"tarjetas":{},"examen":null,"nuevasHoy":{"dia":"","n":0},"historial":[]}';
 let estado; try { estado = JSON.parse(localStorage.getItem(CLAVE) || VACIO); } catch (e) { estado = JSON.parse(VACIO); }
-const guardar = () => { try { localStorage.setItem(CLAVE, JSON.stringify(estado)); } catch (e) {} };
+const guardar = () => { try { localStorage.setItem(CLAVE, JSON.stringify(estado)); } catch (e) {} if (window.Cuentas) Cuentas.guardado(); };
 const $ = s => document.querySelector(s);
 const vista = $('#vista');
 let banco, sesion = null;
@@ -79,10 +79,11 @@ function inicio() {
     <input type="date" id="fecha" value="${estado.examen||''}" min="${hoy()}">
     <p class="nota">${T.fecha_n}</p>
   </section>
-  <section class="bloque"><h2>${T.temario}</h2>${tablaTemas}</section>${Premium.bloque()}${bloqueInstalar()}`;
+  <section class="bloque"><h2>${T.temario}</h2>${tablaTemas}</section>${Premium.bloque()}${window.Cuentas ? Cuentas.html() : ''}${bloqueInstalar()}`;
   if (hayHoy) enlazarOpciones();
   const bs = $('#simulacro'); if (bs) bs.onclick = empezarSimulacro;
   Premium.enlazar();
+  if (window.Cuentas) Cuentas.enlazar();
   const bi = $('#instalar'); if (bi) bi.onclick = async () => { if (!avisoInstalar) return; avisoInstalar.prompt(); await avisoInstalar.userChoice; avisoInstalar = null; $('#inst').hidden = true; };
   $('#fecha').onchange = e => { estado.examen = e.target.value || null; guardar(); inicio(); };
 }
@@ -194,5 +195,9 @@ fetch('banco.json').then(r=>r.json()).then(b => {
   b.temas = Object.fromEntries(Object.entries(b.temas).filter(([k]) => b.preguntas.some(p => p.tema === k)));
   banco = b;
   $('#actualizado').textContent = T.revisadas(new Date(b.actualizado+'T12:00').toLocaleDateString(T.locale,{day:'numeric',month:'long',year:'numeric'}));
+  if (window.Cuentas) Cuentas.configurar({
+    app: 'ceda', claves: [CLAVE, 'ceda-premium-v1'], fusionar: {[CLAVE]: Cuentas.fusionarRepaso},
+    alCambiar: () => { try { estado = JSON.parse(localStorage.getItem(CLAVE) || VACIO); } catch (e) {} inicio(); },
+  });
   Premium.comprobar().finally(inicio);
 });

@@ -22,7 +22,9 @@ const Premium = (() => {
     contarSimulacro() { if (estado.simHoy?.dia !== hoy()) estado.simHoy = {dia: hoy(), n: 0}; estado.simHoy.n++; guardar(); },
     // Revisa la licencia guardada como mucho una vez al día; sin conexión se mantiene 14 días.
     async comprobar() {
-      if (!PRODUCTO || !p.clave || Date.now() - (p.comprobada || 0) < 86400000) return;
+      if (!PRODUCTO || Date.now() - (p.comprobada || 0) < 86400000) return;
+      // Con cuenta iniciada, el servicio de cuentas comprueba en Gumroad el correo verificado.
+      if (!p.clave) { try { if (window.Cuentas && await Cuentas.premium(PRODUCTO)) { p.valida = true; p.comprobada = Date.now(); guardarP(); } } catch (e) {} return; }
       try { p.valida = await verificar(p.clave, false); p.comprobada = Date.now(); guardarP(); } catch (e) {}
     },
     bloque() {
