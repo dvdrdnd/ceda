@@ -79,7 +79,8 @@ function inicio() {
     <input type="date" id="fecha" value="${estado.examen||''}" min="${hoy()}">
     <p class="nota">${T.fecha_n}</p>
   </section>
-  <section class="bloque"><h2>${T.temario}</h2>${tablaTemas}</section>${Premium.bloque()}${window.Cuentas ? Cuentas.html() : ''}${bloqueInstalar()}`;
+  <section class="bloque"><h2>${T.temario}</h2>${tablaTemas}</section>${Premium.bloque()}${window.Cuentas ? Cuentas.html() : ''}${bloqueInstalar()}
+  ${['es','cl','co','ar'].includes(PAIS) ? '<p class="nota bloque">¿Das clase en una autoescuela? Con <a href="https://ceda-clase.pages.dev/">Ceda en clase</a> proyectas un test y tus alumnos contestan desde el móvil.</p>' : ''}`;
   if (hayHoy) enlazarOpciones();
   const bs = $('#simulacro'); if (bs) bs.onclick = empezarSimulacro;
   Premium.enlazar();
