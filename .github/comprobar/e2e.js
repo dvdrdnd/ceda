@@ -105,6 +105,14 @@ async function pagina(navegador, { externos = false } = {}) {
       await p.click('#finalizar');
       await p.waitForSelector('.ex-expl');
       (await p.locator('.ex-cab .txt-ok, .ex-cab .txt-mal').count()) ? bien('corrige el simulacro y da el resultado') : mal('no muestra el resultado del simulacro');
+      // Vuelve a la portada: semáforo «¿Estoy listo?» y plan diario con fecha de examen.
+      await p.click('#salir');
+      await p.waitForSelector('.listo');
+      (await p.locator('.listo .criterios li').count()) === 3 ? bien('muestra el semáforo «¿Estoy listo?» con 3 condiciones') : mal('el semáforo no tiene sus 3 condiciones');
+      const f = new Date(Date.now() + 20 * 86400000).toISOString().slice(0, 10);
+      await p.fill('#fecha', f); await p.dispatchEvent('#fecha', 'change');
+      await p.waitForFunction(() => /\d+ días|\d+ days/.test(document.querySelector('.listo').textContent));
+      bien('con fecha de examen da un plan diario');
       if (p.errores.length) mal('errores de JavaScript en el simulacro: ' + p.errores.join(' | '));
       await p.close();
     }
