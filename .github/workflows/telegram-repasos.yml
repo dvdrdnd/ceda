@@ -1,0 +1,13 @@
+# Aviso diario del profesor de Ceda en Telegram: a cada alumno con repasos pendientes le recuerda que repase.
+# El servidor (Ceda en clase, dvdrdnd/rampa clase/src/profesor.js) solo envía entre las 8 y las 21 (Madrid) y una vez al día por alumno.
+name: Telegram - aviso de repasos
+on:
+  schedule:
+    - cron: "40 7 * * *"   # 8:40 en Madrid en invierno, 9:40 en verano
+  workflow_dispatch:
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: curl -fsS -X POST https://ceda-clase.pages.dev/api/telegram/diario && echo

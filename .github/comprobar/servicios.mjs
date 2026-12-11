@@ -34,6 +34,15 @@ try {
   const j = await r.json();
   j.success === false ? ok('Gumroad responde a la comprobación de licencias') : mal('Gumroad respondió algo inesperado');
 } catch (e) { mal('Gumroad no responde: ' + e.message); }
+// Profesor de Telegram: el webhook existe y rechaza llamadas sin la clave secreta.
+const bot = await get('https://ceda-clase.pages.dev/api/telegram', { method: 'POST', body: '{}' }).catch(e => ({ status: e.message }));
+bot.status === 403 ? ok('el profesor de Telegram está en marcha y protegido') : mal(`el webhook de Telegram responde ${bot.status} (esperado 403)`);
+// Las imágenes en PNG que usa Telegram existen.
+const b0 = await (await get(BASE + '/app/banco.json')).json();
+const conImg = b0.preguntas.filter(p => p.imagen).slice(0, 5);
+const pngMal = [];
+await Promise.all(conImg.map(async p => { const r = await get(`${BASE}/app/${p.imagen.replace(/\.svg$/, '.png')}`); if (!r.ok) pngMal.push(p.imagen); }));
+pngMal.length ? mal('faltan PNG para Telegram: ' + pngMal.join(', ')) : ok('las imágenes PNG para Telegram existen');
 // El producto Premium que usa la app debe seguir siendo el mismo.
 const prem = await (await get(BASE + '/app/premium.js')).text();
 prem.includes("OKWZYzx_hyhLG6kNh6nSNA==") ? ok('la app usa el producto Premium correcto') : mal('premium.js ya no tiene el producto de Gumroad de Ceda Premium');
