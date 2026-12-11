@@ -5,7 +5,7 @@
 ## Permiso B · España
 
 - Portada: https://dvdrdnd.github.io/ceda/es/
-- Preguntas: 233; tests completos: 7; revisado: 8 de diciembre de 2026
+- Preguntas: 280; tests completos: 9; revisado: 11 de diciembre de 2026
 - App: https://dvdrdnd.github.io/ceda/app/
 - Por temas: https://dvdrdnd.github.io/ceda/es/permiso-b/
 
@@ -15,7 +15,7 @@ El examen teórico del permiso B en España tiene 30 preguntas de tres opciones,
 
 ### ¿De dónde salen las preguntas de Ceda?
 
-Son preguntas propias redactadas a partir de la ley vigente (Reglamento General de Circulación (RD 1428/2003); Texto refundido de la Ley de Tráfico (RDL 6/2015); Reglamento General de Conductores (RD 818/2009); Inspección técnica de vehículos (RD 920/2017); Ley de responsabilidad civil y seguro en la circulación (RDL 8/2004)). Cada respuesta cita el artículo en que se basa y se revisan cuando cambia la norma; última revisión: 8 de diciembre de 2026.
+Son preguntas propias redactadas a partir de la ley vigente (Reglamento General de Circulación (RD 1428/2003); Texto refundido de la Ley de Tráfico (RDL 6/2015); Reglamento General de Conductores (RD 818/2009); Inspección técnica de vehículos (RD 920/2017); Ley de responsabilidad civil y seguro en la circulación (RDL 8/2004)). Cada respuesta cita el artículo en que se basa y se revisan cuando cambia la norma; última revisión: 11 de diciembre de 2026.
 
 ### ¿Son las preguntas oficiales de la DGT?
 
@@ -27,7 +27,7 @@ Es un método de estudio que te vuelve a preguntar cada pregunta justo antes de 
 
 ### ¿Cuántas preguntas hay?
 
-233 preguntas repartidas en 25 temas, y 7 test completos con el formato del examen.
+280 preguntas repartidas en 25 temas, y 9 test completos con el formato del examen.
 
 ## Car · Great Britain
 

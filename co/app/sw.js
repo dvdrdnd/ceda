@@ -1,5 +1,5 @@
 // Ceda funciona sin conexión: guarda la app al instalarla y actualiza el banco de preguntas cuando hay red.
-const VERSION = 'ceda-v8';
+const VERSION = 'ceda-v9';
 const BASE = ['./', 'index.html', 'app.js', 'fsrs.js', 'textos.js', 'premium.js', 'estilo.css', 'banco.json', 'manifest.webmanifest',
   'fuentes/overpass-latin-400-normal.woff2', 'fuentes/overpass-latin-600-normal.woff2', 'fuentes/overpass-latin-800-normal.woff2', 'fuentes/overpass-mono-latin-400-normal.woff2', 'fuentes/overpass-mono-latin-600-normal.woff2',
   'iconos/icono-192.png', 'iconos/icono-512.png'];
@@ -14,5 +14,9 @@ self.addEventListener('fetch', e => {
       .catch(() => caches.match(e.request).then(r => r || caches.match('index.html'))));
     return;
   }
-  e.respondWith(caches.match(e.request).then(r => r || fetch(e.request)));
+  // Imágenes: se guardan la primera vez que se ven, para repasar sin conexión.
+  e.respondWith(caches.match(e.request).then(r => r || fetch(e.request).then(res => {
+    if (res.ok && url.pathname.includes('/img/')) { const c = res.clone(); caches.open(VERSION).then(k => k.put(e.request, c)); }
+    return res;
+  })));
 });

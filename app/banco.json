@@ -8,7 +8,7 @@
   "fallos_max": 3,
   "opciones": 3
  },
- "actualizado": "2026-12-08",
+ "actualizado": "2026-12-11",
  "normas": [
   {
    "id": "BOE-A-2003-23514",
@@ -6164,6 +6164,1698 @@
     "articulo": 110,
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a110"
    }
+  },
+  {
+   "id": "es-lote6-001",
+   "tema": "senales",
+   "enunciado": "¿Qué le obliga a hacer esta señal?",
+   "opciones": [
+    "Ceder el paso en la próxima intersección a los vehículos de la vía a la que se aproxima",
+    "Detenerse siempre por completo antes de la intersección",
+    "Nada: solo avisa de que hay un cruce peligroso"
+   ],
+   "correcta": 0,
+   "explicacion": "Es la R-1, «Ceda el paso»: obliga a ceder el paso en la próxima intersección a quienes circulen por la vía a la que se aproxima. Solo hay que parar si es necesario para ceder.",
+   "por_que_no": [
+    null,
+    "Detenerse siempre es lo que obliga el STOP (R-2), que es octogonal. Con el ceda el paso solo se para si hace falta.",
+    "Las señales que solo avisan de un peligro son triangulares con el vértice hacia arriba. Esta es un triángulo invertido y sí obliga."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular con el vértice hacia abajo, borde rojo y fondo blanco",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 151,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a151"
+   },
+   "imagen": "img/senales/R-1.svg"
+  },
+  {
+   "id": "es-lote6-002",
+   "tema": "senales",
+   "enunciado": "Al llegar a esta señal, no viene nadie y la visibilidad es buena. ¿Qué debe hacer?",
+   "opciones": [
+    "Reducir la velocidad y pasar si no viene nadie",
+    "Detenerse por completo en la línea de detención y después ceder el paso",
+    "Pitar y continuar"
+   ],
+   "correcta": 1,
+   "explicacion": "La R-2, «Detención obligatoria o stop», obliga a detenerse siempre ante la línea de detención (o antes de la intersección si no hay línea), aunque no venga nadie, y ceder el paso.",
+   "por_que_no": [
+    "Pasar sin detenerse sería válido en un ceda el paso, no en un STOP: la detención es obligatoria siempre.",
+    null,
+    "Las señales acústicas están prohibidas salvo para evitar un accidente, y no sustituyen a la detención."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal octogonal roja con la palabra STOP",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 151,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a151"
+   },
+   "imagen": "img/senales/R-2.svg"
+  },
+  {
+   "id": "es-lote6-003",
+   "tema": "prioridad",
+   "enunciado": "¿Qué indica esta señal a quien circula por la vía en la que está colocada?",
+   "opciones": [
+    "Que debe ceder el paso a los que vienen por la derecha",
+    "Que tiene prioridad en las intersecciones sobre los vehículos de otra calzada",
+    "Que se acerca el fin de una autovía"
+   ],
+   "correcta": 1,
+   "explicacion": "La R-3, «Calzada con prioridad» (rombo amarillo con borde blanco), indica a quien circula por esa calzada que tiene prioridad en las intersecciones sobre los que vienen de otra.",
+   "por_que_no": [
+    "Ceder a la derecha es la regla de las intersecciones sin señalizar; esta señal la sustituye dando prioridad a su calzada.",
+    null,
+    "El fin de autovía es la S-2 a, una señal cuadrada azul."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal en forma de rombo amarillo con borde blanco",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 151,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a151"
+   },
+   "imagen": "img/senales/R-3.svg"
+  },
+  {
+   "id": "es-lote6-004",
+   "tema": "prioridad",
+   "enunciado": "¿Qué significa el rombo amarillo cruzado por rayas negras?",
+   "opciones": [
+    "Que la calzada por la que circula va a perder su prioridad",
+    "Que empieza una calzada con prioridad",
+    "Que termina la prohibición de adelantar"
+   ],
+   "correcta": 0,
+   "explicacion": "La R-4, «Fin de prioridad», indica la proximidad del lugar donde la calzada por la que se circula pierde su prioridad respecto a otra.",
+   "por_que_no": [
+    null,
+    "Sin las rayas negras, el rombo amarillo (R-3) indica calzada con prioridad. Las rayas indican el final.",
+    "El fin de la prohibición de adelantar (R-502) es redondo, blanco, con dos coches y rayas."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Rombo amarillo con borde blanco cruzado por rayas negras",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 151,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a151"
+   },
+   "imagen": "img/senales/R-4.svg"
+  },
+  {
+   "id": "es-lote6-005",
+   "tema": "senales",
+   "enunciado": "¿Qué prohíbe la señal roja con una franja horizontal blanca?",
+   "opciones": [
+    "Solo la entrada de camiones",
+    "Parar y estacionar",
+    "La entrada a toda clase de vehículos"
+   ],
+   "correcta": 2,
+   "explicacion": "La R-101, «Entrada prohibida», prohíbe el acceso a toda clase de vehículos por ese lado. Es típica a la salida de una calle de sentido único.",
+   "por_que_no": [
+    "Para camiones existen señales específicas (R-106 y R-107) con la silueta del camión.",
+    "Parar y estacionar se prohíbe con la R-307, de fondo azul con una cruz roja.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco rojo con una franja horizontal blanca",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 152,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a152"
+   },
+   "imagen": "img/senales/R-101.svg"
+  },
+  {
+   "id": "es-lote6-006",
+   "tema": "senales",
+   "enunciado": "Esta señal, ¿a quién afecta?",
+   "opciones": [
+    "Solo a los vehículos de motor",
+    "Solo a los peatones",
+    "A toda clase de vehículos, en ambos sentidos"
+   ],
+   "correcta": 2,
+   "explicacion": "La R-100, «Circulación prohibida», prohíbe la circulación de toda clase de vehículos en ambos sentidos.",
+   "por_que_no": [
+    "Solo a los vehículos de motor es la R-102, que lleva sus siluetas dentro.",
+    "Para los peatones existe la R-116, con la silueta de un peatón.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco blanco con borde rojo, sin nada dentro",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 152,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a152"
+   },
+   "imagen": "img/senales/R-100.svg"
+  },
+  {
+   "id": "es-lote6-007",
+   "tema": "senales",
+   "enunciado": "Su furgoneta mide 3,7 metros de alto con la carga. ¿Puede pasar por donde está esta señal?",
+   "opciones": [
+    "No, porque su altura con la carga supera la indicada",
+    "Sí, si va vacía",
+    "Sí, si pasa despacio"
+   ],
+   "correcta": 0,
+   "explicacion": "La R-205, «Limitación de altura», prohíbe pasar a los vehículos cuya altura máxima, incluida la carga, supere la indicada (aquí 3,5 m).",
+   "por_que_no": [
+    null,
+    "Lo que cuenta es la altura del vehículo con su carga en ese momento, y 3,7 m ya supera 3,5 m.",
+    "La velocidad no cambia la altura: la prohibición es de paso."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco con borde rojo, la cifra 3,5 m y dos flechas pequeñas arriba y abajo",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 153,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a153"
+   },
+   "imagen": "img/senales/R-205.svg"
+  },
+  {
+   "id": "es-lote6-008",
+   "tema": "senales",
+   "enunciado": "¿Qué limita esta señal?",
+   "opciones": [
+    "La longitud máxima del vehículo",
+    "La distancia mínima con el vehículo de delante",
+    "La anchura máxima del vehículo, incluida la carga"
+   ],
+   "correcta": 2,
+   "explicacion": "La R-204, «Limitación de anchura», prohíbe el paso a los vehículos cuya anchura máxima, incluida la carga, supere la indicada. Las flechas a los lados indican anchura.",
+   "por_que_no": [
+    "La longitud tiene su propia señal (R-203); las flechas a los lados de esta indican anchura.",
+    "La separación mínima con el de delante es la R-300, que lleva dos vehículos.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco con borde rojo, la cifra 2,2 m y dos flechas pequeñas a los lados",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 153,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a153"
+   },
+   "imagen": "img/senales/R-204.svg"
+  },
+  {
+   "id": "es-lote6-009",
+   "tema": "senales",
+   "enunciado": "¿A qué vehículos prohíbe el paso esta señal?",
+   "opciones": [
+    "A los camiones de más de 5,5 toneladas aunque vayan vacíos y pesen menos",
+    "A los que, con su carga, superen 5,5 toneladas",
+    "A todos los camiones"
+   ],
+   "correcta": 1,
+   "explicacion": "La R-201, «Limitación de masa», prohíbe el paso de los vehículos cuya masa en carga supere la indicada en toneladas. Cuenta lo que pesa el vehículo en ese momento.",
+   "por_que_no": [
+    "Esa regla (prohibir aunque vayan vacíos) es la de la R-107, que lleva la silueta de un camión. La R-201 mira la masa en carga real.",
+    null,
+    "No prohíbe a todos los camiones: solo a los vehículos que superen la masa indicada."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco con borde rojo y la inscripción 5,5 t",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 153,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a153"
+   },
+   "imagen": "img/senales/R-201.svg"
+  },
+  {
+   "id": "es-lote6-010",
+   "tema": "velocidad",
+   "enunciado": "Ha pasado esta señal y llega a una intersección con una vía con prioridad. Usted circulaba por la vía sin prioridad. ¿Sigue vigente el límite al salir del cruce?",
+   "opciones": [
+    "Sí, hasta que vea una señal de fin de limitación",
+    "No: situada en una vía sin prioridad, deja de regir al salir de la intersección con una vía con prioridad",
+    "Solo para camiones"
+   ],
+   "correcta": 1,
+   "explicacion": "La R-301 obliga hasta la próxima señal de fin o de otro límite; pero, situada en una vía sin prioridad, deja de tener vigencia al salir de una intersección con una vía con prioridad.",
+   "por_que_no": [
+    "Esa es la regla general, pero el reglamento prevé expresamente esta excepción para la vía sin prioridad.",
+    null,
+    "La R-301 se aplica a todos los vehículos, no solo a camiones."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco con borde rojo y la cifra 60",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 154,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a154"
+   },
+   "imagen": "img/senales/R-301-60.svg"
+  },
+  {
+   "id": "es-lote6-011",
+   "tema": "velocidad",
+   "enunciado": "Esta señal está en el mismo poste que una señal de peligro por curva. ¿Hasta dónde rige el límite?",
+   "opciones": [
+    "Hasta el siguiente pueblo",
+    "Hasta que termine el peligro señalado",
+    "Hasta la próxima señal de fin de limitación, aunque esté a varios kilómetros"
+   ],
+   "correcta": 1,
+   "explicacion": "Si la señal de velocidad máxima está en el mismo poste o panel que una señal de peligro, la prohibición termina cuando termina el peligro señalado.",
+   "por_que_no": [
+    "Los poblados no ponen fin a una R-301; aquí termina con el peligro.",
+    null,
+    "Esa es la regla general, pero no cuando va junto a una señal de peligro."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco con borde rojo y la cifra 80",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 154,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a154"
+   },
+   "imagen": "img/senales/R-301-80.svg"
+  },
+  {
+   "id": "es-lote6-012",
+   "tema": "maniobras",
+   "enunciado": "Con esta señal, ¿puede hacer un cambio de sentido en esa intersección?",
+   "opciones": [
+    "Sí, porque solo prohíbe girar a la izquierda",
+    "Sí, si no viene nadie",
+    "No: prohibir el giro a la izquierda incluye prohibir el cambio de sentido"
+   ],
+   "correcta": 2,
+   "explicacion": "La R-303, «Giro a la izquierda prohibido», prohíbe girar a la izquierda e incluye también la prohibición del cambio de sentido de la marcha.",
+   "por_que_no": [
+    "El reglamento dice expresamente que esta señal también prohíbe el cambio de sentido.",
+    "Las prohibiciones de las señales no dependen de que venga alguien.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco con borde rojo, una flecha que gira a la izquierda y una barra roja cruzada",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 154,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a154"
+   },
+   "imagen": "img/senales/R-303.svg"
+  },
+  {
+   "id": "es-lote6-013",
+   "tema": "maniobras",
+   "enunciado": "¿Qué prohíbe la señal redonda de borde rojo con una flecha que gira a la derecha tachada?",
+   "opciones": [
+    "Girar a la derecha",
+    "Girar a la izquierda",
+    "Seguir de frente"
+   ],
+   "correcta": 0,
+   "explicacion": "La R-302, «Giro a la derecha prohibido», prohíbe girar a la derecha.",
+   "por_que_no": [
+    null,
+    "El giro a la izquierda prohibido (R-303) lleva la flecha hacia el otro lado.",
+    "Para obligar a girar (y no seguir de frente) se usan señales azules de sentido obligatorio."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco con borde rojo, una flecha que gira a la derecha y una barra roja cruzada",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 154,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a154"
+   },
+   "imagen": "img/senales/R-302.svg"
+  },
+  {
+   "id": "es-lote6-014",
+   "tema": "maniobras",
+   "enunciado": "¿Qué maniobra prohíbe esta señal?",
+   "opciones": [
+    "El cambio de sentido de la marcha",
+    "La marcha atrás",
+    "Girar a la izquierda en todas las intersecciones siguientes"
+   ],
+   "correcta": 0,
+   "explicacion": "La R-304, «Media vuelta prohibida», prohíbe el cambio de sentido de la marcha.",
+   "por_que_no": [
+    null,
+    "La marcha atrás no tiene esta señal: se regula por las normas generales de esa maniobra.",
+    "No prohíbe girar a la izquierda; eso lo hace la R-303."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco con borde rojo, una flecha en forma de U y una barra roja cruzada",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 154,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a154"
+   },
+   "imagen": "img/senales/R-304.svg"
+  },
+  {
+   "id": "es-lote6-015",
+   "tema": "adelantamiento",
+   "enunciado": "Con esta señal delante, ¿puede adelantar a una motocicleta de dos ruedas?",
+   "opciones": [
+    "No, está prohibido adelantar a cualquier vehículo",
+    "Sí, siempre que no invada la parte de la calzada del sentido contrario",
+    "Sí, aunque tenga que invadir el sentido contrario"
+   ],
+   "correcta": 1,
+   "explicacion": "La R-305 prohíbe adelantar a vehículos de motor, salvo a motocicletas de dos ruedas, siempre que no se invada la zona reservada al sentido contrario.",
+   "por_que_no": [
+    "La señal hace una excepción con las motocicletas de dos ruedas.",
+    null,
+    "La excepción solo vale si no se invade la zona del sentido contrario."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco con borde rojo y dos coches vistos desde atrás, el de la izquierda rojo",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 154,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a154"
+   },
+   "imagen": "img/senales/R-305.svg"
+  },
+  {
+   "id": "es-lote6-016",
+   "tema": "adelantamiento",
+   "enunciado": "¿Qué indica la señal blanca con dos coches grises cruzados por rayas negras?",
+   "opciones": [
+    "Que empieza una prohibición de adelantar",
+    "Que termina la prohibición de adelantamiento",
+    "Que termina la autovía"
+   ],
+   "correcta": 1,
+   "explicacion": "La R-502, «Fin de la prohibición de adelantamiento», señala el lugar desde donde deja de aplicarse una señal anterior de adelantamiento prohibido.",
+   "por_que_no": [
+    "La prohibición (R-305) lleva borde rojo y el coche de la izquierda en rojo. Las rayas negras indican final.",
+    null,
+    "El fin de autovía es una señal cuadrada azul (S-2 a)."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco blanco con dos coches grises cruzados por rayas negras",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 156,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a156"
+   },
+   "imagen": "img/senales/R-502.svg"
+  },
+  {
+   "id": "es-lote6-017",
+   "tema": "parada",
+   "enunciado": "¿Puede detenerse un momento para dejar a un pasajero junto a esta señal?",
+   "opciones": [
+    "Sí, porque solo prohíbe estacionar",
+    "No, prohíbe la parada y el estacionamiento en ese lado de la calzada",
+    "Sí, si deja las luces de emergencia"
+   ],
+   "correcta": 1,
+   "explicacion": "La R-307 (fondo azul y cruz roja) prohíbe la parada y el estacionamiento en el lado de la calzada en que está la señal, desde su vertical hasta la próxima intersección.",
+   "por_que_no": [
+    "La que solo prohíbe estacionar es la R-308, con una sola barra roja.",
+    null,
+    "Las luces de emergencia no autorizan a parar donde está prohibido."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco azul con borde rojo y una cruz roja",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 154,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a154"
+   },
+   "imagen": "img/senales/R-307.svg"
+  },
+  {
+   "id": "es-lote6-018",
+   "tema": "parada",
+   "enunciado": "Con esta señal, ¿qué puede hacer?",
+   "opciones": [
+    "Ni parar ni estacionar",
+    "Estacionar un máximo de dos horas",
+    "Parar, pero no estacionar"
+   ],
+   "correcta": 2,
+   "explicacion": "La R-308, «Estacionamiento prohibido» (una sola barra roja), prohíbe estacionar en ese lado, pero no prohíbe la parada.",
+   "por_que_no": [
+    "Prohibir también la parada es lo que hace la R-307, con una cruz completa.",
+    "Limitar el tiempo es propio de la zona de estacionamiento limitado (R-309).",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco azul con borde rojo y una barra roja",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 154,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a154"
+   },
+   "imagen": "img/senales/R-308.svg"
+  },
+  {
+   "id": "es-lote6-019",
+   "tema": "parada",
+   "enunciado": "Hoy es día 14. ¿Puede estacionar donde está esta señal?",
+   "opciones": [
+    "No, nunca",
+    "Sí, porque la prohibición es para los días impares",
+    "Solo de noche"
+   ],
+   "correcta": 1,
+   "explicacion": "La R-308 a prohíbe estacionar los días impares. El 14 es par, así que se puede estacionar.",
+   "por_que_no": [
+    "La prohibición de esta señal solo rige los días impares.",
+    null,
+    "La señal no distingue entre día y noche."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco azul con borde rojo, una barra roja y el número romano I",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 154,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a154"
+   },
+   "imagen": "img/senales/R-308a.svg"
+  },
+  {
+   "id": "es-lote6-020",
+   "tema": "senales",
+   "enunciado": "¿Qué indica la señal redonda azul con una flecha blanca hacia arriba?",
+   "opciones": [
+    "Que es una calle de sentido único",
+    "Que está prohibido girar en la próxima intersección, salvo a la derecha",
+    "Que es obligatorio seguir de frente"
+   ],
+   "correcta": 2,
+   "explicacion": "La R-400 es «Sentido obligatorio»: la flecha señala la dirección y sentido que los vehículos están obligados a seguir. Las señales redondas azules obligan.",
+   "por_que_no": [
+    "Calzada de sentido único (S-11) es una señal cuadrada azul: informa, no obliga a una dirección en un punto.",
+    "Esta flecha obliga a seguir de frente, no a girar a la derecha.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco azul con una flecha blanca hacia arriba",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 155,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a155"
+   },
+   "imagen": "img/senales/R-400a.svg"
+  },
+  {
+   "id": "es-lote6-021",
+   "tema": "senales",
+   "enunciado": "Hay un refugio en medio de la calzada con esta señal. ¿Por dónde debe pasar?",
+   "opciones": [
+    "Por la izquierda del refugio",
+    "Por la derecha del refugio",
+    "Por cualquiera de los dos lados"
+   ],
+   "correcta": 1,
+   "explicacion": "La R-401, «Paso obligatorio»: la flecha señala el lado del refugio por el que hay que pasar. Aquí apunta hacia abajo a la derecha.",
+   "por_que_no": [
+    "Para pasar por la izquierda la flecha apuntaría hacia abajo a la izquierda.",
+    null,
+    "Por ambos lados se indica con la R-401 c, que lleva dos flechas."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco azul con una flecha blanca en diagonal hacia abajo a la derecha",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 155,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a155"
+   },
+   "imagen": "img/senales/R-401a.svg"
+  },
+  {
+   "id": "es-lote6-022",
+   "tema": "prioridad",
+   "enunciado": "Esta señal está en la entrada de una plaza. ¿Qué indica?",
+   "opciones": [
+    "Que hay una zona de giro para cambiar de sentido",
+    "Que es obligatorio circular en el sentido de las flechas alrededor de la plaza",
+    "Que en la plaza tienen prioridad los que entran"
+   ],
+   "correcta": 1,
+   "explicacion": "La R-402, «Intersección de sentido giratorio obligatorio»: las flechas señalan la dirección y sentido del giro que hay que seguir. En las glorietas tienen preferencia los que ya están dentro.",
+   "por_que_no": [
+    "Los lugares para cambiar de sentido se indican con señales cuadradas (S-22 y S-25).",
+    null,
+    "En las glorietas la preferencia es de quienes ya circulan por la vía circular."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco azul con tres flechas blancas en círculo",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 155,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a155"
+   },
+   "imagen": "img/senales/R-402.svg"
+  },
+  {
+   "id": "es-lote6-023",
+   "tema": "velocidad",
+   "enunciado": "En un tramo con esta señal, ¿a qué velocidad puede circular?",
+   "opciones": [
+    "Como máximo a 60 km/h",
+    "Al menos a 60 km/h",
+    "A 60 km/h aconsejados"
+   ],
+   "correcta": 1,
+   "explicacion": "La R-411, «Velocidad mínima», obliga a circular, por lo menos, a la velocidad indicada. Es redonda y azul porque obliga.",
+   "por_que_no": [
+    "El máximo se indica con borde rojo y fondo blanco (R-301).",
+    null,
+    "La velocidad aconsejada (S-7) va en una señal cuadrada azul."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco azul con la cifra 60 en blanco",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 155,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a155"
+   },
+   "imagen": "img/senales/R-411-60.svg"
+  },
+  {
+   "id": "es-lote6-024",
+   "tema": "alumbrado",
+   "enunciado": "Es pleno día, con sol. ¿Qué le obliga a hacer esta señal?",
+   "opciones": [
+    "Nada, porque hay luz",
+    "A llevar el alumbrado de largo alcance",
+    "A llevar encendido al menos el alumbrado de corto alcance (cruce)"
+   ],
+   "correcta": 2,
+   "explicacion": "La R-413 obliga a circular con, al menos, el alumbrado de corto alcance, sea cual sea la luz o la visibilidad, hasta la señal de fin de esa obligación.",
+   "por_que_no": [
+    "La obligación es independiente de la luz y de la visibilidad.",
+    "Obliga al de corto alcance como mínimo; el de largo alcance deslumbraría.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco azul con el dibujo de un faro que proyecta rayos",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 155,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a155"
+   },
+   "imagen": "img/senales/R-413.svg"
+  },
+  {
+   "id": "es-lote6-025",
+   "tema": "senales",
+   "enunciado": "¿Qué indica la señal redonda blanca con rayas negras en diagonal?",
+   "opciones": [
+    "Que dejan de aplicarse las prohibiciones anteriores para vehículos en movimiento",
+    "Que empieza una zona con todo prohibido",
+    "Que termina la vía con prioridad"
+   ],
+   "correcta": 0,
+   "explicacion": "La R-500, «Fin de prohibiciones», señala desde dónde dejan de aplicarse todas las prohibiciones específicas para vehículos en movimiento indicadas por señales anteriores.",
+   "por_que_no": [
+    null,
+    "Las rayas negras sobre fondo blanco indican siempre final, no principio.",
+    "El fin de prioridad es la R-4, un rombo amarillo."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco blanco con rayas negras en diagonal",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 156,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a156"
+   },
+   "imagen": "img/senales/R-500.svg"
+  },
+  {
+   "id": "es-lote6-026",
+   "tema": "velocidad",
+   "enunciado": "Pasa esta señal en una carretera convencional. ¿Qué velocidad máxima tiene un turismo a partir de aquí?",
+   "opciones": [
+    "60 km/h",
+    "La genérica de esa vía, 90 km/h",
+    "No hay límite"
+   ],
+   "correcta": 1,
+   "explicacion": "La R-501, «Fin de la limitación de velocidad», indica que deja de aplicarse la señal anterior de 60. Vuelve la velocidad genérica: 90 km/h para turismos en carretera convencional.",
+   "por_que_no": [
+    "El 60 en gris con rayas indica que termina ese límite, no que sigue.",
+    null,
+    "Siempre rige la velocidad máxima genérica de la vía."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco blanco con la cifra 60 en gris cruzada por rayas negras",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 156,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a156"
+   },
+   "imagen": "img/senales/R-501-60.svg"
+  },
+  {
+   "id": "es-lote6-027",
+   "tema": "velocidad",
+   "enunciado": "¿Qué tipo de señal es esta?",
+   "opciones": [
+    "Una obligación de no superar 60 km/h",
+    "Una obligación de circular al menos a 60 km/h",
+    "Una recomendación de no superar 60 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "La S-7, «Velocidad máxima aconsejable» (cuadrada azul), recomienda no sobrepasar esa velocidad aunque las condiciones sean buenas. Es de indicación, no de obligación.",
+   "por_que_no": [
+    "La prohibición de superar 60 km/h es la R-301, redonda con borde rojo.",
+    "La velocidad mínima obligatoria es la R-411, redonda azul.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal cuadrada azul con la cifra 60 en blanco",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 159,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a159"
+   },
+   "imagen": "img/senales/S-7-60.svg"
+  },
+  {
+   "id": "es-lote6-028",
+   "tema": "senales",
+   "enunciado": "¿Qué indica la señal cuadrada azul con una flecha blanca hacia arriba?",
+   "opciones": [
+    "Que es obligatorio seguir de frente en la próxima intersección",
+    "Que se acerca una autopista",
+    "Que la calzada es de sentido único en el sentido de la flecha"
+   ],
+   "correcta": 2,
+   "explicacion": "La S-11, «Calzada de sentido único» (cuadrada azul), indica que en esa calzada se circula en el sentido de la flecha y que está prohibido circular en sentido contrario.",
+   "por_que_no": [
+    "La obligación de seguir de frente es la R-400 a, redonda azul.",
+    "La autopista se indica con la S-1, que lleva el dibujo de una autopista con un puente.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal cuadrada azul con una flecha blanca hacia arriba",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 159,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a159"
+   },
+   "imagen": "img/senales/S-11.svg"
+  },
+  {
+   "id": "es-lote6-029",
+   "tema": "peatones",
+   "enunciado": "¿Qué indica la señal cuadrada azul con un peatón dentro de un triángulo blanco?",
+   "opciones": [
+    "Que hay peatones en la calzada en los próximos kilómetros",
+    "Que en ese lugar hay un paso para peatones",
+    "Que está prohibido el paso de peatones"
+   ],
+   "correcta": 1,
+   "explicacion": "La S-13, «Situación de un paso para peatones», indica dónde está el paso. Es cuadrada azul porque informa; el aviso previo de peligro sería triangular.",
+   "por_que_no": [
+    "Avisar de un peligro por peatones se hace con una señal triangular de peligro.",
+    null,
+    "La prohibición de peatones es la R-116, redonda con borde rojo."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal cuadrada azul con un triángulo blanco y un peatón sobre un paso de cebra",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 159,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a159"
+   },
+   "imagen": "img/senales/S-13.svg"
+  },
+  {
+   "id": "es-lote6-030",
+   "tema": "velocidad",
+   "enunciado": "Entra en una zona con esta señal. ¿Quién tiene prioridad?",
+   "opciones": [
+    "Los peatones",
+    "Los vehículos, porque circulan por la calzada",
+    "Los ciclistas, y después los peatones"
+   ],
+   "correcta": 0,
+   "explicacion": "La S-30, «Zona a 30»: zona destinada en primer lugar a los peatones, con velocidad máxima de 30 km/h, y en la que los peatones tienen prioridad.",
+   "por_que_no": [
+    null,
+    "En la zona a 30 la prioridad es de los peatones.",
+    "La señal da prioridad a los peatones; no establece prioridad de los ciclistas."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal cuadrada blanca con un disco de 30 y la palabra ZONA",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 159,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a159"
+   },
+   "imagen": "img/senales/S-30.svg"
+  },
+  {
+   "id": "es-lote6-031",
+   "tema": "prioridad",
+   "enunciado": "Circula por la vía representada con trazo grueso. ¿Qué le indica esta señal?",
+   "opciones": [
+    "Que se acerca a una intersección en la que usted tiene prioridad",
+    "Que debe ceder el paso a los que vienen por la derecha",
+    "Que la vía se estrecha"
+   ],
+   "correcta": 0,
+   "explicacion": "La P-1, «Intersección con prioridad», es una señal de peligro que avisa de un cruce en el que tiene prioridad quien circula por la vía del trazo grueso.",
+   "por_que_no": [
+    null,
+    "Ceder a la derecha es la regla sin señalizar; esta señal da prioridad a su vía.",
+    "El estrechamiento tiene sus propias señales de peligro con la calzada dibujada más estrecha."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con un trazo vertical grueso cruzado por uno horizontal fino",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 56,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a56"
+   },
+   "imagen": "img/senales/P-1.svg"
+  },
+  {
+   "id": "es-lote6-032",
+   "tema": "prioridad",
+   "enunciado": "¿Qué le advierte la señal triangular con un trazo grueso vertical y uno fino hacia la derecha?",
+   "opciones": [
+    "Una curva peligrosa hacia la derecha",
+    "Una calle sin salida a la derecha",
+    "Una intersección con una vía que se incorpora por la derecha, sobre la que usted tiene prioridad"
+   ],
+   "correcta": 2,
+   "explicacion": "La P-1 a avisa de una intersección con prioridad sobre una vía a la derecha: usted, por el trazo grueso, tiene prioridad sobre quien sale de esa vía.",
+   "por_que_no": [
+    "Las curvas se dibujan con una línea curva, no con un cruce.",
+    "La calzada sin salida se preseñaliza con señales cuadradas (S-15).",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con un trazo vertical grueso y un trazo fino a la derecha",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 56,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a56"
+   },
+   "imagen": "img/senales/P-1a.svg"
+  },
+  {
+   "id": "es-lote6-033",
+   "tema": "semaforos",
+   "enunciado": "¿Qué le advierte la señal triangular con un semáforo dibujado?",
+   "opciones": [
+    "Que el semáforo está apagado y rige la prioridad de la derecha",
+    "Que hay un semáforo más adelante que quizá no vea a tiempo",
+    "Que es obligatorio detenerse"
+   ],
+   "correcta": 1,
+   "explicacion": "La P-3, «Semáforos», es de advertencia de peligro: avisa de la proximidad de una zona regulada por semáforos que puede ser difícil de ver a tiempo.",
+   "por_que_no": [
+    "La señal no informa del estado del semáforo; si estuviera apagado, mandarían las señales verticales.",
+    null,
+    "Avisa de un peligro, no obliga a detenerse; obligarían el semáforo en rojo o un STOP."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con un semáforo de tres luces",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 144,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a144"
+   },
+   "imagen": "img/senales/P-3.svg"
+  },
+  {
+   "id": "es-lote6-034",
+   "tema": "prioridad",
+   "enunciado": "Esta señal avisa de una glorieta. Al llegar, ¿quién tiene preferencia?",
+   "opciones": [
+    "Los vehículos que ya circulan por la glorieta",
+    "Los que entran, si vienen por la derecha",
+    "El vehículo más grande"
+   ],
+   "correcta": 0,
+   "explicacion": "La P-4 avisa de una intersección con circulación giratoria. En las glorietas tienen preferencia los que se hallen dentro de la vía circular sobre los que quieren entrar.",
+   "por_que_no": [
+    null,
+    "La prioridad de la derecha no se aplica para entrar en una glorieta: tienen preferencia los que ya están dentro.",
+    "El tamaño del vehículo no da prioridad."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con tres flechas en círculo",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 57,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a57"
+   },
+   "imagen": "img/senales/P-4.svg"
+  },
+  {
+   "id": "es-lote6-035",
+   "tema": "senales",
+   "enunciado": "Esta señal está colocada en la vertical del cartel con el nombre de un pueblo. ¿Dónde rige?",
+   "opciones": [
+    "Solo hasta la primera intersección",
+    "Solo en la travesía principal",
+    "En todo el pueblo, salvo que otras señales digan otra cosa"
+   ],
+   "correcta": 2,
+   "explicacion": "Las señales de reglamentación colocadas al lado o en la vertical del cartel del nombre del poblado se aplican a todo el poblado, salvo que otras señales indiquen otra cosa en algunos tramos.",
+   "por_que_no": [
+    "Acabar en la primera intersección es lo que pasa con las señales de parada y estacionamiento, no con las del poblado.",
+    "Junto al nombre del pueblo, la reglamentación es para todo el poblado.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco con borde rojo y la cifra 50",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 145,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a145"
+   },
+   "imagen": "img/senales/R-301-50.svg"
+  },
+  {
+   "id": "es-lote7-001",
+   "tema": "prioridad",
+   "enunciado": "En este cruce no hay señales ni semáforos. ¿Quién pasa primero?",
+   "opciones": [
+    "El coche A",
+    "El que llegue antes",
+    "El coche B"
+   ],
+   "correcta": 2,
+   "explicacion": "Sin señales, se cede el paso a los vehículos que se aproximan por la derecha. B viene por la derecha de A, así que pasa primero.",
+   "por_que_no": [
+    "A tiene a B a su derecha, así que es A quien debe ceder.",
+    "La llegada no da prioridad: manda la regla de la derecha.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Cruce sin señales. El coche A llega desde abajo y va recto; el coche B llega desde la derecha de A y va recto.",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 57,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a57"
+   },
+   "imagen": "img/situaciones/cruce-sin-senales-derecha.svg"
+  },
+  {
+   "id": "es-lote7-002",
+   "tema": "prioridad",
+   "enunciado": "Cruce sin señales y los tres van rectos. ¿En qué orden pasan?",
+   "opciones": [
+    "C, B y A",
+    "A, B y C",
+    "B, A y C"
+   ],
+   "correcta": 1,
+   "explicacion": "Cada uno cede al que viene por su derecha. A no tiene a nadie a su derecha y pasa primero; B tiene a A a su derecha y pasa después; C tiene a B a su derecha y pasa el último.",
+   "por_que_no": [
+    "C tiene a B a su derecha, así que no puede pasar primero.",
+    null,
+    "B tiene a A a su derecha y debe esperarle."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Cruce sin señales con tres coches que van rectos: A desde abajo, B desde la izquierda de A y C desde arriba.",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 57,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a57"
+   },
+   "imagen": "img/situaciones/cruce-tres-coches.svg"
+  },
+  {
+   "id": "es-lote7-003",
+   "tema": "prioridad",
+   "enunciado": "A circula por la vía asfaltada y B sale de un camino de tierra por su derecha. No hay señales. ¿Quién pasa primero?",
+   "opciones": [
+    "B, porque viene por la derecha",
+    "A, porque su vía está pavimentada",
+    "Los dos a la vez, con precaución"
+   ],
+   "correcta": 1,
+   "explicacion": "Es una excepción a la regla de la derecha: tiene preferencia quien circula por una vía pavimentada frente a quien sale de otra sin pavimentar.",
+   "por_que_no": [
+    "La regla de la derecha no se aplica cuando uno viene de una vía sin pavimentar.",
+    null,
+    "Nunca se pasa a la vez: uno debe ceder."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Cruce sin señales. A va por una carretera asfaltada; B sale por la derecha de A desde un camino de tierra.",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 57,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a57"
+   },
+   "imagen": "img/situaciones/cruce-tierra.svg"
+  },
+  {
+   "id": "es-lote7-004",
+   "tema": "prioridad",
+   "enunciado": "A tiene un STOP. B llega por la izquierda de A. ¿Quién pasa primero?",
+   "opciones": [
+    "A, porque B viene por la izquierda",
+    "A, después de parar, si llega antes",
+    "B, porque A tiene un STOP"
+   ],
+   "correcta": 2,
+   "explicacion": "Con señal de STOP o ceda el paso se cede siempre a quien circula por la vía preferente, cualquiera que sea el lado por el que llegue. A se detiene y deja pasar a B.",
+   "por_que_no": [
+    "La señal manda sobre la regla de la derecha: con STOP hay que ceder también a los que vienen por la izquierda.",
+    "Detenerse no da prioridad: después de parar, A debe ceder.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Cruce en el que A tiene una señal de STOP y una línea de detención; B llega por la izquierda de A sin señal.",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 56,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a56"
+   },
+   "imagen": "img/situaciones/cruce-stop.svg"
+  },
+  {
+   "id": "es-lote7-005",
+   "tema": "prioridad",
+   "enunciado": "B viene por la derecha de A, pero tiene un ceda el paso. ¿Quién pasa primero?",
+   "opciones": [
+    "B, porque viene por la derecha",
+    "A",
+    "B, si no tiene que frenar"
+   ],
+   "correcta": 1,
+   "explicacion": "La preferencia se ajusta a la señalización. B tiene ceda el paso y debe ceder a quien circula por la otra vía, aunque llegue por su derecha.",
+   "por_que_no": [
+    "La regla de la derecha solo vale sin señales, y aquí B tiene un ceda el paso.",
+    null,
+    "B debe ceder; además, no puede obligar a A a frenar ni a cambiar de trayectoria."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Cruce en el que B, que llega por la derecha de A, tiene una señal de ceda el paso; A no tiene señal.",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 56,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a56"
+   },
+   "imagen": "img/situaciones/cruce-ceda-derecha.svg"
+  },
+  {
+   "id": "es-lote7-006",
+   "tema": "prioridad",
+   "enunciado": "A está dentro de la glorieta y B quiere entrar. ¿Quién tiene preferencia?",
+   "opciones": [
+    "A, porque ya está dentro",
+    "B, porque A le viene por la izquierda",
+    "Ninguno: deben ponerse de acuerdo"
+   ],
+   "correcta": 0,
+   "explicacion": "En las glorietas, los que se hallan dentro de la vía circular tienen preferencia sobre los que pretenden acceder a ellas.",
+   "por_que_no": [
+    null,
+    "La regla de la derecha no se aplica para entrar en una glorieta.",
+    "La norma decide: tiene preferencia el que ya está dentro."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Glorieta en la que se gira en sentido contrario a las agujas del reloj. A circula ya por dentro del anillo y se acerca a la entrada de abajo, donde B espera para entrar.",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 57,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a57"
+   },
+   "imagen": "img/situaciones/glorieta-dentro.svg"
+  },
+  {
+   "id": "es-lote7-007",
+   "tema": "prioridad",
+   "enunciado": "No hay señales ni semáforos. ¿Quién pasa primero?",
+   "opciones": [
+    "El tranvía T",
+    "El coche A",
+    "A, porque el tranvía puede frenar"
+   ],
+   "correcta": 0,
+   "explicacion": "Los vehículos que circulan por raíles tienen prioridad de paso sobre los demás usuarios.",
+   "por_que_no": [
+    null,
+    "Los vehículos sobre raíles tienen prioridad sobre el resto.",
+    "Un tranvía necesita mucha distancia para frenar; por eso la ley le da prioridad."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Cruce sin señales atravesado por las vías de un tranvía. El tranvía T va recto por los raíles; A llega por la izquierda del tranvía.",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 57,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a57"
+   },
+   "imagen": "img/situaciones/tranvia.svg"
+  },
+  {
+   "id": "es-lote7-008",
+   "tema": "prioridad",
+   "enunciado": "Su semáforo está en verde, pero los coches B y C están parados justo después del cruce. ¿Qué debe hacer A?",
+   "opciones": [
+    "Entrar en el cruce, porque tiene verde",
+    "Entrar y tocar el claxon",
+    "No entrar si puede quedarse parado dentro y bloquear la circulación transversal"
+   ],
+   "correcta": 2,
+   "explicacion": "Aunque se tenga prioridad, no se debe entrar en una intersección si previsiblemente uno va a quedar detenido dentro, impidiendo la circulación transversal.",
+   "por_que_no": [
+    "El verde no autoriza a quedarse bloqueando el cruce.",
+    "El claxon no resuelve el atasco y solo se usa para evitar un accidente.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "A tiene el semáforo en verde, pero justo después del cruce hay coches parados (B y C) que llenan el carril.",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 59,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a59"
+   },
+   "imagen": "img/situaciones/cruce-atasco.svg"
+  },
+  {
+   "id": "es-lote7-009",
+   "tema": "peatones",
+   "enunciado": "A gira a la derecha y un peatón está cruzando la calle en la que va a entrar, sin paso de peatones. ¿Quién tiene prioridad?",
+   "opciones": [
+    "A, porque no hay paso de peatones",
+    "El que vaya más rápido",
+    "El peatón"
+   ],
+   "correcta": 2,
+   "explicacion": "Los conductores tienen prioridad sobre los peatones salvo, entre otros casos, cuando van a girar para entrar en otra vía y hay peatones cruzándola, aunque no exista paso para ellos.",
+   "por_que_no": [
+    "Aunque no haya paso de peatones, al girar hay que ceder a los que cruzan la vía en la que se entra.",
+    "La velocidad nunca da prioridad.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "A gira a la derecha para entrar en otra calle. Un peatón cruza esa calle, donde no hay paso de peatones.",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 65,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a65"
+   },
+   "imagen": "img/situaciones/giro-peaton.svg"
+  },
+  {
+   "id": "es-lote7-010",
+   "tema": "emergencias",
+   "enunciado": "Una ambulancia en servicio urgente, con luces y sirena, se acerca por detrás de A. ¿Qué debe hacer A?",
+   "opciones": [
+    "Facilitarle el paso apartándose a la derecha y, si hace falta, detenerse",
+    "Acelerar para no estorbar",
+    "Seguir igual: la ambulancia debe adelantar cuando pueda"
+   ],
+   "correcta": 0,
+   "explicacion": "Ante un vehículo prioritario en servicio de urgencia, los demás conductores deben facilitarle el paso, apartándose normalmente a su derecha o deteniéndose si es preciso.",
+   "por_que_no": [
+    null,
+    "Acelerar no deja paso y puede ser peligroso.",
+    "No basta con seguir igual: hay que facilitarle el paso."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Carretera de doble sentido. Detrás del coche A se acerca una ambulancia (B) con las luces azules encendidas.",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 69,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a69"
+   },
+   "imagen": "img/situaciones/ambulancia.svg"
+  },
+  {
+   "id": "es-lote7-011",
+   "tema": "marcas",
+   "enunciado": "A quiere adelantar a B invadiendo el carril contrario. ¿Puede hacerlo?",
+   "opciones": [
+    "Sí, si no viene nadie",
+    "No: no debe atravesar ni circular sobre la línea continua",
+    "Sí, si B va muy despacio"
+   ],
+   "correcta": 1,
+   "explicacion": "Una línea longitudinal continua no debe ser atravesada ni se debe circular sobre ella. Adelantar aquí obligaría a cruzarla.",
+   "por_que_no": [
+    "Que no venga nadie no autoriza a cruzar una línea continua.",
+    null,
+    "La velocidad de B no cambia la prohibición de la línea continua."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Carretera de doble sentido con línea continua en el centro. A va detrás de B y querría adelantarle invadiendo el carril contrario.",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 167,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a167"
+   },
+   "imagen": "img/situaciones/linea-continua.svg"
+  },
+  {
+   "id": "es-lote7-012",
+   "tema": "marcas",
+   "enunciado": "La línea central es doble: del lado de A es discontinua y del otro, continua. ¿Puede A cruzarla para adelantar?",
+   "opciones": [
+    "Sí, porque la línea más próxima a A es discontinua",
+    "No, porque una de las dos es continua",
+    "Solo si B es un tractor"
+   ],
+   "correcta": 0,
+   "explicacion": "Con una línea continua y otra discontinua juntas, el conductor debe tener en cuenta solo la que está de su lado. A tiene la discontinua a su lado y puede cruzarla si adelanta con seguridad; quien viene de frente no puede.",
+   "por_que_no": [
+    null,
+    "Solo cuenta la línea más próxima al conductor, y la de A es discontinua.",
+    "El tipo de vehículo adelantado no cambia lo que permiten las marcas."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Carretera con línea doble en el centro: la línea más cercana a A es discontinua y la del otro lado, continua.",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 167,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a167"
+   },
+   "imagen": "img/situaciones/linea-mixta.svg"
   }
  ]
 }

@@ -118,7 +118,7 @@ function pantallaExamen() {
       <div class="ex-ops" role="radiogroup">${p.opciones.map((o,k)=>{
         const cls = fin ? (k===p.correcta?'ok':(k===m?'mal':'')) : (k===m?'sel':'');
         return `<button class="ex-op ${cls}" role="radio" aria-checked="${k===m}" data-k="${k}" ${fin?'disabled':''}><span class="ex-letra">${LETRAS[k]}</span><span>${esc(o)}</span></button>`;}).join('')}</div>
-      ${fin ? `<div class="ex-expl"><p>${m==null?`<b class="txt-mal">${T.sin}</b> `:''}${esc(p.explicacion)}</p><p class="fuente">${cita(p.fuente)}</p></div>` : ''}
+      ${fin ? `<div class="ex-expl"><p>${m==null?`<b class="txt-mal">${T.sin}</b> `:''}${esc(p.explicacion)}</p>${porQueNo(p, m, p.opciones.map((_,k)=>k))}<p class="fuente">${cita(p.fuente)}</p></div>` : ''}
       <div class="ex-nav"><button class="secundario" id="ant" aria-label="${T.ant}" ${s.i===0?'disabled':''}>←</button><button class="secundario" id="sig">${T.sig}</button>${fin ? `<button class="principal" id="salir">${T.volver}</button>` : `<button class="principal" id="finalizar">${T.finalizar}</button>`}</div>
     </div>
   </div>
@@ -142,12 +142,20 @@ function corregir() {
   estado.historial.push([Date.now(), 'simulacro', s.apto?1:0, s.fallos]); guardar();
   s.i = Math.max(0, s.cola.findIndex((p,k) => s.marcadas[k] !== p.correcta)); pantallaExamen();
 }
+// Por qué es falsa cada opción incorrecta (campo opcional por_que_no del banco). orden: posición en pantalla -> índice de opción.
+function porQueNo(p, elegida, orden) {
+  if (!p.por_que_no) return '';
+  const items = orden.map((o,k) => [o,k]).filter(([o]) => o !== p.correcta && p.por_que_no[o])
+    .map(([o,k]) => `<li class="${o===elegida?'elegida':''}"><b>${LETRAS[k]}.</b> ${esc(p.por_que_no[o])}</li>`).join('');
+  return items ? `<div class="porque"><p class="porque-t">${T.porque || 'Por qué no son las otras'}</p><ul>${items}</ul></div>` : '';
+}
 function htmlPregunta(portada) {
   const p = sesion.cola[sesion.i];
   sesion.orden = barajar(p.opciones.map((_,k)=>k)); sesion.t0 = Date.now();
   return `
   ${portada ? `<p class="tema">${esc(banco.temas[p.tema])} · <span class="mono">${sesion.i+1}/${sesion.cola.length}</span></p>`
             : `<div class="cab"><button class="enlace" id="salir">${T.salir}</button><span class="mono">${String(sesion.i+1).padStart(2,'0')} / ${sesion.cola.length}</span></div><p class="tema">${esc(banco.temas[p.tema])}</p>`}
+  ${p.imagen ? `<figure class="figura"><img src="${p.imagen}" alt="${esc(p.imagen_alt||'')}" width="400" height="400"></figure>` : ''}
   <h2 class="enunciado">${esc(p.enunciado)}</h2>
   <div class="opciones">${sesion.orden.map((o,k)=>`<button class="opcion" data-o="${o}"><span class="letra">${LETRAS[k]}</span><span>${esc(p.opciones[o])}</span></button>`).join('')}</div>
   <div id="resultado" aria-live="polite"></div>`;
@@ -172,6 +180,7 @@ function responder(p, o, boton) {
   document.querySelectorAll('.opcion').forEach(b => { b.disabled = true; if (+b.dataset.o === p.correcta) b.classList.add('ok'); });
   if (!bien) boton.classList.add('mal');
   $('#resultado').innerHTML = `<p class="veredicto ${bien?'txt-ok':'txt-mal'}">${bien?T.bien:T.mal}</p><p>${esc(p.explicacion)}</p>
+    ${porQueNo(p, o, sesion.orden)}
     <p class="fuente">${cita(p.fuente)}</p>
     <button class="principal" id="sig">${T.sig_p}</button>`;
   $('#sig').focus(); $('#sig').onclick = () => { sesion.i++; mostrar(); };
