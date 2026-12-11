@@ -1,0 +1,68 @@
+# Comprobación en línea de Ceda: tras cada publicación y cada 6 horas.
+# Prueba la web publicada con un navegador real y revisa los servicios de los que depende.
+# Si algo falla, abre (o actualiza) una incidencia en este repositorio: GitHub avisa por correo.
+name: Comprobar Ceda en línea
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: comprobar
+  cancel-in-progress: true
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Esperar a que GitHub Pages publique
+        if: github.event_name == 'push'
+        run: sleep 120
+      - name: Instalar navegador
+        run: |
+          cd .github/comprobar
+          npm init -y >/dev/null
+          npm install playwright@1 >/dev/null
+          npx playwright install --with-deps chromium >/dev/null
+      - name: Servicios
+        id: servicios
+        continue-on-error: true
+        run: node .github/comprobar/servicios.mjs 2>&1 | tee servicios.txt; exit ${PIPESTATUS[0]}
+        shell: bash
+      - name: Navegador real contra la web publicada
+        id: navegador
+        continue-on-error: true
+        run: cd .github/comprobar && node e2e.js --url https://dvdrdnd.github.io/ceda 2>&1 | tee ../../navegador.txt; exit ${PIPESTATUS[0]}
+        shell: bash
+      - name: Avisar si algo falla
+        if: steps.servicios.outcome == 'failure' || steps.navegador.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo "La comprobación automática de Ceda ha fallado ($(date -u '+%Y-%m-%d %H:%M UTC'))."
+            echo; echo "Ejecución: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            echo; echo '```'; grep -E '✗|FALLAN' servicios.txt navegador.txt || true; echo '```'
+          } > cuerpo.md
+          n=$(gh issue list --label comprobacion --state open --json number -q '.[0].number' || true)
+          gh label create comprobacion --color B60205 --description "Fallo de la comprobación automática" 2>/dev/null || true
+          if [ -n "$n" ]; then gh issue comment "$n" --body-file cuerpo.md; else gh issue create --title "Ceda: falla la comprobación automática" --label comprobacion --body-file cuerpo.md; fi
+          exit 1
+      - name: Cerrar el aviso si ya funciona
+        if: steps.servicios.outcome == 'success' && steps.navegador.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in $(gh issue list --label comprobacion --state open --json number -q '.[].number' 2>/dev/null); do
+            gh issue close "$n" --comment "Vuelve a funcionar: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          done
