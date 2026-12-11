@@ -8,6 +8,11 @@ on:
   schedule:
     - cron: "17 */6 * * *"
   workflow_dispatch:
+    inputs:
+      simular_fallo:
+        description: "Simular un fallo para probar que llega el aviso"
+        type: boolean
+        default: false
 permissions:
   contents: read
   issues: write
@@ -37,6 +42,8 @@ jobs:
       - name: Servicios
         id: servicios
         continue-on-error: true
+        env:
+          SIMULAR_FALLO: ${{ inputs.simular_fallo && '1' || '' }}
         run: node .github/comprobar/servicios.mjs 2>&1 | tee servicios.txt; exit ${PIPESTATUS[0]}
         shell: bash
       - name: Navegador real contra la web publicada
@@ -44,6 +51,17 @@ jobs:
         continue-on-error: true
         run: cd .github/comprobar && node e2e.js --url https://dvdrdnd.github.io/ceda 2>&1 | tee ../../navegador.txt; exit ${PIPESTATUS[0]}
         shell: bash
+      - name: Calidad de las preguntas (avisos de alumnos y estadística)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          node .github/comprobar/calidad.mjs
+          gh label create calidad --color FBCA04 --description "Preguntas que revisar" 2>/dev/null || true
+          n=$(gh issue list --label calidad --state open --json number -q '.[0].number' || true)
+          if [ -s calidad.md ]; then
+            if [ -n "$n" ]; then gh issue edit "$n" --body-file calidad.md; else gh issue create --title "Ceda: preguntas que revisar" --label calidad --body-file calidad.md; fi
+          elif [ -n "$n" ]; then gh issue close "$n" --comment "Nada pendiente."; fi
       - name: Avisar si algo falla
         if: steps.servicios.outcome == 'failure' || steps.navegador.outcome == 'failure'
         env:

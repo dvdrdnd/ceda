@@ -38,5 +38,6 @@ try {
 const prem = await (await get(BASE + '/app/premium.js')).text();
 prem.includes("OKWZYzx_hyhLG6kNh6nSNA==") ? ok('la app usa el producto Premium correcto') : mal('premium.js ya no tiene el producto de Gumroad de Ceda Premium');
 
+if (process.env.SIMULAR_FALLO) mal('fallo simulado a propósito para probar el aviso');
 if (fallos.length) { console.log(`\nFALLAN ${fallos.length}`); process.exit(1); }
 console.log('\nOK: servicios en orden');

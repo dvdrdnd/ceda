@@ -71,9 +71,22 @@ async function pagina(navegador, { externos = false } = {}) {
       (await p.locator('.opcion.ok').count()) === 1 ? bien('marca la respuesta correcta en verde') : mal('no marca la correcta');
       (await p.locator('.porque li').count()) >= 1 ? bien('explica por qué son falsas las otras opciones') : mal('no aparece «Por qué no son las otras»');
       (await p.locator('.porque li.elegida').count()) === 1 ? bien('resalta la opción que eligió el alumno') : mal('no resalta la opción elegida');
+      // Reporte de error: en local se simula el servidor; en línea se comprueba que la API responde (sin enviar nada).
+      if (!enLinea) {
+        let recibido = null;
+        await p.route('**/api/ceda/reporte', async r => { recibido = JSON.parse(r.request().postData()); await r.fulfill({ json: { ok: true }, headers: { 'Access-Control-Allow-Origin': '*' } }); });
+        await p.click('.reporte summary');
+        await p.selectOption('#rep-m', 'confusa');
+        await p.fill('#rep-x', 'prueba automática');
+        await p.click('#form-rep button');
+        await p.waitForFunction(() => document.querySelector('#rep-ok').textContent.length > 0);
+        recibido && recibido.motivo === 'confusa' && recibido.id ? bien('el aviso de error llega al servidor con la pregunta y el motivo') : mal('el aviso de error no se envía bien');
+      }
       await p.click('#sig');
       await p.waitForSelector('.opcion');
       bien('pasa a la siguiente pregunta');
+      const cola = await p.evaluate(() => JSON.parse(localStorage.getItem('ceda-envio-v1') || '[]').length);
+      cola >= 1 ? bien('apunta la respuesta para la estadística anónima') : mal('no apunta la respuesta para la estadística');
       const guardado = await p.evaluate(() => Object.keys(JSON.parse(localStorage.getItem('ceda-es-B-v1')).tarjetas).length);
       guardado >= 1 ? bien('guarda el progreso en el dispositivo') : mal('no guarda el progreso');
       if (p.errores.length) mal('errores de JavaScript en la app: ' + p.errores.join(' | '));
