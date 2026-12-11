@@ -58,6 +58,7 @@ function inicio() {
   const tablaTemas = vistas
     ? `<table><thead><tr><th>${T.tema}</th><th class="num">${T.c_vistas}</th><th class="num">${T.dominio}</th></tr></thead><tbody>${temas.sort((x,y)=>x.m-y.m).map(t=>`<tr class="${t.v&&t.m<60?'flojo':''}"><td>${esc(t.n)}</td><td class="num">${t.v}/${t.total}</td><td class="num">${t.m} %</td></tr>`).join('')}</tbody></table><p class="nota">${T.orden}</p>`
     : `<details><summary>${T.ntemas(temas.length,N)}</summary><ul class="indice">${temas.map(t=>`<li><span>${esc(t.n)}</span><span class="num">${t.total}</span></li>`).join('')}</ul></details>`;
+  const listo = bloqueListo(prob, vistas, N, dias);
   const reglas = E.dobles ? T.r_puntos(E, E.preguntas+E.dobles) : E.puntos_minimos ? T.r_aciertos(E) : T.r_fallos(E);
   vista.innerHTML = `
   <div class="dia">
@@ -65,8 +66,10 @@ function inicio() {
     <span><b>${vistas}</b>${T.vistas(vistas,N)}</span>
     ${prob!=null ? `<span><b>${prob} %</b>${T.aprob}</span>` : ''}
     ${dias!=null && dias>0 ? `<span><b>${dias}</b>${T.dias(dias)}</span>` : ''}
+    ${racha() > 1 ? `<span><b>${racha()}</b>${T.racha}</span>` : ''}
   </div>
   ${hayHoy ? htmlPregunta(true) : `<p class="veredicto">${T.hecho}</p><p class="nota">${T.luego(!pend)}</p>`}
+  ${listo}
   <section class="bloque">
     <h2>${T.simulacro}</h2>
     <p>${reglas} ${T.como}</p>
@@ -89,6 +92,35 @@ function inicio() {
   $('#fecha').onchange = e => { estado.examen = e.target.value || null; guardar(); inicio(); };
 }
 
+// Días seguidos estudiando (hoy cuenta si ya has respondido algo; si no, la racha sigue viva hasta medianoche).
+function racha() {
+  const dias = new Set(estado.historial.map(h => { const d = new Date(h[0]); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; }));
+  const d = new Date(); let n = 0;
+  const clave = x => `${x.getFullYear()}-${String(x.getMonth()+1).padStart(2,'0')}-${String(x.getDate()).padStart(2,'0')}`;
+  if (!dias.has(clave(d))) d.setDate(d.getDate()-1);
+  while (dias.has(clave(d))) { n++; d.setDate(d.getDate()-1); }
+  return n;
+}
+// «¿Estoy listo?»: semáforo con tres condiciones y plan diario hasta la fecha del examen.
+function bloqueListo(prob, vistas, N, dias) {
+  const sims = estado.historial.filter(h => h[1] === 'simulacro').slice(-3);
+  const ultimos2 = sims.slice(-2);
+  const c = [
+    [vistas >= Math.ceil(N*0.8), T.l_cubre(Math.round(vistas/N*100))],
+    [prob != null && prob >= 85, prob == null ? T.l_prob_sin : T.l_prob(prob)],
+    [ultimos2.length === 2 && ultimos2.every(h => h[2] === 1), T.l_sims(ultimos2.filter(h => h[2] === 1).length)],
+  ];
+  const ok = c.filter(x => x[0]).length;
+  const color = ok === 3 ? 'verde' : ok >= 1 && prob != null && prob >= 60 ? 'ambar' : 'rojo';
+  let plan = '';
+  if (dias != null && dias > 0) {
+    const sinVer = N - vistas, porDia = Math.ceil(sinVer / Math.max(1, dias - 2));  // dos últimos días, solo repaso y simulacros
+    plan = sinVer > 0 ? `<p>${T.l_plan(porDia, dias)}</p>${porDia > Premium.nuevasDia() ? `<p class="nota">${T.l_plan_lim(Premium.nuevasDia())}</p>` : ''}`
+                      : `<p>${T.l_plan_rep}</p>`;
+  } else plan = `<p class="nota">${T.l_sin_fecha}</p>`;
+  return `<section class="bloque listo listo-${color}"><h2><i class="luz" aria-hidden="true"></i>${T['l_'+color]}</h2>
+    <ul class="criterios">${c.map(([b, t]) => `<li class="${b?'si':'no'}"><span aria-hidden="true">${b?'✓':'○'}</span> ${t}</li>`).join('')}</ul>${plan}</section>`;
+}
 function prepararRepaso() {
   const pend = pendientes().slice(0, TAM_SESION);
   const nuevas = barajar(banco.preguntas.filter(p=>!estado.tarjetas[p.id])).slice(0, Math.min(nuevasDisponibles(), TAM_SESION - pend.length));

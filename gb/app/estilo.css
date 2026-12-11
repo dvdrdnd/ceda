@@ -131,3 +131,6 @@ main ul,main ol{padding-left:1.2em}main li{padding:3px 0}
 .porque li.elegida{color:var(--mal)}
 .reporte{margin-top:18px}.reporte summary{cursor:pointer;opacity:.8;font-size:15px}
 .reporte form{display:grid;gap:8px;margin-top:10px;max-width:520px}.reporte select,.reporte textarea{font:inherit;padding:8px;border:1px solid var(--linea);border-radius:var(--r);background:var(--fondo);color:var(--tinta)}
+.listo h2{display:flex;align-items:center;gap:10px}.luz{width:14px;height:14px;border-radius:50%;display:inline-block;flex:none}
+.listo-verde .luz{background:#1f8a3b}.listo-ambar .luz{background:#e0a100}.listo-rojo .luz{background:#c8102e}
+.criterios{list-style:none;padding:0;margin:8px 0}.criterios li{margin:4px 0}.criterios li.si span{color:var(--ok);font-weight:700}.criterios li.no{opacity:.85}
