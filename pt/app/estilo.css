@@ -129,3 +129,5 @@ main ul,main ol{padding-left:1.2em}main li{padding:3px 0}
 .porque{margin:12px 0;padding:10px 14px;border-left:3px solid var(--linea)}
 .porque-t{font-weight:700;margin:0 0 6px}.porque ul{margin:0;padding-left:0;list-style:none}.porque li{margin:6px 0}
 .porque li.elegida{color:var(--mal)}
+.reporte{margin-top:18px}.reporte summary{cursor:pointer;opacity:.8;font-size:15px}
+.reporte form{display:grid;gap:8px;margin-top:10px;max-width:520px}.reporte select,.reporte textarea{font:inherit;padding:8px;border:1px solid var(--linea);border-radius:var(--r);background:var(--fondo);color:var(--tinta)}

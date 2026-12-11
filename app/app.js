@@ -118,7 +118,7 @@ function pantallaExamen() {
       <div class="ex-ops" role="radiogroup">${p.opciones.map((o,k)=>{
         const cls = fin ? (k===p.correcta?'ok':(k===m?'mal':'')) : (k===m?'sel':'');
         return `<button class="ex-op ${cls}" role="radio" aria-checked="${k===m}" data-k="${k}" ${fin?'disabled':''}><span class="ex-letra">${LETRAS[k]}</span><span>${esc(o)}</span></button>`;}).join('')}</div>
-      ${fin ? `<div class="ex-expl"><p>${m==null?`<b class="txt-mal">${T.sin}</b> `:''}${esc(p.explicacion)}</p>${porQueNo(p, m, p.opciones.map((_,k)=>k))}<p class="fuente">${cita(p.fuente)}</p></div>` : ''}
+      ${fin ? `<div class="ex-expl"><p>${m==null?`<b class="txt-mal">${T.sin}</b> `:''}${esc(p.explicacion)}</p>${porQueNo(p, m, p.opciones.map((_,k)=>k))}<p class="fuente">${cita(p.fuente)}</p>${htmlReporte(p)}</div>` : ''}
       <div class="ex-nav"><button class="secundario" id="ant" aria-label="${T.ant}" ${s.i===0?'disabled':''}>←</button><button class="secundario" id="sig">${T.sig}</button>${fin ? `<button class="principal" id="salir">${T.volver}</button>` : `<button class="principal" id="finalizar">${T.finalizar}</button>`}</div>
     </div>
   </div>
@@ -131,6 +131,7 @@ function pantallaExamen() {
   if (fin) $('#salir').onclick = () => { document.body.classList.remove('modo-examen'); sesion = null; inicio(); };
   else { $('#abandonar').onclick = () => { clearInterval(s.reloj); document.body.classList.remove('modo-examen'); sesion = null; inicio(); }; }
   if (!fin) $('#finalizar').onclick = () => { corregir(); };
+  if (fin) enlazarReporte(p);
 }
 function corregir() {
   const s = sesion; clearInterval(s.reloj); s.corregido = true;
@@ -138,10 +139,45 @@ function corregir() {
   s.puntos = s.cola.reduce((a,p,k) => a + (s.marcadas[k] === p.correcta ? s.peso[k] : 0), 0);
   s.apto = banco.examen.puntos_minimos ? s.puntos >= banco.examen.puntos_minimos : s.fallos <= banco.examen.fallos_max;
   // Las preguntas del simulacro también alimentan la memoria (falladas = nota 1, acertadas = 3).
+  s.cola.forEach((p,k) => { if (s.marcadas[k] != null) registrar(p, s.marcadas[k]); });
   s.cola.forEach((p,k) => { const bien = s.marcadas[k] === p.correcta; estado.tarjetas[p.id] = FSRS.repasar(estado.tarjetas[p.id], bien?3:1, Date.now(), 0.9, diasHastaExamen()); });
   estado.historial.push([Date.now(), 'simulacro', s.apto?1:0, s.fallos]); guardar();
   s.i = Math.max(0, s.cola.findIndex((p,k) => s.marcadas[k] !== p.correcta)); pantallaExamen();
 }
+// Calidad: estadística anónima de respuestas (contadores por pregunta y opción, sin identificadores) y reportes de errores.
+const API = 'https://ceda-clase.pages.dev/api/ceda';
+const ENVIO = 'ceda-envio-v1';
+function registrar(p, o) {
+  let r; try { r = JSON.parse(localStorage.getItem(ENVIO) || '[]'); } catch (e) { r = []; }
+  r.push([p.id, o]); try { localStorage.setItem(ENVIO, JSON.stringify(r.slice(-200))); } catch (e) {}
+  if (r.length >= 10) enviarRespuestas();
+}
+function enviarRespuestas() {
+  let r; try { r = JSON.parse(localStorage.getItem(ENVIO) || '[]'); } catch (e) { return; }
+  if (!r.length || !navigator.sendBeacon) return;
+  if (navigator.sendBeacon(`${API}/respuestas`, JSON.stringify({pais: PAIS, r: r.slice(0, 60)}))) {
+    try { localStorage.setItem(ENVIO, JSON.stringify(r.slice(60))); } catch (e) {}
+  }
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') enviarRespuestas(); });
+const MOTIVOS = ['respuesta', 'desactualizada', 'confusa', 'imagen', 'otro'];
+function htmlReporte(p) {
+  return `<details class="reporte"><summary>${T.rep_t}</summary>
+    <form id="form-rep"><label for="rep-m">${T.rep_m}</label><select id="rep-m">${MOTIVOS.filter(m => m !== 'imagen' || p.imagen).map((m) => `<option value="${m}">${T['rep_'+m]}</option>`).join('')}</select>
+    <label for="rep-x">${T.rep_x}</label><textarea id="rep-x" maxlength="500" rows="3"></textarea>
+    <button class="secundario" type="submit">${T.rep_env}</button><p class="nota" id="rep-ok" aria-live="polite"></p></form></details>`;
+}
+function enlazarReporte(p) {
+  const f = $('#form-rep'); if (!f) return;
+  f.onsubmit = async ev => {
+    ev.preventDefault(); const ok = $('#rep-ok'); f.querySelector('button').disabled = true;
+    try {
+      const r = await fetch(`${API}/reporte`, {method: 'POST', body: JSON.stringify({pais: PAIS, id: p.id, motivo: $('#rep-m').value, texto: $('#rep-x').value})});
+      ok.textContent = r.ok ? T.rep_gracias : T.rep_error;
+    } catch (e) { ok.textContent = T.rep_error; f.querySelector('button').disabled = false; }
+  };
+}
+
 // Por qué es falsa cada opción incorrecta (campo opcional por_que_no del banco). orden: posición en pantalla -> índice de opción.
 function porQueNo(p, elegida, orden) {
   if (!p.por_que_no) return '';
@@ -182,7 +218,8 @@ function responder(p, o, boton) {
   $('#resultado').innerHTML = `<p class="veredicto ${bien?'txt-ok':'txt-mal'}">${bien?T.bien:T.mal}</p><p>${esc(p.explicacion)}</p>
     ${porQueNo(p, o, sesion.orden)}
     <p class="fuente">${cita(p.fuente)}</p>
-    <button class="principal" id="sig">${T.sig_p}</button>`;
+    <button class="principal" id="sig">${T.sig_p}</button>${htmlReporte(p)}`;
+  enlazarReporte(p); registrar(p, o);
   $('#sig').focus(); $('#sig').onclick = () => { sesion.i++; mostrar(); };
 }
 function finRepaso() {
