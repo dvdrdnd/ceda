@@ -226,11 +226,13 @@ function htmlPregunta(portada) {
   ${p.imagen ? `<figure class="figura"><img src="${p.imagen}" alt="${esc(p.imagen_alt||'')}" width="400" height="400"></figure>` : ''}
   <h2 class="enunciado">${esc(p.enunciado)}</h2>
   <div class="opciones">${sesion.orden.map((o,k)=>`<button class="opcion" data-o="${o}"><span class="letra">${LETRAS[k]}</span><span>${esc(p.opciones[o])}</span></button>`).join('')}</div>
+  <button class="enlace nose" id="nose">${T.nose}</button>
   <div id="resultado" aria-live="polite"></div>`;
 }
 function enlazarOpciones() {
   const p = sesion.cola[sesion.i];
   document.querySelectorAll('.opcion').forEach(b => b.onclick = () => responder(p, +b.dataset.o, b));
+  const n = $('#nose'); if (n) n.onclick = () => responder(p, -1, null);
 }
 function mostrar() {
   if (!sesion.cola[sesion.i]) return finRepaso();
@@ -238,20 +240,28 @@ function mostrar() {
   $('#salir').onclick = inicio;
   enlazarOpciones(); window.scrollTo(0,0);
 }
+// Tiempo de lectura: un acierto rápido es "fácil" según lo largo que sea leer la pregunta (unas 4 palabras por segundo).
+function umbrales(p) {
+  const palabras = (p.enunciado + ' ' + p.opciones.join(' ')).split(/\s+/).length;
+  const rapido = 3 + palabras/4 + (p.imagen ? 2 : 0);
+  return [rapido, rapido*2.5];
+}
+// o = -1: «No lo sé». Cuenta como fallo, pero evita que un acierto por suerte aleje la pregunta semanas.
 function responder(p, o, boton) {
-  const bien = o === p.correcta, seg = (Date.now()-sesion.t0)/1000;
-  const nota = !bien ? 1 : seg < 6 ? 4 : seg < 15 ? 3 : 2;
+  const bien = o === p.correcta, seg = (Date.now()-sesion.t0)/1000, [rapido, normal] = umbrales(p);
+  const nota = !bien ? 1 : seg < rapido ? 4 : seg < normal ? 3 : 2;
   if (!estado.tarjetas[p.id]) estado.nuevasHoy.n++;
   estado.tarjetas[p.id] = FSRS.repasar(estado.tarjetas[p.id], nota, Date.now(), 0.9, diasHastaExamen());
   estado.historial.push([Date.now(), p.id, bien?1:0]); guardar();
   if (bien) sesion.aciertos++; else sesion.cola.push(p);   // las falladas vuelven al final de la sesión
   document.querySelectorAll('.opcion').forEach(b => { b.disabled = true; if (+b.dataset.o === p.correcta) b.classList.add('ok'); });
-  if (!bien) boton.classList.add('mal');
-  $('#resultado').innerHTML = `<p class="veredicto ${bien?'txt-ok':'txt-mal'}">${bien?T.bien:T.mal}</p><p>${esc(p.explicacion)}</p>
+  if (boton && !bien) boton.classList.add('mal');
+  const nb = $('#nose'); if (nb) nb.remove();
+  $('#resultado').innerHTML = `<p class="veredicto ${bien?'txt-ok':'txt-mal'}">${bien?T.bien:o<0?T.nose_r:T.mal}</p><p>${esc(p.explicacion)}</p>
     ${porQueNo(p, o, sesion.orden)}
     <p class="fuente">${cita(p.fuente)}</p>
     <button class="principal" id="sig">${T.sig_p}</button>${htmlReporte(p)}`;
-  enlazarReporte(p); registrar(p, o);
+  enlazarReporte(p); if (o >= 0) registrar(p, o);
   $('#sig').focus(); $('#sig').onclick = () => { sesion.i++; mostrar(); };
 }
 function finRepaso() {

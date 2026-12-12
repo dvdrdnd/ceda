@@ -135,6 +135,8 @@ main ul,main ol{padding-left:1.2em}main li{padding:3px 0}
 .listo-verde .luz{background:#1f8a3b}.listo-ambar .luz{background:#e0a100}.listo-rojo .luz{background:#c8102e}
 .criterios{list-style:none;padding:0;margin:8px 0}.criterios li{margin:4px 0}.criterios li.si span{color:var(--ok);font-weight:700}.criterios li.no{opacity:.85}
 
+.nose{display:block;margin:10px auto 0;min-height:44px;padding:0 16px}
+
 h1.enunciado{font-size:clamp(23px,4.4vw,28px);letter-spacing:0;margin-top:12px}
 
 /* portada de país tipo app (12-dic): banda azul de señal a sangre, la pregunta de ejemplo dentro de un móvil, carril discontinuo */
