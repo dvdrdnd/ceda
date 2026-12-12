@@ -275,13 +275,17 @@ fetch('banco.json').then(r=>r.json()).then(b => {
   banco = b;
   $('#actualizado').textContent = T.revisadas(new Date(b.actualizado+'T12:00').toLocaleDateString(T.locale,{day:'numeric',month:'long',year:'numeric'}));
   inicio();
-  const antes = window.Cuentas ? [Premium.activo(), Cuentas.conectado()] : null;
-  // La sesión puede llegar en el fragmento al volver de Google: la compra se comprueba cuando el servicio de cuentas está listo.
-  if (window.Cuentas) Cuentas.configurar({
+  // cuentas.js llega sin bloquear la página. La sesión puede venir en el fragmento al volver de Google:
+  // la compra se comprueba cuando el servicio de cuentas está listo y se repinta si algo cambió.
+  const haySesion = () => { try { return !!localStorage.getItem('cuentas-token'); } catch (e) { return false; } };
+  const antes = [Premium.activo(), !!window.Cuentas, haySesion()];
+  const conCuentas = () => Cuentas.configurar({
     app: 'ceda', claves: [CLAVE], fusionar: {[CLAVE]: Cuentas.fusionarRepaso},
     alCambiar: () => { try { estado = JSON.parse(localStorage.getItem(CLAVE) || VACIO); } catch (e) {} Premium.comprobar(true).finally(inicio); },
   }).then(async () => {
     await Premium.comprobar();
-    if ((antes[0] !== Premium.activo() || antes[1] !== Cuentas.conectado()) && (!sesion || sesion.modo !== 'examen')) inicio();
+    if ((antes[0] !== Premium.activo() || !antes[1] || antes[2] !== haySesion()) && (!sesion || sesion.modo !== 'examen')) inicio();
   }).catch(() => {});
+  if (window.Cuentas) conCuentas();
+  else { const s = document.getElementById('cuentas-js'); if (s) s.addEventListener('load', conCuentas, {once: true}); }
 });

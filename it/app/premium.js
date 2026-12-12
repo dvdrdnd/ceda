@@ -8,8 +8,9 @@ const Premium = (() => {
   const K = 'ceda-premium-v1';
   let p; try { p = JSON.parse(localStorage.getItem(K) || '{}'); } catch (e) { p = {}; }
   const guardarP = () => { try { localStorage.setItem(K, JSON.stringify(p)); } catch (e) {} };
-  const conectado = () => !!(window.Cuentas && Cuentas.conectado());
-  const correo = () => { try { return (Cuentas.cuenta() || {}).email || ''; } catch (e) { return ''; } };
+  // cuentas.js se carga sin bloquear: mientras llega (o sin conexión) basta con que haya sesión guardada.
+  const conectado = () => window.Cuentas ? Cuentas.conectado() : (() => { try { return !!localStorage.getItem('cuentas-token'); } catch (e) { return false; } })();
+  const correo = () => { try { return ((window.Cuentas ? Cuentas.cuenta() : JSON.parse(localStorage.getItem('cuentas-cuenta'))) || {}).email || ''; } catch (e) { return ''; } };
   // Activo solo con la cuenta iniciada; sin conexión se mantiene 14 días desde la última comprobación.
   const activo = () => !PRODUCTO || (conectado() && p.valida === true && !p.clave && Date.now() - (p.comprobada || 0) < 14 * 86400000);
   async function consultar() {
@@ -29,7 +30,7 @@ const Premium = (() => {
     contarSimulacro() { if (estado.simHoy?.dia !== hoy()) estado.simHoy = {dia: hoy(), n: 0}; estado.simHoy.n++; guardar(); },
     // Revisa la compra como mucho una vez al día (o cada vez que la app vuelve tras ir a pagar).
     async comprobar(forzar) {
-      if (!PRODUCTO || !conectado()) return;
+      if (!PRODUCTO || !window.Cuentas || !conectado()) return;
       if (!forzar && p.valida !== undefined && !p.clave && Date.now() - (p.comprobada || 0) < 86400000) return;
       try { await consultar(); } catch (e) {}
     },
