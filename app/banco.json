@@ -8,7 +8,7 @@
   "fallos_max": 3,
   "opciones": 3
  },
- "actualizado": "2026-12-11",
+ "actualizado": "2026-12-13",
  "normas": [
   {
    "id": "BOE-A-2003-23514",
@@ -7856,6 +7856,1410 @@
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a167"
    },
    "imagen": "img/situaciones/linea-mixta.svg"
+  },
+  {
+   "id": "es-lote8-001",
+   "tema": "senales",
+   "enunciado": "¿De qué le avisa esta señal triangular con un aspa?",
+   "opciones": [
+    "De un paso a nivel sin barreras",
+    "De una intersección en la que rige la prioridad de la derecha",
+    "De una intersección en la que usted tiene prioridad"
+   ],
+   "correcta": 1,
+   "explicacion": "La P-2 avisa de una intersección en la que se aplica la regla general: ceder el paso a los vehículos que vienen por la derecha.",
+   "por_que_no": [
+    "El paso a nivel sin barreras se anuncia con una locomotora (P-8) o con la cruz de San Andrés (P-11), que no va dentro de un triángulo.",
+    null,
+    "Si tuviera prioridad, la señal mostraría un trazo grueso para su vía (P-1)."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con un aspa negra",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-2.svg"
+  },
+  {
+   "id": "es-lote8-002",
+   "tema": "pasos",
+   "enunciado": "¿Qué le anuncia esta señal?",
+   "opciones": [
+    "Una zona de obras con vallas",
+    "Un paso a nivel sin barreras",
+    "Un paso a nivel con barreras o semibarreras"
+   ],
+   "correcta": 2,
+   "explicacion": "La P-7 avisa de un paso a nivel provisto de barreras o semibarreras.",
+   "por_que_no": [
+    "Las obras tienen su propio pictograma, una persona trabajando (P-18).",
+    "El paso a nivel sin barreras se anuncia con una locomotora (P-8).",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con el dibujo de una valla",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-7.svg"
+  },
+  {
+   "id": "es-lote8-003",
+   "tema": "pasos",
+   "enunciado": "La señal muestra una locomotora. ¿Qué indica?",
+   "opciones": [
+    "Un paso a nivel con barreras",
+    "Una estación de ferrocarril cercana",
+    "Un paso a nivel sin barreras"
+   ],
+   "correcta": 2,
+   "explicacion": "La P-8 avisa de la proximidad de un paso a nivel sin barreras ni semibarreras. Extreme la precaución y asegúrese de que no viene ningún tren.",
+   "por_que_no": [
+    "Con barreras, el triángulo lleva el dibujo de una valla (P-7).",
+    "Las señales triangulares avisan de peligros en la vía, no de servicios como una estación.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con el dibujo de una locomotora",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-8.svg"
+  },
+  {
+   "id": "es-lote8-004",
+   "tema": "pasos",
+   "enunciado": "Ve este panel rectangular con tres franjas rojas a la derecha de la vía. ¿Qué indica?",
+   "opciones": [
+    "Que se acerca a un paso a nivel, puente móvil o muelle, y es el panel más alejado",
+    "Que debe detenerse antes de él",
+    "Que el paso está a menos de 50 metros"
+   ],
+   "correcta": 0,
+   "explicacion": "Los paneles P-9 a, b y c (tres, dos y una franja) se colocan en el lado derecho, a distancias decrecientes antes de un paso a nivel, puente móvil o muelle.",
+   "por_que_no": [
+    null,
+    "Es un panel de aproximación: le avisa con antelación, no le obliga a detenerse.",
+    "Las tres franjas marcan el panel más lejano; el de una franja (P-9c) es el más cercano."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Panel rectangular blanco vertical con tres franjas rojas en diagonal",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-9a.svg"
+  },
+  {
+   "id": "es-lote8-005",
+   "tema": "pasos",
+   "enunciado": "Tras ver paneles con tres y dos franjas, aparece este con una sola. ¿Qué significa?",
+   "opciones": [
+    "Que el paso a nivel, puente móvil o muelle está ya muy cerca",
+    "Que el peligro ha terminado",
+    "Que el paso tiene una sola vía"
+   ],
+   "correcta": 0,
+   "explicacion": "El panel P-9c, con una franja, es el último de la serie de aproximación y el más próximo al paso.",
+   "por_que_no": [
+    null,
+    "Las franjas disminuyen a medida que se acerca; una sola franja es el último aviso antes del peligro.",
+    "El número de franjas indica la distancia, no el número de vías."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Panel rectangular blanco vertical con una franja roja en diagonal",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-9c.svg"
+  },
+  {
+   "id": "es-lote8-006",
+   "tema": "pasos",
+   "enunciado": "¿Dónde se coloca esta señal en forma de aspa blanca con borde rojo?",
+   "opciones": [
+    "En la entrada de una zona de obras",
+    "En un cruce con prioridad de la derecha",
+    "Justo en un paso a nivel sin barreras"
+   ],
+   "correcta": 2,
+   "explicacion": "La P-11, «cruz de San Andrés», indica la situación de un paso a nivel sin barreras. Si es doble (P-11a), el paso tiene más de una vía.",
+   "por_que_no": [
+    "Las obras se anuncian con una señal triangular con una persona trabajando.",
+    "El cruce con prioridad de la derecha es la P-2, un aspa negra dentro de un triángulo.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Aspa blanca con borde rojo, sin triángulo",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-11.svg"
+  },
+  {
+   "id": "es-lote8-007",
+   "tema": "pasos",
+   "enunciado": "La cruz de San Andrés aparece doble. ¿Qué le indica?",
+   "opciones": [
+    "Que hay dos pasos a nivel seguidos a 1 km",
+    "Que el paso a nivel sin barreras tiene más de una vía",
+    "Que el paso tiene barreras dobles"
+   ],
+   "correcta": 1,
+   "explicacion": "La P-11a señala un paso a nivel sin barreras de más de una vía: después de pasar un tren puede venir otro por la otra vía.",
+   "por_que_no": [
+    "No indica distancia: indica que el paso tiene más de una vía, y puede venir un tren tras otro.",
+    null,
+    "La cruz de San Andrés se usa justo en pasos sin barreras."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Dos aspas blancas con borde rojo, una encima de otra",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-11a.svg"
+  },
+  {
+   "id": "es-lote8-008",
+   "tema": "senales",
+   "enunciado": "¿Qué le advierte esta señal?",
+   "opciones": [
+    "Una curva peligrosa hacia la derecha",
+    "Una intersección con una vía a la derecha",
+    "Varias curvas peligrosas seguidas"
+   ],
+   "correcta": 0,
+   "explicacion": "La P-13a avisa de una curva peligrosa hacia la derecha por su radio, visibilidad o peralte. Adapte la velocidad antes de entrar.",
+   "por_que_no": [
+    null,
+    "Una intersección se dibuja con un cruce de trazos, no con una curva.",
+    "Varias curvas seguidas se dibujan con una línea ondulada (P-14)."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con una línea que gira a la derecha",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-13a.svg"
+  },
+  {
+   "id": "es-lote8-009",
+   "tema": "senales",
+   "enunciado": "La línea dentro del triángulo gira a la izquierda. ¿Qué anuncia?",
+   "opciones": [
+    "Una curva peligrosa hacia la izquierda",
+    "Que es obligatorio girar a la izquierda",
+    "Un estrechamiento de la calzada por la izquierda"
+   ],
+   "correcta": 0,
+   "explicacion": "La P-13b avisa de una curva peligrosa hacia la izquierda.",
+   "por_que_no": [
+    null,
+    "Las obligaciones van en señales redondas azules; esta es triangular y solo advierte.",
+    "El estrechamiento se dibuja con dos líneas que se acercan (P-17)."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con una línea que gira a la izquierda",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-13b.svg"
+  },
+  {
+   "id": "es-lote8-010",
+   "tema": "senales",
+   "enunciado": "¿Qué le anuncia la línea ondulada dentro del triángulo?",
+   "opciones": [
+    "Varias curvas peligrosas seguidas, la primera hacia la derecha",
+    "Un pavimento deslizante",
+    "Una sola curva peligrosa hacia la izquierda"
+   ],
+   "correcta": 0,
+   "explicacion": "La P-14a avisa de una sucesión de curvas próximas entre sí, la primera hacia la derecha (la P-14b, hacia la izquierda).",
+   "por_que_no": [
+    null,
+    "El pavimento deslizante se dibuja con un coche y huellas de derrape.",
+    "Una sola curva se dibuja con una línea que gira una vez (P-13)."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con una línea ondulada",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-14a.svg"
+  },
+  {
+   "id": "es-lote8-011",
+   "tema": "senales",
+   "enunciado": "¿De qué le avisa esta señal con varias jorobas?",
+   "opciones": [
+    "De un único resalto para reducir la velocidad",
+    "De un perfil irregular de la calzada",
+    "De la proximidad de un puerto de montaña"
+   ],
+   "correcta": 1,
+   "explicacion": "La P-15 avisa de un tramo de vía con badenes, resaltos o baches que afectan a su perfil.",
+   "por_que_no": [
+    "Un solo resalto se dibuja con una sola joroba (P-15a).",
+    null,
+    "Los puertos no tienen esta señal; las pendientes se avisan con la P-16."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con tres jorobas negras",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-15.svg"
+  },
+  {
+   "id": "es-lote8-012",
+   "tema": "senales",
+   "enunciado": "Ve esta señal con una sola joroba. ¿Qué hay más adelante?",
+   "opciones": [
+    "Un cambio de rasante sin visibilidad",
+    "Un tramo con perfil irregular",
+    "Un resalto en la calzada"
+   ],
+   "correcta": 2,
+   "explicacion": "La P-15a avisa de un resalto (elevación en la calzada, por ejemplo para calmar el tráfico). Reduzca la velocidad.",
+   "por_que_no": [
+    "El cambio de rasante no tiene este pictograma: aquí se avisa de un resalto físico en el pavimento.",
+    "El perfil irregular se dibuja con varias jorobas (P-15).",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con una joroba negra",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-15a.svg"
+  },
+  {
+   "id": "es-lote8-013",
+   "tema": "senales",
+   "enunciado": "La señal muestra una rampa que baja hacia la derecha con «10 %». ¿Qué indica?",
+   "opciones": [
+    "Una subida con fuerte pendiente",
+    "Una bajada con fuerte pendiente del 10 %",
+    "Que el 10 % de la vía está en obras"
+   ],
+   "correcta": 1,
+   "explicacion": "La P-16a avisa de un tramo de vía con fuerte pendiente descendente. Use una marcha corta para frenar con el motor.",
+   "por_que_no": [
+    "En la subida (P-16b) la rampa sube en el sentido de la marcha.",
+    null,
+    "La cifra indica la inclinación: 10 metros de desnivel por cada 100 de recorrido."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con una rampa negra que desciende y la cifra 10 %",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-16a.svg"
+  },
+  {
+   "id": "es-lote8-014",
+   "tema": "senales",
+   "enunciado": "¿Qué le advierte la señal con una rampa que sube y «10 %»?",
+   "opciones": [
+    "Una bajada con fuerte pendiente",
+    "Una subida con fuerte pendiente del 10 %",
+    "Que la velocidad máxima es 10 km/h"
+   ],
+   "correcta": 1,
+   "explicacion": "La P-16b avisa de un tramo de vía con fuerte pendiente ascendente.",
+   "por_que_no": [
+    "En la bajada (P-16a) la rampa desciende en el sentido de la marcha.",
+    null,
+    "Las velocidades máximas van en señales redondas con borde rojo."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con una rampa negra que asciende y la cifra 10 %",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-16b.svg"
+  },
+  {
+   "id": "es-lote8-015",
+   "tema": "senales",
+   "enunciado": "Dos líneas se acercan entre sí dentro del triángulo. ¿Qué indica?",
+   "opciones": [
+    "Un paso estrecho con prioridad para usted",
+    "Que se acaba la autovía",
+    "Un estrechamiento de la calzada por ambos lados"
+   ],
+   "correcta": 2,
+   "explicacion": "La P-17 avisa de un estrechamiento de la calzada por ambos lados. Las variantes P-17a y P-17b indican estrechamiento por la derecha o por la izquierda.",
+   "por_que_no": [
+    "La prioridad en un paso estrecho se indica con las señales de prioridad respecto al sentido contrario (R-5 y R-6), que llevan dos flechas.",
+    "El fin de autovía es una señal cuadrada azul.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con dos líneas verticales que se acercan",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-17.svg"
+  },
+  {
+   "id": "es-lote8-016",
+   "tema": "senales",
+   "enunciado": "Solo la línea de la derecha se acerca a la otra. ¿Qué le anuncia?",
+   "opciones": [
+    "Un estrechamiento por la izquierda",
+    "Una incorporación de tráfico por la derecha",
+    "Un estrechamiento de la calzada por la derecha"
+   ],
+   "correcta": 2,
+   "explicacion": "La P-17a avisa de un estrechamiento de calzada por el lado derecho.",
+   "por_que_no": [
+    "En la P-17b es la línea de la izquierda la que se desplaza.",
+    "Las incorporaciones se avisan con señales de intersección, no de estrechamiento.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con dos líneas: la de la derecha se acerca a la de la izquierda",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-17a.svg"
+  },
+  {
+   "id": "es-lote8-017",
+   "tema": "peatones",
+   "enunciado": "¿Qué le advierte la señal triangular con una persona caminando?",
+   "opciones": [
+    "Que hay un paso de peatones justo aquí",
+    "Que puede haber peatones en la vía, por ejemplo por un paso de peatones",
+    "Que los peatones no pueden pasar"
+   ],
+   "correcta": 1,
+   "explicacion": "La P-20 avisa de un lugar frecuentado por peatones o de un paso de peatones más adelante.",
+   "por_que_no": [
+    "La situación exacta del paso de peatones se indica con la señal cuadrada azul S-13.",
+    null,
+    "La prohibición de peatones es redonda con borde rojo (R-116)."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con una persona caminando",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-20.svg"
+  },
+  {
+   "id": "es-lote8-018",
+   "tema": "peatones",
+   "enunciado": "Ve esta señal con dos figuras, una más pequeña. ¿Qué debe esperar?",
+   "opciones": [
+    "Un paso de peatones con semáforo",
+    "Una zona residencial donde los niños pueden jugar en la calzada",
+    "Que haya niños cerca, por ejemplo a la salida de un colegio o un parque"
+   ],
+   "correcta": 2,
+   "explicacion": "La P-21 avisa de la proximidad de un lugar frecuentado por niños, como escuelas, zonas de juego o campamentos.",
+   "por_que_no": [
+    "Los semáforos se anuncian con la P-3, que lleva un semáforo dibujado.",
+    "La calle residencial es una señal cuadrada (S-28) de indicación, no un triángulo de peligro.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con dos figuras humanas, una más pequeña",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-21.svg"
+  },
+  {
+   "id": "es-lote8-019",
+   "tema": "peatones",
+   "enunciado": "¿Qué le advierte la señal triangular con una bicicleta?",
+   "opciones": [
+    "Que empieza un carril reservado para bicicletas",
+    "Que ciclistas pueden salir a la vía o cruzarla",
+    "Que las bicicletas no pueden circular"
+   ],
+   "correcta": 1,
+   "explicacion": "La P-22 avisa de que en ese punto ciclistas pueden salir a la vía o cruzarla con frecuencia.",
+   "por_que_no": [
+    "La vía ciclista se indica con una señal redonda azul con una bicicleta (R-407a).",
+    null,
+    "La prohibición de ciclos es una señal redonda con borde rojo (R-114)."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con una bicicleta",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-22.svg"
+  },
+  {
+   "id": "es-lote8-020",
+   "tema": "senales",
+   "enunciado": "¿Qué le indica el triángulo con una flecha hacia arriba y otra hacia abajo?",
+   "opciones": [
+    "Que empieza un tramo con circulación en los dos sentidos",
+    "Que puede usar los dos carriles para adelantar",
+    "Que se acerca a una glorieta"
+   ],
+   "correcta": 0,
+   "explicacion": "La P-25 avisa de que va a entrar en un tramo de doble sentido después de circular por una calzada de sentido único o con separación.",
+   "por_que_no": [
+    null,
+    "Avisa justo de lo contrario: va a encontrarse vehículos de frente.",
+    "La glorieta se avisa con tres flechas en círculo (P-4)."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con dos flechas: una hacia arriba y otra hacia abajo",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-25.svg"
+  },
+  {
+   "id": "es-lote8-021",
+   "tema": "senales",
+   "enunciado": "La señal muestra un escalón al borde de la calzada. ¿De qué le avisa?",
+   "opciones": [
+    "De un resalto en el centro de la calzada",
+    "De un desnivel lateral peligroso en el borde de la calzada",
+    "De que el arcén está cerrado"
+   ],
+   "correcta": 1,
+   "explicacion": "La P-30, «Escalón lateral», avisa de un desnivel en uno de los bordes de la calzada. No se acerque al borde.",
+   "por_que_no": [
+    "El resalto se dibuja con una joroba (P-15a).",
+    null,
+    "Esta señal avisa del desnivel, no de cierres de carril."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con el dibujo de un escalón al lado de la calzada",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-30.svg"
+  },
+  {
+   "id": "es-lote8-022",
+   "tema": "senales",
+   "enunciado": "¿Qué significa el signo de exclamación dentro del triángulo?",
+   "opciones": [
+    "Un peligro distinto de los demás, que puede ir explicado en un panel debajo",
+    "Que está prohibido todo",
+    "Que hay un accidente reciente"
+   ],
+   "correcta": 0,
+   "explicacion": "La P-50, «Otros peligros», avisa de un peligro distinto de los que anuncian las demás señales; a menudo lleva un panel que lo precisa.",
+   "por_que_no": [
+    null,
+    "Las prohibiciones son redondas con borde rojo; esta señal solo advierte.",
+    "Puede tratarse de cualquier peligro no recogido en las otras señales, no solo de un accidente."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal triangular de peligro con un signo de exclamación",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 149,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a149"
+   },
+   "imagen": "img/senales/P-50.svg"
+  },
+  {
+   "id": "es-lote8-023",
+   "tema": "peatones",
+   "enunciado": "¿Qué prohíbe esta señal redonda con borde rojo y una bicicleta?",
+   "opciones": [
+    "La entrada a ciclomotores",
+    "La entrada a ciclos",
+    "Adelantar a ciclistas"
+   ],
+   "correcta": 1,
+   "explicacion": "La R-114 prohíbe el acceso a ciclos (bicicletas y similares).",
+   "por_que_no": [
+    "Los ciclomotores tienen su propia señal de entrada prohibida, con una moto dibujada.",
+    null,
+    "No hay una señal de prohibición de adelantar ciclistas: aquí se prohíbe el acceso de ciclos."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco con borde rojo y una bicicleta",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 152,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a152"
+   },
+   "imagen": "img/senales/R-114.svg"
+  },
+  {
+   "id": "es-lote8-024",
+   "tema": "peatones",
+   "enunciado": "Ve esta señal al comienzo de un túnel. ¿A quién prohíbe el paso?",
+   "opciones": [
+    "A los vehículos lentos",
+    "A los peatones",
+    "A nadie: avisa de que hay peatones"
+   ],
+   "correcta": 1,
+   "explicacion": "La R-116 prohíbe el acceso a peatones.",
+   "por_que_no": [
+    "La silueta es de una persona caminando: afecta solo a peatones.",
+    null,
+    "Avisar de peatones lo hace la P-20, un triángulo. El disco con borde rojo prohíbe."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco con borde rojo y una persona caminando",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 152,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a152"
+   },
+   "imagen": "img/senales/R-116.svg"
+  },
+  {
+   "id": "es-lote8-025",
+   "tema": "senales",
+   "enunciado": "Llega a un peaje con esta señal. ¿Qué debe hacer?",
+   "opciones": [
+    "Reducir la velocidad y seguir si no hay cola",
+    "Nada, solo informa de que hay un peaje",
+    "Detenerse junto a la señal y no seguir hasta cumplir lo que indica"
+   ],
+   "correcta": 2,
+   "explicacion": "La R-200 indica que hay que detenerse en el lugar donde se encuentra (peaje, aduana, control) y no continuar hasta haber cumplido lo que dice.",
+   "por_que_no": [
+    "Esta señal prohíbe pasar sin detenerse, aunque no haya nadie.",
+    "Es una señal redonda con borde rojo, de reglamentación: obliga.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco con borde rojo, una barra roja horizontal y las palabras PEAJE y STOP",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 153,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a153"
+   },
+   "imagen": "img/senales/R-200.svg"
+  },
+  {
+   "id": "es-lote8-026",
+   "tema": "senales",
+   "enunciado": "¿Qué prohíbe esta señal?",
+   "opciones": [
+    "Usar el teléfono móvil",
+    "Circular con la radio alta",
+    "Usar el claxon, salvo para evitar un accidente"
+   ],
+   "correcta": 2,
+   "explicacion": "La R-310 prohíbe las advertencias acústicas (claxon), salvo para evitar un accidente.",
+   "por_que_no": [
+    "El dibujo es una bocina, no un teléfono.",
+    "La señal se refiere a las señales acústicas del vehículo, no a la radio.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco con borde rojo, una bocina negra y una barra roja",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 154,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a154"
+   },
+   "imagen": "img/senales/R-310.svg"
+  },
+  {
+   "id": "es-lote8-027",
+   "tema": "senales",
+   "enunciado": "¿Qué le obliga a hacer esta señal redonda azul con una flecha a la izquierda?",
+   "opciones": [
+    "Seguir en el sentido de la flecha, hacia la izquierda",
+    "Ceder el paso a los de la izquierda",
+    "Nada: le recomienda girar"
+   ],
+   "correcta": 0,
+   "explicacion": "La R-400 c es una señal de sentido obligatorio: hay que seguir la dirección y el sentido de la flecha.",
+   "por_que_no": [
+    null,
+    "Ceder el paso se indica con el triángulo invertido (R-1).",
+    "Las señales redondas azules obligan, no recomiendan."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco azul con una flecha blanca hacia la izquierda",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 155,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a155"
+   },
+   "imagen": "img/senales/R-400c.svg"
+  },
+  {
+   "id": "es-lote8-028",
+   "tema": "senales",
+   "enunciado": "Con esta señal, ¿qué puede hacer en la próxima intersección?",
+   "opciones": [
+    "Seguir de frente o girar a la derecha",
+    "Solo girar a la derecha",
+    "Girar en cualquier dirección"
+   ],
+   "correcta": 0,
+   "explicacion": "La R-400 d obliga a seguir de frente o a girar a la derecha.",
+   "por_que_no": [
+    null,
+    "La flecha también sigue de frente: tiene dos opciones.",
+    "Solo puede hacer los movimientos que marcan las flechas; girar a la izquierda no está permitido."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco azul con una flecha blanca hacia arriba que tiene un ramal hacia la derecha",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 155,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a155"
+   },
+   "imagen": "img/senales/R-400d.svg"
+  },
+  {
+   "id": "es-lote8-029",
+   "tema": "senales",
+   "enunciado": "Con esta señal, ¿puede girar a la derecha?",
+   "opciones": [
+    "Sí, si no viene nadie",
+    "Sí, porque la flecha sigue de frente",
+    "No: solo puede seguir de frente o girar a la izquierda"
+   ],
+   "correcta": 2,
+   "explicacion": "La R-400 e obliga a seguir de frente o a girar a la izquierda.",
+   "por_que_no": [
+    "La obligación de la señal no depende del tráfico.",
+    "Seguir de frente no incluye girar a la derecha: la flecha tiene ramal a la izquierda, no a la derecha.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco azul con una flecha blanca hacia arriba que tiene un ramal hacia la izquierda",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 155,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a155"
+   },
+   "imagen": "img/senales/R-400e.svg"
+  },
+  {
+   "id": "es-lote8-030",
+   "tema": "senales",
+   "enunciado": "Hay una isleta delante con esta señal. ¿Por dónde debe pasar?",
+   "opciones": [
+    "Por la derecha de la isleta",
+    "Por cualquiera de los dos lados",
+    "Por la izquierda de la isleta"
+   ],
+   "correcta": 2,
+   "explicacion": "La R-401 b obliga a pasar por el lado izquierdo del obstáculo o refugio, como marca la flecha.",
+   "por_que_no": [
+    "Si hubiera que pasar por la derecha, la flecha apuntaría hacia abajo a la derecha (R-401a).",
+    "Por ambos lados lo indica la R-401c, con dos flechas.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco azul con una flecha blanca en diagonal hacia abajo a la izquierda",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 155,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a155"
+   },
+   "imagen": "img/senales/R-401b.svg"
+  },
+  {
+   "id": "es-lote8-031",
+   "tema": "senales",
+   "enunciado": "Esta señal está sobre una isleta. ¿Por dónde puede pasar?",
+   "opciones": [
+    "Solo por la derecha",
+    "Por cualquiera de los dos lados de la isleta",
+    "Por ninguno: debe detenerse"
+   ],
+   "correcta": 1,
+   "explicacion": "La R-401 c indica que se puede pasar por ambos lados del refugio o isleta.",
+   "por_que_no": [
+    "La señal tiene flechas hacia ambos lados.",
+    null,
+    "Es una señal de paso obligatorio, no de detención."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco azul con dos flechas blancas que se separan hacia abajo a ambos lados",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 155,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a155"
+   },
+   "imagen": "img/senales/R-401c.svg"
+  },
+  {
+   "id": "es-lote8-032",
+   "tema": "peatones",
+   "enunciado": "¿Qué indica la señal redonda azul con una bicicleta blanca?",
+   "opciones": [
+    "Que está prohibida la entrada a bicicletas",
+    "Que puede haber ciclistas cruzando",
+    "Que es una vía reservada para ciclos (vía ciclista)"
+   ],
+   "correcta": 2,
+   "explicacion": "La R-407 a indica una vía reservada a ciclos: los demás vehículos no pueden circular por ella.",
+   "por_que_no": [
+    "La prohibición tiene borde rojo y fondo blanco (R-114).",
+    "El aviso de ciclistas es triangular (P-22).",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco azul con una bicicleta blanca",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 155,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a155"
+   },
+   "imagen": "img/senales/R-407a.svg"
+  },
+  {
+   "id": "es-lote8-033",
+   "tema": "peatones",
+   "enunciado": "La señal redonda azul muestra una persona caminando. ¿Puede circular por ahí con su coche?",
+   "opciones": [
+    "Sí, despacio y cediendo el paso",
+    "No: es un camino reservado para peatones",
+    "Sí, porque solo avisa de peatones"
+   ],
+   "correcta": 1,
+   "explicacion": "La R-410 indica un camino reservado para peatones.",
+   "por_que_no": [
+    "Las señales azules redondas reservan la vía: solo pueden usarla los peatones.",
+    null,
+    "El aviso de peatones es triangular (P-20); esta señal obliga."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Disco azul con una persona caminando en blanco",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 155,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a155"
+   },
+   "imagen": "img/senales/R-410.svg"
+  },
+  {
+   "id": "es-lote8-034",
+   "tema": "autopistas",
+   "enunciado": "¿Qué le indica esta señal cuadrada azul con una carretera y un puente?",
+   "opciones": [
+    "El principio de una autopista y sus normas",
+    "Que hay un paso superior más adelante",
+    "El final de una autopista"
+   ],
+   "correcta": 0,
+   "explicacion": "La S-1 indica el principio de una autopista: rigen sus normas especiales de circulación.",
+   "por_que_no": [
+    null,
+    "El pictograma representa una autopista, no un aviso de puente.",
+    "El fin de autopista (S-2) lleva el mismo dibujo cruzado por una franja roja."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal cuadrada azul con el dibujo de una calzada con un puente encima",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 159,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a159"
+   },
+   "imagen": "img/senales/S-1.svg"
+  },
+  {
+   "id": "es-lote8-035",
+   "tema": "pasos",
+   "enunciado": "¿Qué le indica esta señal cuadrada azul con forma de arco?",
+   "opciones": [
+    "Una zona de estacionamiento cubierto",
+    "El fin de un túnel",
+    "El principio de un túnel, donde rigen sus normas"
+   ],
+   "correcta": 2,
+   "explicacion": "La S-5 indica el principio y, en su caso, el nombre de un túnel. Dentro hay que llevar el alumbrado encendido.",
+   "por_que_no": [
+    "El estacionamiento se indica con una P.",
+    "Indica el comienzo del túnel; dentro hay normas especiales de luces, distancias y adelantamiento.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal cuadrada azul con un arco blanco en forma de boca de túnel",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 159,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a159"
+   },
+   "imagen": "img/senales/S-5.svg"
+  },
+  {
+   "id": "es-lote8-036",
+   "tema": "senales",
+   "enunciado": "La señal cuadrada azul muestra una T con la barra superior roja. ¿Qué indica?",
+   "opciones": [
+    "Que hay una intersección en T con prioridad",
+    "Que es obligatorio girar",
+    "Que la calzada no tiene salida"
+   ],
+   "correcta": 2,
+   "explicacion": "La S-15 a indica que la calzada a la que se va a entrar no tiene salida.",
+   "por_que_no": [
+    "Las intersecciones con prioridad se avisan con señales triangulares (P-1).",
+    "Las obligaciones son redondas azules; esta señal informa.",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal cuadrada azul con una línea vertical blanca que termina en una barra roja",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 159,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a159"
+   },
+   "imagen": "img/senales/S-15a.svg"
+  },
+  {
+   "id": "es-lote8-037",
+   "tema": "parada",
+   "enunciado": "¿Qué le indica la señal cuadrada azul con una P blanca?",
+   "opciones": [
+    "Que es obligatorio estacionar",
+    "Un aparcamiento solo para taxis",
+    "Un lugar donde se permite estacionar"
+   ],
+   "correcta": 2,
+   "explicacion": "La S-17 indica un emplazamiento donde está autorizado el estacionamiento; puede llevar panel con limitaciones.",
+   "por_que_no": [
+    "Las señales cuadradas azules informan: no obligan a estacionar.",
+    "Los taxis tienen su propia señal con la palabra TAXI (S-18).",
+    null
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal cuadrada azul con una letra P blanca",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 159,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a159"
+   },
+   "imagen": "img/senales/S-17.svg"
+  },
+  {
+   "id": "es-lote8-038",
+   "tema": "parada",
+   "enunciado": "Hay un hueco libre junto a esta señal. ¿Puede estacionar su coche particular?",
+   "opciones": [
+    "Sí, unos minutos",
+    "No: es un lugar reservado para taxis",
+    "Sí, si deja las luces de emergencia"
+   ],
+   "correcta": 1,
+   "explicacion": "La S-18 indica un lugar reservado para el estacionamiento de taxis libres y en servicio.",
+   "por_que_no": [
+    "Es una reserva: solo pueden estacionar ahí los taxis.",
+    null,
+    "Las luces de emergencia no permiten ocupar una plaza reservada."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal cuadrada azul con la palabra TAXI",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 159,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a159"
+   },
+   "imagen": "img/senales/S-18.svg"
+  },
+  {
+   "id": "es-lote8-039",
+   "tema": "velocidad",
+   "enunciado": "Sale de una calle y ve esta señal. ¿Qué indica?",
+   "opciones": [
+    "Que la velocidad mínima es 30 km/h",
+    "El fin de la zona a 30",
+    "Que sigue en una zona con prioridad para los peatones"
+   ],
+   "correcta": 1,
+   "explicacion": "La S-31 indica el final de la zona a 30. A partir de ahí rigen los límites y las normas generales.",
+   "por_que_no": [
+    "La velocidad mínima es una señal redonda azul (R-411).",
+    null,
+    "Las rayas negras y el gris indican el final de esa zona."
+   ],
+   "permisos": [
+    "AM",
+    "A1",
+    "A2",
+    "A",
+    "B",
+    "C1",
+    "C",
+    "D1",
+    "D"
+   ],
+   "imagen_alt": "Señal cuadrada blanca con el disco de 30 y la palabra ZONA en gris, cruzada por rayas negras",
+   "fuente": {
+    "norma": "Reglamento General de Circulación",
+    "id": "BOE-A-2003-23514",
+    "articulo": 159,
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2003-23514#a159"
+   },
+   "imagen": "img/senales/S-31.svg"
   }
  ]
 }
