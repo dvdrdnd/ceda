@@ -9,7 +9,7 @@ let banco, sesion = null;
 const TAM_SESION = 20;
 const hoy = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; };
 const diasHastaExamen = () => estado.examen ? Math.ceil((new Date(estado.examen+'T00:00') - new Date(hoy()+'T00:00'))/86400000) : null;
-const esc = t => t.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const esc = t => String(t ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let T = TEXTOS.es;
 const art = a => /^anexo/i.test(String(a)) ? esc(String(a)).replace(/^a/,'A') : `${esc(banco.cita||T.art)} ${esc(String(a))}`;
 const cita = f => `${art(f.articulo)} ${T.de} <a href="${f.url}" target="_blank" rel="noopener">${esc(f.norma)}</a>`;
@@ -278,7 +278,14 @@ function bloqueInstalar() {
   return `<section class="bloque" id="inst" ${avisoInstalar?'':'hidden'}><h2>${T.movil}</h2><p class="nota">${T.movil_n}</p><button class="secundario" id="instalar">${T.instalar}</button></section>`;
 }
 const PERMISO = 'B';
-fetch('banco.json').then(r=>r.json()).then(b => {
+// Sin red la primera vez (o con el servidor caído) se explica y se puede reintentar, en vez de dejar «Cargando…» para siempre.
+const traerBanco = () => fetch('banco.json').then(r => { if (!r.ok) throw new Error('banco.json ' + r.status); return r.json(); }).catch(e => {
+  const t = {es: ['No se han podido cargar las preguntas. Comprueba la conexión.', 'Reintentar'], pt: ['Não foi possível carregar as perguntas. Verifica a ligação.', 'Tentar de novo'],
+    it: ['Impossibile caricare le domande. Controlla la connessione.', 'Riprova'], fr: ['Impossible de charger les questions. Vérifiez la connexion.', 'Réessayer']}[(document.documentElement.lang || 'es').slice(0, 2)] || ['The questions could not be loaded. Check your connection.', 'Try again'];
+  document.querySelector('#vista').innerHTML = `<p role="alert">${t[0]}</p><button type="button" class="secundario">${t[1]}</button>`;
+  document.querySelector('#vista button').onclick = () => location.reload(); throw e;
+});
+traerBanco().then(b => {
   T = TEXTOS[b.idioma || 'es'] || TEXTOS.es; document.documentElement.lang = b.idioma || 'es';
   b.preguntas = b.preguntas.filter(p => p.permisos.includes(PERMISO));
   b.temas = Object.fromEntries(Object.entries(b.temas).filter(([k]) => b.preguntas.some(p => p.tema === k)));

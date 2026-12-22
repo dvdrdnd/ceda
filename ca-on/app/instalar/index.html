@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Install Ceda on your phone, no Play Store needed</title>
+<meta name="description" content="Practise for the Ontario G1 knowledge test. Free to start. It installs from this page, with no Play Store or App Store.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://dvdrdnd.github.io/ceda/ca-on/app/instalar/">
+<meta property="og:type" content="website"><meta property="og:title" content="Ceda on your phone"><meta property="og:description" content="Practise for the Ontario G1 knowledge test.">
+<meta property="og:url" content="https://dvdrdnd.github.io/ceda/ca-on/app/instalar/"><meta property="og:image" content="https://dvdrdnd.github.io/ceda/ca-on/app/iconos/icono-512.png">
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="theme-color" content="#0a4ea3">
+<meta name="apple-mobile-web-app-title" content="Ceda">
+<link rel="icon" href="../iconos/icono-192.png">
+<link rel="apple-touch-icon" href="../iconos/apple-touch-icon.png">
+<style>
+@font-face{font-family:Marca;font-weight:100 900;font-display:swap;src:url(../../../app/fuentes/overpass-latin-800-normal.woff2) format("woff2")}
+:root{--f:#0a4ea3;--t:#ffffff}
+*{box-sizing:border-box}
+html{background:var(--f);color:var(--t)}
+body{margin:0;min-height:100svh;display:flex;flex-direction:column;font:18px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit;text-underline-offset:4px}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--t);outline-offset:4px;border-radius:8px}
+main{width:100%;max-width:1040px;margin:0 auto;padding:24px max(22px,env(safe-area-inset-right)) 32px max(22px,env(safe-area-inset-left));flex:1;display:grid;gap:26px;align-content:start}
+.icono{width:76px;height:76px;border-radius:18px;display:block;box-shadow:0 0 0 1px color-mix(in srgb,var(--t) 22%,transparent)}
+h1{font:800 clamp(38px,11vw,72px)/1 Marca,system-ui,sans-serif;letter-spacing:-.025em;margin:20px 0 14px;text-wrap:balance}
+h2{font:700 23px/1.2 Marca,system-ui,sans-serif;margin:0 0 14px}
+p{margin:0 0 12px;max-width:46ch}
+.lema{font-size:20px}
+.boton{display:flex;align-items:center;justify-content:center;width:100%;max-width:440px;min-height:62px;padding:14px 22px;border:0;border-radius:16px;background:var(--t);color:var(--f);font-family:inherit;font-size:20px;font-weight:700;line-height:1.2;text-decoration:none;cursor:pointer;margin:0 0 14px}
+.boton:active{transform:scale(.98)}
+.boton[aria-busy=true]{cursor:progress}
+.sec{background:transparent;color:var(--t);box-shadow:inset 0 0 0 2px var(--t)}
+ol{list-style:none;counter-reset:p;margin:0 0 16px;padding:0;max-width:480px}
+li{counter-increment:p;position:relative;padding:15px 0 15px 34px;border-top:1px solid color-mix(in srgb,var(--t) 30%,transparent);font-size:19px}
+li::before{content:counter(p);position:absolute;left:4px;font-weight:700}
+li:last-child{border-bottom:1px solid color-mix(in srgb,var(--t) 30%,transparent)}
+.g{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:9px;background:var(--t);color:var(--f);vertical-align:middle;margin:-4px 3px}
+.g svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nota{font-size:16px}
+.aviso{padding:14px 16px;border-radius:14px;box-shadow:inset 0 0 0 2px var(--t);max-width:480px}
+.enlace{display:inline-flex;align-items:center;min-height:44px}
+.qr{width:220px;height:220px;background:#fff;padding:14px;border-radius:18px;margin:0 0 14px}
+.qr svg{width:100%;height:100%;display:block}
+.dir{overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
+footer{width:100%;max-width:1040px;margin:0 auto;padding:0 22px max(18px,env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px}
+footer button{font:inherit;color:inherit;background:none;border:0;padding:0 2px;min-height:44px;min-width:44px;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+footer button[aria-pressed=true]{font-weight:700;text-decoration:none}
+@media(min-width:860px){main{grid-template-columns:1.1fr .9fr;gap:64px;align-content:center}.icono{width:108px;height:108px;border-radius:25px}}
+</style>
+</head>
+<body>
+<main>
+<section><img class="icono" src="../iconos/icono-192.png" alt="" width="76" height="76"><h1 data-t="titulo">Ceda on your phone</h1><p class="lema" data-t="lema">Practise for the Ontario G1 knowledge test.</p><p data-t="sub">Free to start. It installs from this page, with no Play Store or App Store.</p></section>
+<section id="accion" aria-live="polite"><p><a class="boton" href="../">Open Ceda</a></p></section>
+</main>
+<footer><a class="enlace" href="../" id="sin" data-t="sin">Use it in the browser</a><a class="enlace" href="../../../es/legal/" data-t="legal">Legal notice and privacy</a><span id="idiomas"></span></footer>
+<template id="qr"><svg viewBox="0 0 33 33" class="segno"><path class="qrline" stroke="#000" d="M0 0.5h7m3 0h1m1 0h1m1 0h2m2 0h2m2 0h2m2 0h7m-33 1h1m5 0h1m2 0h1m1 0h1m3 0h4m1 0h2m1 0h1m2 0h1m5 0h1m-33 1h1m1 0h3m1 0h1m2 0h4m1 0h1m2 0h1m2 0h1m1 0h2m2 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h1m2 0h2m1 0h1m3 0h1m2 0h3m1 0h1m1 0h3m1 0h1m-33 1h1m1 0h3m1 0h1m2 0h2m1 0h2m2 0h1m4 0h1m1 0h1m2 0h1m1 0h3m1 0h1m-33 1h1m5 0h1m1 0h3m1 0h3m2 0h1m1 0h2m1 0h1m1 0h1m1 0h1m5 0h1m-33 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-23 1h3m1 0h1m2 0h1m2 0h3m-23 1h1m2 0h1m1 0h2m1 0h1m4 0h1m1 0h2m1 0h1m1 0h2m1 0h3m1 0h1m-28 1h1m1 0h3m5 0h1m5 0h1m3 0h2m2 0h4m3 0h2m-31 1h2m1 0h2m2 0h3m4 0h1m2 0h2m3 0h5m1 0h3m-32 1h2m1 0h1m6 0h1m2 0h3m1 0h6m1 0h2m1 0h2m2 0h1m-32 1h1m3 0h2m1 0h2m2 0h1m4 0h1m1 0h3m3 0h3m1 0h1m2 0h1m-30 1h1m3 0h1m2 0h1m1 0h1m2 0h2m1 0h5m1 0h3m1 0h1m1 0h3m-27 1h1m1 0h2m1 0h1m1 0h1m6 0h1m2 0h6m1 0h2m-30 1h1m4 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m2 0h2m2 0h1m1 0h2m3 0h1m-32 1h1m1 0h1m3 0h3m1 0h2m2 0h1m2 0h1m2 0h2m1 0h1m2 0h1m1 0h1m2 0h1m-30 1h1m1 0h1m2 0h1m1 0h6m1 0h1m6 0h3m1 0h1m1 0h1m1 0h1m-32 1h1m1 0h1m3 0h2m1 0h1m2 0h1m1 0h1m3 0h1m1 0h1m3 0h1m1 0h1m3 0h3m-32 1h1m1 0h1m1 0h1m3 0h2m5 0h3m1 0h5m2 0h1m3 0h2m-33 1h1m1 0h1m1 0h3m4 0h1m1 0h1m2 0h1m3 0h2m1 0h2m-24 1h1m1 0h2m3 0h1m2 0h2m2 0h2m1 0h1m5 0h3m3 0h3m-33 1h4m2 0h3m1 0h1m1 0h4m2 0h2m1 0h2m3 0h4m2 0h1m-32 1h1m2 0h1m2 0h1m1 0h1m1 0h1m1 0h2m1 0h1m1 0h1m2 0h1m3 0h2m1 0h2m1 0h2m-33 1h1m1 0h1m1 0h4m2 0h3m1 0h4m1 0h1m1 0h1m1 0h6m-21 1h3m1 0h1m4 0h1m1 0h6m3 0h2m2 0h1m-33 1h7m2 0h3m1 0h2m3 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h4m-32 1h1m5 0h1m1 0h2m3 0h2m1 0h2m1 0h1m1 0h2m1 0h1m3 0h1m3 0h1m-33 1h1m1 0h3m1 0h1m3 0h2m2 0h2m2 0h1m1 0h3m1 0h6m-30 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m2 0h3m1 0h1m1 0h1m1 0h3m-31 1h1m1 0h3m1 0h1m3 0h2m2 0h1m1 0h2m2 0h2m1 0h3m2 0h1m3 0h1m-33 1h1m5 0h1m2 0h1m1 0h3m1 0h5m1 0h1m1 0h4m2 0h1m-30 1h7m1 0h2m2 0h3m1 0h1m1 0h1m2 0h1m2 0h3m1 0h2m1 0h1"/></svg></template>
+<script>
+const D = {"nombre": "Ceda", "langs": ["en"], "abrir": "../", "sw": "../sw.js", "t": {"en": {"titulo": "{n} on your phone", "seo": "Install {n} on your phone, no Play Store needed", "sub": "Free to start. It installs from this page, with no Play Store or App Store.", "instalar": "Install {n}", "chrome": "Open in Chrome to install", "porque": "The browser inside YouTube and other apps can’t install apps. Chrome shows the button.", "manualA": "Install it from the menu", "a1": "Tap the browser menu {puntos}.", "a2": "Choose “Install app” or “Add to Home screen”.", "a3": "Confirm with “Install”.", "ya": "If you already installed it, its icon is on your home screen.", "ios": "On iPhone it takes a few seconds", "i0": "Tap {tres} next to the address.", "i1": "Tap {compartir} Share.", "i2": "Scroll down and choose {mas} “Add to Home Screen”.", "i3": "Tap “Add”.", "iosOtro": "Tap {compartir} Share, in the address bar or in the menu.", "fuera": "First, switch to Safari", "f1": "Tap the menu at the top right.", "f2": "Choose “Open in external browser”.", "f3": "This page opens in Safari with the steps to install.", "dudaYT": "Still inside YouTube? Tap its menu at the top right and choose “Open in external browser”. Then follow these steps.", "copiar": "Copy the link", "copiado": "Link copied. Paste it into Safari.", "noCopia": "Copy this address:", "lista": "{n} is installed", "lista2": "Look for its icon on your home screen. It can take a few seconds to appear.", "abrir": "Open {n}", "sin": "Use it in the browser", "pc": "Point your phone camera here", "pc2": "The code opens this page on your phone.", "pcInst": "Install on this computer", "qr": "QR code that opens the install page for {n}", "cuenta": "If you already used it in the browser, sign in with the same Google account and your progress shows up in the app too.", "legal": "Legal notice and privacy", "tira": "Install {n} on your phone", "tira2": "no Play Store", "lema": "Practise for the Ontario G1 knowledge test."}}};
+(() => {
+  const $ = s => document.querySelector(s), ua = navigator.userAgent, q = new URLSearchParams(location.search);
+  const G = {
+    puntos: '<svg viewBox="0 0 24 24"><path d="M12 5v.01M12 12v.01M12 19v.01" stroke-width="3.4"/></svg>', tres: '<svg viewBox="0 0 24 24"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3.4"/></svg>',
+    compartir: '<svg viewBox="0 0 24 24"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg>', mas: '<svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/></svg>'};
+  // Idioma: ?lang, el del móvil si la app lo tiene, o el principal de la marca.
+  const pedidos = [q.get('lang'), ...(navigator.languages || [navigator.language])].map(x => (x || '').slice(0, 2).toLowerCase());
+  let L = pedidos.find(x => D.t[x]) || D.langs[0], T;
+  const x = k => T[k].replaceAll('{n}', D.nombre).replace(/\{(puntos|tres|compartir|mas)\}/g, (_, g) => `<span class="g" aria-hidden="true">${G[g]}</span>`);
+  // Dónde estamos. El iPad se presenta como Mac, pero con pantalla táctil.
+  const ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1), android = /Android/i.test(ua);
+  const dentroDeApp = /FBAN|FBAV|Instagram|TikTok|musical_ly|BytedanceWebview|YouTube|Line\//i.test(ua) || (ios && !/Safari\//.test(ua));
+  const iosOtro = /CriOS|FxiOS|EdgiOS|OPiOS|DuckDuckGo/.test(ua), iosV = +(ua.match(/Version\/(\d+)/) || [])[1] || 0;
+  const deYT = q.get('de') === 'yt', vuelta = q.has('c');
+  const suelta = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  if (suelta) { location.replace(D.abrir); return; }
+
+  let aviso = null, estado = 'espera';
+  addEventListener('beforeinstallprompt', e => { e.preventDefault(); aviso = e; if (estado !== 'lista') { estado = 'puede'; pintar(); } });
+  addEventListener('appinstalled', () => { estado = 'lista'; pintar(); if ('serviceWorker' in navigator) navigator.serviceWorker.register(D.sw).catch(() => {}); });
+
+  const pasos = ks => `<ol>${ks.map(k => `<li>${x(k)}</li>`).join('')}</ol>`;
+  const boton = (id, k, sec) => `<button type="button" class="boton${sec ? ' sec' : ''}" id="${id}">${x(k)}</button>`;
+  const intento = () => { const u = new URL(location.href); u.searchParams.set('c', '1'); u.searchParams.set('lang', L); u.hash = '';
+    return `intent://${u.host}${u.pathname}${u.search}#Intent;scheme=https;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;package=com.android.chrome;S.browser_fallback_url=${encodeURIComponent(u.href)};end`; };
+  function cuerpo() {
+    if (estado === 'lista') return `<h2>${x('lista')}</h2><p>${x('lista2')}</p><a class="boton" href="${D.abrir}">${x('abrir')}</a>`;
+    if (ios) {
+      if (dentroDeApp) return `<h2>${x('fuera')}</h2>${pasos(['f1', 'f2', 'f3'])}${boton('copiar', 'copiar', 1)}<p id="cop" role="status"></p>`;
+      const previo = deYT ? `<p class="aviso">${x('dudaYT')}</p>` : '';
+      return `<h2>${x('ios')}</h2>${previo}${pasos(iosOtro ? ['iosOtro', 'i2', 'i3'] : iosV >= 26 ? ['i0', 'i1', 'i2', 'i3'] : ['i1', 'i2', 'i3'])}<p class="nota">${x('cuenta')}</p>`;
+    }
+    if (android) {
+      if (estado === 'puede') return boton('inst', 'instalar') ;
+      if (estado === 'espera' && !dentroDeApp) return `<button type="button" class="boton" id="inst" aria-busy="true">${x('instalar')}</button>`;
+      const manual = `<h2>${x('manualA')}</h2>${pasos(['a1', 'a2', 'a3'])}<p class="nota">${x('ya')}</p>`;
+      return vuelta ? manual : `<a class="boton" href="${intento().replace(/&/g, '&amp;')}">${x('chrome')}</a><p class="nota">${x('porque')}</p>${dentroDeApp ? '' : manual}`;
+    }
+    return `<h2>${x('pc')}</h2><div class="qr" role="img" aria-label="${x('qr')}">${$('#qr').innerHTML}</div><p>${x('pc2')}</p>${estado === 'puede' ? boton('inst', 'pcInst', 1) : ''}`;
+  }
+  async function pedir() {
+    if (!aviso) { estado = 'manual'; return pintar(); }
+    const a = aviso; aviso = null; a.prompt(); const r = await a.userChoice.catch(() => ({}));
+    if (estado === 'lista') return;
+    if (r.outcome === 'accepted') { estado = 'lista'; } else { estado = 'manual'; } // el aviso solo sirve una vez; si se cancela, quedan los pasos del menú
+    pintar();
+  }
+  async function copiar() { const u = location.origin + location.pathname + '?lang=' + L;
+    try { await navigator.clipboard.writeText(u); $('#cop').textContent = x('copiado'); } catch (_) { $('#cop').innerHTML = `${x('noCopia')} <span class="dir">${u}</span>`; } }
+  function pintar() {
+    T = D.t[L]; document.documentElement.lang = L; document.title = x('seo');
+    document.querySelectorAll('[data-t]').forEach(e => { e.textContent = x(e.dataset.t); });
+    $('#accion').innerHTML = cuerpo();
+    if ($('#inst')) $('#inst').onclick = pedir;
+    if ($('#copiar')) $('#copiar').onclick = copiar;
+    if (D.langs.length > 1) { $('#idiomas').innerHTML = D.langs.map(l => `<button type="button" lang="${l}" aria-pressed="${l === L}">${l.toUpperCase()}</button>`).join(' ');
+      $('#idiomas').querySelectorAll('button').forEach(b => b.onclick = () => { L = b.lang; pintar(); $(`#idiomas [lang=${L}]`).focus(); }); }
+  }
+  pintar();
+  // El navegador tarda un momento en confirmar que se puede instalar; si en 4 s no lo hace, se ofrece el otro camino.
+  setTimeout(() => { if (estado === 'espera') { estado = 'manual'; if (!ios) pintar(); } }, 4000);
+})();
+</script>
+</body>
+</html>
